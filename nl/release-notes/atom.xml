@@ -12,29 +12,48 @@
         <id>https://MaxHandMade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-2-0</id>
         <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-2-0"/>
         <updated>2026-11-30T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[De eerste release op WordPress.org. Met capaciteit per product kunnen meerdere klanten hetzelfde tijdslot boeken; Duitse en Spaanse vertalingen zijn inbegrepen.]]></summary>
-        <content type="html"><![CDATA[<p>MHM Temzilo 1.2.0 is de eerste release op WordPress.org. Het is een gratis plugin: installeer hem vanuit de plugin-directory en updates
-komen binnen zoals bij elke andere WordPress.org-plugin. De grootste nieuwe functie is <strong>capaciteit</strong>: een product kan nu meerdere klanten
+        <summary type="html"><![CDATA[De eerste openbare release als MHM Temzilo. Met capaciteit per product kunnen meerdere klanten hetzelfde tijdslot boeken; Duitse en Spaanse vertalingen zijn inbegrepen.]]></summary>
+        <content type="html"><![CDATA[<p>MHM Temzilo 1.2.0 is de eerste openbare release onder de nieuwe naam, gepubliceerd op GitHub. De release op WordPress.org volgde
+met <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-2-1">1.2.1</a>. De grootste nieuwe functie is <strong>capaciteit</strong>: een product kan nu meerdere klanten
 hetzelfde tijdslot laten boeken.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="nieuw">Nieuw<a href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-2-0#nieuw" class="hash-link" aria-label="Direct link naar Nieuw" title="Direct link naar Nieuw" translate="no">​</a></h2>
 <ul>
-<li class=""><strong>Op WordPress.org als MHM Temzilo.</strong> Installeer hem via <strong>Plugins → Plugin toevoegen</strong> door te zoeken naar <strong>MHM Temzilo</strong>. Zie
-<a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/docs/getting-started/installation">Installatie</a>.</li>
-<li class=""><strong>Capaciteit per product.</strong> Tot 50 klanten kunnen hetzelfde tijdslot boeken — stel <strong>Capaciteit (plaatsen per tijdslot)</strong> in op het Temzilo-tabblad
-van het product (standaard 1). De tijdkiezer toont de resterende plaatsen en <strong>Temzilo → Afspraken</strong> toont geboekte en totale plaatsen.
+<li class=""><strong>Nieuwe naam: MHM Temzilo</strong> (slug <code>mhm-temzilo</code>). Zie <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/docs/getting-started/installation">Installatie</a>.</li>
+<li class=""><strong>Capaciteit per product.</strong> Tot 50 klanten kunnen hetzelfde tijdslot boeken — stel <strong>Capaciteit (plaatsen per tijdslot)</strong> in op het
+Temzilo-tabblad van het product (standaard 1). De tijdkiezer toont de resterende plaatsen, en <strong>Temzilo → Afspraken</strong> toont geboekte en totale plaatsen.
 Als je de capaciteit verlaagt, blijven bestaande boekingen behouden en worden nieuwe boven de limiet geblokkeerd; een verhoging geldt voor tijdsloten die nog geen
 boekingen hebben. Zie <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/docs/configuration/bookable-product#capacity">Capaciteit</a>.</li>
 <li class=""><strong>Duitse en Spaanse vertalingen</strong> zijn naast de Turkse inbegrepen.</li>
 </ul>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="gewijzigd">Gewijzigd<a href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-2-0#gewijzigd" class="hash-link" aria-label="Direct link naar Gewijzigd" title="Direct link naar Gewijzigd" translate="no">​</a></h2>
 <ul>
-<li class=""><strong>De laatste plaats op hetzelfde moment:</strong> wanneer twee klanten op hetzelfde moment de laatste plaats van een tijdslot nemen, krijgt één van hen die en
-ziet de ander dat het tijdslot zojuist is bezet en kan opnieuw kiezen — nooit een foutpagina.</li>
+<li class=""><strong>De laatste plaats op hetzelfde moment:</strong> als twee klanten op hetzelfde moment de laatste plaats van een tijdslot nemen, krijgt één van hen die en ziet de
+ander dat het tijdslot zojuist is bezet en kan opnieuw kiezen — nooit een foutpagina.</li>
 <li class=""><strong>Kalenderbestand in e-mails:</strong> als het kalenderbestand niet kan worden geschreven, wordt het probleem gelogd en wordt de e-mail toch verzonden.</li>
 <li class=""><strong>Veiligere beheerschermen:</strong> strengere escaping en verwerking van verzoeken op de beheerschermen en de link naar het kalenderbestand.</li>
 </ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="overstappen-vanaf-een-eerdere-versie">Overstappen vanaf een eerdere versie<a href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-2-0#overstappen-vanaf-een-eerdere-versie" class="hash-link" aria-label="Direct link naar Overstappen vanaf een eerdere versie" title="Direct link naar Overstappen vanaf een eerdere versie" translate="no">​</a></h2>
-<p>Eerdere versies werden privé verspreid onder een andere naam. MHM Temzilo 1.2.0 wordt opnieuw geïnstalleerd: het leest hun
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="overstappen-van-een-eerdere-versie">Overstappen van een eerdere versie<a href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-2-0#overstappen-van-een-eerdere-versie" class="hash-link" aria-label="Direct link naar Overstappen van een eerdere versie" title="Direct link naar Overstappen van een eerdere versie" translate="no">​</a></h2>
+<p>Eerdere versies werden privé verspreid onder een andere naam. MHM Temzilo 1.2.0 wordt als nieuwe installatie geïnstalleerd: het leest hun
 gegevens niet.</p>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MHM Temzilo 1.2.1]]></title>
+        <id>https://MaxHandMade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-2-1</id>
+        <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-2-1"/>
+        <updated>2026-11-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[De eerste release op WordPress.org, met vertalingen in het Frans, Portugees (Brazilië), Italiaans, Nederlands en Pools.]]></summary>
+        <content type="html"><![CDATA[<p>MHM Temzilo 1.2.1 is de eerste release op WordPress.org. Het is een gratis plugin: installeer hem vanuit de plugin-directory en updates
+komen binnen zoals bij elke andere WordPress.org-plugin. Deze release voegt vijf extra talen toe; verder verandert er niets voor je winkel.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="nieuw">Nieuw<a href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-2-1#nieuw" class="hash-link" aria-label="Direct link naar Nieuw" title="Direct link naar Nieuw" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Op WordPress.org als MHM Temzilo.</strong> Installeer hem via <strong>Plugins → Plugin toevoegen</strong> door te zoeken naar <strong>MHM Temzilo</strong>. Zie
+<a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/docs/getting-started/installation">Installatie</a>.</li>
+<li class=""><strong>Vijf extra talen:</strong> Frans, Portugees (Brazilië), Italiaans, Nederlands en Pools zijn toegevoegd naast Turks, Duits en
+Spaans. De beheerschermen, de tijdkiezer bij het afrekenen en de e-mails volgen de taal van je site. Deze vertalingen (en
+ook Duits en Spaans) zijn machinevertalingen die nog door moedertaalsprekers moeten worden nagekeken; correcties zijn welkom op translate.wordpress.org.</li>
+<li class=""><strong>Documentatie in dezelfde talen.</strong> Deze site is nu beschikbaar in alle negen talen — gebruik het taalmenu bovenaan.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="overstappen-vanaf-120">Overstappen vanaf 1.2.0<a href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-2-1#overstappen-vanaf-120" class="hash-link" aria-label="Direct link naar Overstappen vanaf 1.2.0" title="Direct link naar Overstappen vanaf 1.2.0" translate="no">​</a></h2>
+<p>Update zoals gewoonlijk: je instellingen, producten en afspraken blijven zoals ze zijn.</p>]]></content>
     </entry>
 </feed>

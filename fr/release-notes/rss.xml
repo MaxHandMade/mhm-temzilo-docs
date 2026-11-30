@@ -13,30 +13,49 @@
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-2-0</link>
             <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-2-0</guid>
             <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[La première version publiée sur WordPress.org. La capacité par produit permet à plusieurs clients de réserver le même créneau ; les traductions allemande et espagnole sont incluses.]]></description>
-            <content:encoded><![CDATA[<p>MHM Temzilo 1.2.0 est la première version publiée sur WordPress.org. Il s’agit d’une extension gratuite : installez-la depuis le répertoire des extensions et les mises à jour
-arrivent comme pour toute autre extension de WordPress.org. La principale nouveauté est la <strong>capacité</strong> : un produit peut désormais permettre à plusieurs clients
+            <description><![CDATA[La première version publique sous le nom MHM Temzilo. La capacité par produit permet à plusieurs clients de réserver le même créneau ; les traductions allemande et espagnole sont incluses.]]></description>
+            <content:encoded><![CDATA[<p>MHM Temzilo 1.2.0 est la première version publique sous le nouveau nom, publiée sur GitHub. La version WordPress.org a suivi
+avec la <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-2-1">1.2.1</a>. La principale nouveauté est la <strong>capacité</strong> : un produit peut désormais permettre à plusieurs clients
 de réserver le même créneau.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="nouveautés">Nouveautés<a href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-2-0#nouveaut%C3%A9s" class="hash-link" aria-label="Lien direct vers Nouveautés" title="Lien direct vers Nouveautés" translate="no">​</a></h2>
 <ul>
-<li class=""><strong>Disponible sur WordPress.org sous le nom MHM Temzilo.</strong> Installez-la depuis <strong>Extensions → Ajouter une extension</strong> en recherchant <strong>MHM Temzilo</strong>. Consultez
-<a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/docs/getting-started/installation">Installation</a>.</li>
-<li class=""><strong>Capacité par produit.</strong> Jusqu’à 50 clients peuvent réserver le même créneau : définissez <strong>Capacité (places par créneau)</strong> dans l’onglet
-Temzilo du produit (1 par défaut). Le sélecteur de créneau affiche les places restantes, et <strong>Temzilo → Rendez-vous</strong> affiche les places réservées et le nombre total de places.
-Réduire la capacité conserve les réservations existantes et bloque les nouvelles au-delà de la limite ; l’augmenter s’applique aux créneaux qui n’ont encore aucune
-réservation. Consultez <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/docs/configuration/bookable-product#capacity">Capacité</a>.</li>
-<li class=""><strong>Les traductions allemande et espagnole</strong> sont incluses en plus du turc.</li>
+<li class=""><strong>Nouveau nom : MHM Temzilo</strong> (slug <code>mhm-temzilo</code>). Consultez <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/docs/getting-started/installation">Installation</a>.</li>
+<li class=""><strong>Capacité par produit.</strong> Jusqu’à 50 clients peuvent réserver le même créneau — définissez <strong>Capacité (places par créneau)</strong> dans l’onglet
+Temzilo du produit (valeur par défaut : 1). Le sélecteur de créneau affiche les places restantes, et <strong>Temzilo → Rendez-vous</strong> affiche les places réservées et le total des places.
+Réduire la capacité conserve les réservations existantes et bloque les nouvelles au-delà de la limite ; l’augmenter s’applique aux créneaux qui n’ont encore
+aucune réservation. Consultez <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/docs/configuration/bookable-product#capacity">Capacité</a>.</li>
+<li class=""><strong>Les traductions allemande et espagnole</strong> sont incluses aux côtés de la traduction turque.</li>
 </ul>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="modifications">Modifications<a href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-2-0#modifications" class="hash-link" aria-label="Lien direct vers Modifications" title="Lien direct vers Modifications" translate="no">​</a></h2>
 <ul>
 <li class=""><strong>La dernière place au même moment :</strong> lorsque deux clients prennent la dernière place d’un créneau au même moment, l’un l’obtient et
-l’autre voit que le créneau vient d’être pris et peut en choisir un autre, sans jamais voir de page d’erreur.</li>
-<li class=""><strong>Fichier de calendrier dans les e-mails :</strong> si le fichier de calendrier ne peut pas être écrit, le problème est consigné dans le journal et l’e-mail est tout de même envoyé.</li>
-<li class=""><strong>Écrans d’administration plus sûrs :</strong> échappement et traitement des requêtes plus stricts sur les écrans d’administration et le lien du fichier de calendrier.</li>
+l’autre voit que le créneau vient d’être pris et peut en choisir un autre — jamais de page d’erreur.</li>
+<li class=""><strong>Fichier de calendrier dans les e-mails :</strong> si le fichier de calendrier ne peut pas être écrit, le problème est journalisé et l’e-mail est tout de même envoyé.</li>
+<li class=""><strong>Écrans d’administration plus sûrs :</strong> échappement et traitement des requêtes plus stricts sur les écrans d’administration et le lien vers le fichier de calendrier.</li>
 </ul>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="si-vous-venez-dune-version-antérieure">Si vous venez d’une version antérieure<a href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-2-0#si-vous-venez-dune-version-ant%C3%A9rieure" class="hash-link" aria-label="Lien direct vers Si vous venez d’une version antérieure" title="Lien direct vers Si vous venez d’une version antérieure" translate="no">​</a></h2>
-<p>Les versions antérieures étaient distribuées de manière privée sous un autre nom. MHM Temzilo 1.2.0 s’installe comme une nouvelle installation : elle ne lit pas leurs
+<p>Les versions antérieures étaient distribuées en privé sous un autre nom. MHM Temzilo 1.2.0 s’installe comme une nouvelle installation : il ne lit pas leurs
 données.</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[MHM Temzilo 1.2.1]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-2-1</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-2-1</guid>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[La première version publiée sur WordPress.org, avec les traductions en français, portugais (Brésil), italien, néerlandais et polonais.]]></description>
+            <content:encoded><![CDATA[<p>MHM Temzilo 1.2.1 est la première version publiée sur WordPress.org. Il s’agit d’une extension gratuite : installez-la depuis le répertoire des extensions et les mises à jour
+arrivent comme pour toute autre extension WordPress.org. Cette version ajoute cinq nouvelles langues ; rien d’autre ne change pour votre boutique.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="nouveautés">Nouveautés<a href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-2-1#nouveaut%C3%A9s" class="hash-link" aria-label="Lien direct vers Nouveautés" title="Lien direct vers Nouveautés" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Sur WordPress.org sous le nom MHM Temzilo.</strong> Installez-la depuis <strong>Extensions → Ajouter une extension</strong> en recherchant <strong>MHM Temzilo</strong>. Consultez
+<a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/docs/getting-started/installation">Installation</a>.</li>
+<li class=""><strong>Cinq nouvelles langues :</strong> le français, le portugais (Brésil), l’italien, le néerlandais et le polonais sont inclus aux côtés du turc, de l’allemand et de
+l’espagnol. Les écrans d’administration, le sélecteur de créneau lors de la validation de commande et les e-mails suivent la langue de votre site. Ces traductions (ainsi que
+l’allemand et l’espagnol) sont des traductions automatiques en attente de relecture par des locuteurs natifs ; les corrections sont les bienvenues sur translate.wordpress.org.</li>
+<li class=""><strong>Documentation dans les mêmes langues.</strong> Ce site est désormais disponible dans les neuf langues — utilisez le menu des langues en haut de la page.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="depuis-la-version-120">Depuis la version 1.2.0<a href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-2-1#depuis-la-version-120" class="hash-link" aria-label="Lien direct vers Depuis la version 1.2.0" title="Lien direct vers Depuis la version 1.2.0" translate="no">​</a></h2>
+<p>Effectuez la mise à jour comme d’habitude : vos réglages, vos produits et vos rendez-vous restent inchangés.</p>]]></content:encoded>
         </item>
     </channel>
 </rss>

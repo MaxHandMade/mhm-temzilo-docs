@@ -12,14 +12,13 @@
         <id>https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-2-0</id>
         <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-2-0"/>
         <updated>2026-11-30T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[WordPress.org'daki ilk sürüm. Ürün başına kapasiteyle aynı saate birden fazla müşteri randevu alabilir; Almanca ve İspanyolca çeviriler eklendi.]]></summary>
-        <content type="html"><![CDATA[<p>MHM Temzilo 1.2.0, WordPress.org'daki ilk sürüm. Ücretsiz bir eklenti: eklenti dizininden kurarsın, güncellemeler de
-WordPress.org'daki her eklenti gibi gelir. En büyük yenilik <strong>kapasite</strong>: bir ürün artık aynı saate birden fazla müşterinin randevu
+        <summary type="html"><![CDATA[MHM Temzilo adıyla ilk açık sürüm. Ürün başına kapasiteyle aynı saate birden fazla müşteri randevu alabilir; Almanca ve İspanyolca çeviriler eklendi.]]></summary>
+        <content type="html"><![CDATA[<p>MHM Temzilo 1.2.0, yeni adla GitHub'da yayımlanan ilk açık sürüm. WordPress.org sürümü
+<a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-2-1">1.2.1</a> ile geldi. En büyük yenilik <strong>kapasite</strong>: bir ürün artık aynı saate birden fazla müşterinin randevu
 almasına izin verebilir.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="yeni">Yeni<a href="https://maxhandmade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-2-0#yeni" class="hash-link" aria-label="Yeni doğrudan bağlantı" title="Yeni doğrudan bağlantı" translate="no">​</a></h2>
 <ul>
-<li class=""><strong>WordPress.org'da MHM Temzilo adıyla.</strong> <strong>Eklentiler → Eklenti ekle</strong>'den <strong>MHM Temzilo</strong> diye aratıp kur. Bkz.
-<a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/tr/docs/getting-started/installation">Kurulum</a>.</li>
+<li class=""><strong>Yeni ad: MHM Temzilo</strong> (kısa ad <code>mhm-temzilo</code>). Bkz. <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/tr/docs/getting-started/installation">Kurulum</a>.</li>
 <li class=""><strong>Ürün başına kapasite.</strong> Aynı saate 50 müşteriye kadar randevu alabilir — ürünün Temzilo sekmesinde <strong>Kapasite (randevu saati
 başına kişi)</strong> alanını ayarla (varsayılan 1). Saat seçici kalan yerleri, <strong>Temzilo → Randevular</strong> dolu ve toplam yeri gösterir.
 Kapasiteyi düşürmek mevcut randevuları korur ve sınırın üstünde yeni randevuyu engeller; artırılan kapasite yalnız henüz randevusu
@@ -35,5 +34,26 @@ yeniden seçebilir — asla bir hata sayfası görmez.</li>
 </ul>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="önceki-bir-sürümden-geliyorsan">Önceki bir sürümden geliyorsan<a href="https://maxhandmade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-2-0#%C3%B6nceki-bir-s%C3%BCr%C3%BCmden-geliyorsan" class="hash-link" aria-label="Önceki bir sürümden geliyorsan doğrudan bağlantı" title="Önceki bir sürümden geliyorsan doğrudan bağlantı" translate="no">​</a></h2>
 <p>Önceki sürümler başka bir adla özel olarak dağıtılıyordu. MHM Temzilo 1.2.0 sıfırdan kurulur: onların verilerini okumaz.</p>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MHM Temzilo 1.2.1]]></title>
+        <id>https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-2-1</id>
+        <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-2-1"/>
+        <updated>2026-11-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[WordPress.org'daki ilk sürüm; Fransızca, Portekizce (Brezilya), İtalyanca, Felemenkçe ve Lehçe çeviriler eklendi.]]></summary>
+        <content type="html"><![CDATA[<p>MHM Temzilo 1.2.1, WordPress.org'daki ilk sürüm. Ücretsiz bir eklenti: eklenti dizininden kurarsın, güncellemeler de
+WordPress.org'daki her eklenti gibi gelir. Bu sürüm beş dil daha ekler; mağazan için başka bir şey değişmez.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="yeni">Yeni<a href="https://maxhandmade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-2-1#yeni" class="hash-link" aria-label="Yeni doğrudan bağlantı" title="Yeni doğrudan bağlantı" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>WordPress.org'da MHM Temzilo adıyla.</strong> <strong>Eklentiler → Eklenti ekle</strong>'den <strong>MHM Temzilo</strong> diye aratıp kur. Bkz.
+<a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/tr/docs/getting-started/installation">Kurulum</a>.</li>
+<li class=""><strong>Beş dil daha:</strong> Fransızca, Portekizce (Brezilya), İtalyanca, Felemenkçe ve Lehçe; Türkçe, Almanca ve İspanyolcanın yanında
+eklentiyle birlikte gelir. Yönetim ekranları, ödeme sayfasındaki saat seçici ve e-postalar sitenin diline uyar. Bu çeviriler
+(Almanca ve İspanyolca da) anadili konuşan birinin incelemesini bekleyen makine çevirileridir; düzeltmeler translate.wordpress.org'da
+memnuniyetle karşılanır.</li>
+<li class=""><strong>Belgeler de aynı dillerde.</strong> Bu site artık dokuz dilin hepsinde — üstteki dil menüsünü kullan.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="120dan-geliyorsan">1.2.0'dan geliyorsan<a href="https://maxhandmade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-2-1#120dan-geliyorsan" class="hash-link" aria-label="1.2.0'dan geliyorsan doğrudan bağlantı" title="1.2.0'dan geliyorsan doğrudan bağlantı" translate="no">​</a></h2>
+<p>Her zamanki gibi güncelle: ayarların, ürünlerin ve randevuların olduğu gibi kalır.</p>]]></content>
     </entry>
 </feed>

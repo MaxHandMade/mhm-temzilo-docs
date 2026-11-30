@@ -12,18 +12,17 @@
         <id>https://MaxHandMade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-2-0</id>
         <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-2-0"/>
         <updated>2026-11-30T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[A primeira versão no WordPress.org. A capacidade por produto permite que vários clientes agendem o mesmo horário; as traduções para alemão e espanhol estão incluídas.]]></summary>
-        <content type="html"><![CDATA[<p>O MHM Temzilo 1.2.0 é a primeira versão no WordPress.org. É um plugin gratuito: instale-o pelo diretório de plugins, e as atualizações
-chegam como em qualquer outro plugin do WordPress.org. A maior novidade é a <strong>capacidade</strong>: agora um produto pode permitir que vários clientes
-agendem o mesmo horário.</p>
+        <summary type="html"><![CDATA[O primeiro lançamento público como MHM Temzilo. A capacidade por produto permite que vários clientes reservem o mesmo horário; traduções para alemão e espanhol estão incluídas.]]></summary>
+        <content type="html"><![CDATA[<p>O MHM Temzilo 1.2.0 é o primeiro lançamento público com o novo nome, publicado no GitHub. O lançamento no WordPress.org veio
+em seguida com a <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-2-1">1.2.1</a>. O maior recurso novo é a <strong>capacidade</strong>: agora um produto pode permitir que vários clientes
+reservem o mesmo horário.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="novidades">Novidades<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-2-0#novidades" class="hash-link" aria-label="Link direto para Novidades" title="Link direto para Novidades" translate="no">​</a></h2>
 <ul>
-<li class=""><strong>No WordPress.org como MHM Temzilo.</strong> Instale-o em <strong>Plugins → Adicionar plugin</strong> pesquisando por <strong>MHM Temzilo</strong>. Consulte
-<a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/pt-BR/docs/getting-started/installation">Instalação</a>.</li>
-<li class=""><strong>Capacidade por produto.</strong> Até 50 clientes podem agendar o mesmo horário — defina <strong>Capacidade (vagas por horário)</strong> na aba
-Temzilo do produto (padrão 1). O seletor de horário mostra as vagas restantes, e <strong>Temzilo → Agendamentos</strong> mostra as vagas reservadas e o total de vagas.
-Reduzir a capacidade mantém as reservas existentes e bloqueia novas reservas acima do limite; aumentá-la vale para os horários que ainda não têm
-reservas. Consulte <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/pt-BR/docs/configuration/bookable-product#capacity">Capacidade</a>.</li>
+<li class=""><strong>Novo nome: MHM Temzilo</strong> (slug <code>mhm-temzilo</code>). Veja <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/pt-BR/docs/getting-started/installation">Instalação</a>.</li>
+<li class=""><strong>Capacidade por produto.</strong> Até 50 clientes podem reservar o mesmo horário — defina <strong>Capacidade (vagas por horário)</strong> na aba
+Temzilo do produto (padrão 1). O seletor de horário mostra as vagas restantes, e <strong>Temzilo → Agendamentos</strong> mostra as vagas ocupadas e o total de vagas.
+Reduzir a capacidade mantém as reservas existentes e bloqueia novas reservas acima do limite; aumentá-la vale para horários que ainda não têm
+reservas. Veja <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/pt-BR/docs/configuration/bookable-product#capacity">Capacidade</a>.</li>
 <li class=""><strong>Traduções para alemão e espanhol</strong> estão incluídas, além do turco.</li>
 </ul>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="alterações">Alterações<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-2-0#altera%C3%A7%C3%B5es" class="hash-link" aria-label="Link direto para Alterações" title="Link direto para Alterações" translate="no">​</a></h2>
@@ -31,10 +30,30 @@ reservas. Consulte <a class="" href="https://maxhandmade.github.io/mhm-temzilo-d
 <li class=""><strong>A última vaga no mesmo instante:</strong> quando dois clientes pegam a última vaga de um horário no mesmo instante, um deles fica com ela e o
 outro vê que o horário acabou de ser ocupado e pode escolher novamente — nunca uma página de erro.</li>
 <li class=""><strong>Arquivo de calendário nos e-mails:</strong> se o arquivo de calendário não puder ser gravado, o problema é registrado no log e o e-mail é enviado mesmo assim.</li>
-<li class=""><strong>Telas de administração mais seguras:</strong> escape e tratamento de requisições mais rigorosos nas telas de administração e no link do arquivo de calendário.</li>
+<li class=""><strong>Telas de administração mais seguras:</strong> escape mais rigoroso e tratamento de requisições mais rígido nas telas de administração e no link do arquivo de calendário.</li>
 </ul>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="vindo-de-uma-versão-anterior">Vindo de uma versão anterior<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-2-0#vindo-de-uma-vers%C3%A3o-anterior" class="hash-link" aria-label="Link direto para Vindo de uma versão anterior" title="Link direto para Vindo de uma versão anterior" translate="no">​</a></h2>
 <p>As versões anteriores eram distribuídas de forma privada com outro nome. O MHM Temzilo 1.2.0 é instalado do zero: ele não lê os
 dados dessas versões.</p>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MHM Temzilo 1.2.1]]></title>
+        <id>https://MaxHandMade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-2-1</id>
+        <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-2-1"/>
+        <updated>2026-11-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A primeira versão no WordPress.org, com traduções para francês, português (Brasil), italiano, holandês e polonês.]]></summary>
+        <content type="html"><![CDATA[<p>O MHM Temzilo 1.2.1 é a primeira versão no WordPress.org. É um plugin gratuito: instale-o pelo diretório de plugins e as atualizações
+chegam como em qualquer outro plugin do WordPress.org. Esta versão adiciona mais cinco idiomas; nada mais muda na sua loja.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="novidades">Novidades<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-2-1#novidades" class="hash-link" aria-label="Link direto para Novidades" title="Link direto para Novidades" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>No WordPress.org como MHM Temzilo.</strong> Instale-o em <strong>Plugins → Adicionar plugin</strong> pesquisando por <strong>MHM Temzilo</strong>. Consulte
+<a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/pt-BR/docs/getting-started/installation">Instalação</a>.</li>
+<li class=""><strong>Mais cinco idiomas:</strong> francês, português (Brasil), italiano, holandês e polonês foram incluídos junto com turco, alemão e
+espanhol. As telas de administração, o seletor de horário na finalização da compra e os e-mails seguem o idioma do seu site. Essas traduções (e
+as de alemão e espanhol) são traduções automáticas aguardando revisão por falantes nativos; correções são bem-vindas no translate.wordpress.org.</li>
+<li class=""><strong>Documentação nos mesmos idiomas.</strong> Este site agora está disponível nos nove idiomas — use o menu de idiomas no topo.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="vindo-da-120">Vindo da 1.2.0<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-2-1#vindo-da-120" class="hash-link" aria-label="Link direto para Vindo da 1.2.0" title="Link direto para Vindo da 1.2.0" translate="no">​</a></h2>
+<p>Atualize normalmente: suas configurações, produtos e agendamentos permanecem como estão.</p>]]></content>
     </entry>
 </feed>

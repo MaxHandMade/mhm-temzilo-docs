@@ -12,14 +12,13 @@
         <id>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-2-0</id>
         <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-2-0"/>
         <updated>2026-11-30T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[The first release on WordPress.org. Capacity per product lets several customers book the same time; German and Spanish translations are included.]]></summary>
-        <content type="html"><![CDATA[<p>MHM Temzilo 1.2.0 is the first release on WordPress.org. It is a free plugin: install it from the plugin directory and updates
-arrive like any other WordPress.org plugin. The biggest new feature is <strong>capacity</strong>: a product can now let several customers
+        <summary type="html"><![CDATA[The first public release as MHM Temzilo. Capacity per product lets several customers book the same time; German and Spanish translations are included.]]></summary>
+        <content type="html"><![CDATA[<p>MHM Temzilo 1.2.0 is the first public release under the new name, published on GitHub. The WordPress.org release followed
+with <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-2-1">1.2.1</a>. The biggest new feature is <strong>capacity</strong>: a product can now let several customers
 book the same time.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="new">New<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-2-0#new" class="hash-link" aria-label="Direct link to New" title="Direct link to New" translate="no">​</a></h2>
 <ul>
-<li class=""><strong>On WordPress.org as MHM Temzilo.</strong> Install it from <strong>Plugins → Add Plugin</strong> by searching for <strong>MHM Temzilo</strong>. See
-<a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/docs/getting-started/installation">Installation</a>.</li>
+<li class=""><strong>New name: MHM Temzilo</strong> (slug <code>mhm-temzilo</code>). See <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/docs/getting-started/installation">Installation</a>.</li>
 <li class=""><strong>Capacity per product.</strong> Up to 50 customers can book the same time — set <strong>Capacity (seats per time)</strong> on the product's
 Temzilo tab (default 1). The time picker shows the seats left, and <strong>Temzilo → Appointments</strong> shows booked and total seats.
 Lowering the capacity keeps existing bookings and blocks new ones above the limit; raising it applies to times that have no
@@ -36,5 +35,25 @@ other sees that the time was just taken and can choose again — never an error 
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="coming-from-an-earlier-version">Coming from an earlier version<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-2-0#coming-from-an-earlier-version" class="hash-link" aria-label="Direct link to Coming from an earlier version" title="Direct link to Coming from an earlier version" translate="no">​</a></h2>
 <p>Earlier versions were distributed privately under a different name. MHM Temzilo 1.2.0 installs fresh: it does not read their
 data.</p>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MHM Temzilo 1.2.1]]></title>
+        <id>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-2-1</id>
+        <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-2-1"/>
+        <updated>2026-11-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The first release on WordPress.org, with French, Portuguese (Brazil), Italian, Dutch and Polish translations.]]></summary>
+        <content type="html"><![CDATA[<p>MHM Temzilo 1.2.1 is the first release on WordPress.org. It is a free plugin: install it from the plugin directory and updates
+arrive like any other WordPress.org plugin. This release adds five more languages; nothing else changes for your shop.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="new">New<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-2-1#new" class="hash-link" aria-label="Direct link to New" title="Direct link to New" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>On WordPress.org as MHM Temzilo.</strong> Install it from <strong>Plugins → Add Plugin</strong> by searching for <strong>MHM Temzilo</strong>. See
+<a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/docs/getting-started/installation">Installation</a>.</li>
+<li class=""><strong>Five more languages:</strong> French, Portuguese (Brazil), Italian, Dutch and Polish are included next to Turkish, German and
+Spanish. The admin screens, the time picker at checkout and the emails follow your site language. These translations (and
+German and Spanish) are machine translations awaiting native review; corrections are welcome on translate.wordpress.org.</li>
+<li class=""><strong>Documentation in the same languages.</strong> This site is now available in all nine languages — use the language menu at the top.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="coming-from-120">Coming from 1.2.0<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-2-1#coming-from-120" class="hash-link" aria-label="Direct link to Coming from 1.2.0" title="Direct link to Coming from 1.2.0" translate="no">​</a></h2>
+<p>Update as usual: your settings, products and appointments stay as they are.</p>]]></content>
     </entry>
 </feed>
