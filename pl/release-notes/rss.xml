@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="rss.xsl"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>MHM Temzilo Documentation Blog</title>
+        <link>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes</link>
+        <description>MHM Temzilo Documentation Blog</description>
+        <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>pl</language>
+        <item>
+            <title><![CDATA[MHM Temzilo 1.2.0]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-2-0</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-2-0</guid>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Pierwsze wydanie w WordPress.org. Pojemność dla każdego produktu pozwala kilku klientom zarezerwować ten sam termin; dołączono tłumaczenia na niemiecki i hiszpański.]]></description>
+            <content:encoded><![CDATA[<p>MHM Temzilo 1.2.0 to pierwsze wydanie w WordPress.org. To darmowa wtyczka: zainstaluj ją z katalogu wtyczek, a aktualizacje
+będą przychodzić jak w każdej innej wtyczce z WordPress.org. Największą nowością jest <strong>pojemność</strong>: produkt może teraz pozwolić kilku klientom
+zarezerwować ten sam termin.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="nowości">Nowości<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-2-0#nowo%C5%9Bci" class="hash-link" aria-label="Bezpośredni link do Nowości" title="Bezpośredni link do Nowości" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>W WordPress.org jako MHM Temzilo.</strong> Zainstaluj ją w <strong>Wtyczki → Dodaj wtyczkę</strong>, wyszukując <strong>MHM Temzilo</strong>. Zobacz
+<a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/pl/docs/getting-started/installation">Instalacja</a>.</li>
+<li class=""><strong>Pojemność dla każdego produktu.</strong> Do 50 klientów może zarezerwować ten sam termin — ustaw <strong>Pojemność (miejsca na termin)</strong> na karcie
+Temzilo produktu (domyślnie 1). Wybór terminu pokazuje liczbę wolnych miejsc, a <strong>Temzilo → Wizyty</strong> pokazuje miejsca zarezerwowane i łączną liczbę miejsc.
+Zmniejszenie pojemności zachowuje istniejące rezerwacje i blokuje nowe ponad limit; zwiększenie jej dotyczy terminów, które nie mają
+jeszcze rezerwacji. Zobacz <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/pl/docs/configuration/bookable-product#capacity">Pojemność</a>.</li>
+<li class=""><strong>Tłumaczenia na niemiecki i hiszpański</strong> są dołączone obok tureckiego.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="zmiany">Zmiany<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-2-0#zmiany" class="hash-link" aria-label="Bezpośredni link do Zmiany" title="Bezpośredni link do Zmiany" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Ostatnie miejsce w tej samej chwili:</strong> gdy dwóch klientów zajmuje ostatnie miejsce w terminie w tej samej chwili, jeden je otrzymuje, a
+drugi widzi, że termin został właśnie zajęty, i może wybrać ponownie — nigdy nie pojawia się strona błędu.</li>
+<li class=""><strong>Plik kalendarza w e-mailach:</strong> jeśli nie można zapisać pliku kalendarza, problem jest zapisywany w logu, a e-mail i tak zostaje wysłany.</li>
+<li class=""><strong>Bezpieczniejsze ekrany administracyjne:</strong> bardziej rygorystyczne escapowanie i obsługa żądań na ekranach administracyjnych oraz w odnośniku do pliku kalendarza.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="przejście-z-wcześniejszej-wersji">Przejście z wcześniejszej wersji<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-2-0#przej%C5%9Bcie-z-wcze%C5%9Bniejszej-wersji" class="hash-link" aria-label="Bezpośredni link do Przejście z wcześniejszej wersji" title="Bezpośredni link do Przejście z wcześniejszej wersji" translate="no">​</a></h2>
+<p>Wcześniejsze wersje były rozpowszechniane prywatnie pod inną nazwą. MHM Temzilo 1.2.0 instaluje się od nowa: nie odczytuje ich
+danych.</p>]]></content:encoded>
+        </item>
+    </channel>
+</rss>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="rss.xsl"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>MHM Temzilo Documentation Blog</title>
+        <link>https://MaxHandMade.github.io/mhm-temzilo-docs/nl/release-notes</link>
+        <description>MHM Temzilo Documentation Blog</description>
+        <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>nl</language>
+        <item>
+            <title><![CDATA[MHM Temzilo 1.2.0]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-2-0</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-2-0</guid>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[De eerste release op WordPress.org. Met capaciteit per product kunnen meerdere klanten hetzelfde tijdslot boeken; Duitse en Spaanse vertalingen zijn inbegrepen.]]></description>
+            <content:encoded><![CDATA[<p>MHM Temzilo 1.2.0 is de eerste release op WordPress.org. Het is een gratis plugin: installeer hem vanuit de plugin-directory en updates
+komen binnen zoals bij elke andere WordPress.org-plugin. De grootste nieuwe functie is <strong>capaciteit</strong>: een product kan nu meerdere klanten
+hetzelfde tijdslot laten boeken.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="nieuw">Nieuw<a href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-2-0#nieuw" class="hash-link" aria-label="Direct link naar Nieuw" title="Direct link naar Nieuw" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Op WordPress.org als MHM Temzilo.</strong> Installeer hem via <strong>Plugins → Plugin toevoegen</strong> door te zoeken naar <strong>MHM Temzilo</strong>. Zie
+<a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/docs/getting-started/installation">Installatie</a>.</li>
+<li class=""><strong>Capaciteit per product.</strong> Tot 50 klanten kunnen hetzelfde tijdslot boeken — stel <strong>Capaciteit (plaatsen per tijdslot)</strong> in op het Temzilo-tabblad
+van het product (standaard 1). De tijdkiezer toont de resterende plaatsen en <strong>Temzilo → Afspraken</strong> toont geboekte en totale plaatsen.
+Als je de capaciteit verlaagt, blijven bestaande boekingen behouden en worden nieuwe boven de limiet geblokkeerd; een verhoging geldt voor tijdsloten die nog geen
+boekingen hebben. Zie <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/docs/configuration/bookable-product#capacity">Capaciteit</a>.</li>
+<li class=""><strong>Duitse en Spaanse vertalingen</strong> zijn naast de Turkse inbegrepen.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="gewijzigd">Gewijzigd<a href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-2-0#gewijzigd" class="hash-link" aria-label="Direct link naar Gewijzigd" title="Direct link naar Gewijzigd" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>De laatste plaats op hetzelfde moment:</strong> wanneer twee klanten op hetzelfde moment de laatste plaats van een tijdslot nemen, krijgt één van hen die en
+ziet de ander dat het tijdslot zojuist is bezet en kan opnieuw kiezen — nooit een foutpagina.</li>
+<li class=""><strong>Kalenderbestand in e-mails:</strong> als het kalenderbestand niet kan worden geschreven, wordt het probleem gelogd en wordt de e-mail toch verzonden.</li>
+<li class=""><strong>Veiligere beheerschermen:</strong> strengere escaping en verwerking van verzoeken op de beheerschermen en de link naar het kalenderbestand.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="overstappen-vanaf-een-eerdere-versie">Overstappen vanaf een eerdere versie<a href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-2-0#overstappen-vanaf-een-eerdere-versie" class="hash-link" aria-label="Direct link naar Overstappen vanaf een eerdere versie" title="Direct link naar Overstappen vanaf een eerdere versie" translate="no">​</a></h2>
+<p>Eerdere versies werden privé verspreid onder een andere naam. MHM Temzilo 1.2.0 wordt opnieuw geïnstalleerd: het leest hun
+gegevens niet.</p>]]></content:encoded>
+        </item>
+    </channel>
+</rss>

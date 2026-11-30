@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="atom.xsl"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://MaxHandMade.github.io/mhm-temzilo-docs/es/release-notes</id>
+    <title>MHM Temzilo Documentation Blog</title>
+    <updated>2026-11-30T00:00:00.000Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <link rel="alternate" href="https://MaxHandMade.github.io/mhm-temzilo-docs/es/release-notes"/>
+    <subtitle>MHM Temzilo Documentation Blog</subtitle>
+    <icon>https://MaxHandMade.github.io/mhm-temzilo-docs/es/img/favicon.png</icon>
+    <entry>
+        <title type="html"><![CDATA[MHM Temzilo 1.2.0]]></title>
+        <id>https://MaxHandMade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-2-0</id>
+        <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-2-0"/>
+        <updated>2026-11-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[La primera versión publicada en WordPress.org. La capacidad por producto permite que varios clientes reserven la misma franja horaria; incluye traducciones al alemán y al español.]]></summary>
+        <content type="html"><![CDATA[<p>MHM Temzilo 1.2.0 es la primera versión publicada en WordPress.org. Es un plugin gratuito: instálalo desde el directorio de plugins y las actualizaciones
+llegan como las de cualquier otro plugin de WordPress.org. La principal novedad es la <strong>capacidad</strong>: ahora un producto puede permitir que varios clientes
+reserven la misma franja horaria.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="novedades">Novedades<a href="https://maxhandmade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-2-0#novedades" class="hash-link" aria-label="Enlace directo al Novedades" title="Enlace directo al Novedades" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>En WordPress.org como MHM Temzilo.</strong> Instálalo desde <strong>Plugins → Añadir plugin</strong> buscando <strong>MHM Temzilo</strong>. Consulta
+<a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/es/docs/getting-started/installation">Instalación</a>.</li>
+<li class=""><strong>Capacidad por producto.</strong> Hasta 50 clientes pueden reservar la misma franja horaria: configura <strong>Capacidad (plazas por franja)</strong> en la pestaña
+Temzilo del producto (por defecto, 1). El selector de horas muestra las plazas restantes y <strong>Temzilo → Citas</strong> muestra las plazas reservadas y las totales.
+Reducir la capacidad mantiene las reservas existentes y bloquea las nuevas que superen el límite; aumentarla se aplica a las franjas que aún no tienen
+reservas. Consulta <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/es/docs/configuration/bookable-product#capacity">Capacidad</a>.</li>
+<li class=""><strong>Traducciones al alemán y al español</strong> incluidas junto a la turca.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="cambios">Cambios<a href="https://maxhandmade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-2-0#cambios" class="hash-link" aria-label="Enlace directo al Cambios" title="Enlace directo al Cambios" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>La última plaza en el mismo momento:</strong> cuando dos clientes cogen la última plaza de una franja en el mismo momento, uno la obtiene y el
+otro ve que la franja se acaba de ocupar y puede elegir de nuevo; nunca aparece una página de error.</li>
+<li class=""><strong>Archivo de calendario en los correos electrónicos:</strong> si no se puede escribir el archivo de calendario, el problema se registra y el correo electrónico se envía igualmente.</li>
+<li class=""><strong>Pantallas de administración más seguras:</strong> escapado y gestión de peticiones más estrictos en las pantallas de administración y en el enlace del archivo de calendario.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="si-vienes-de-una-versión-anterior">Si vienes de una versión anterior<a href="https://maxhandmade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-2-0#si-vienes-de-una-versi%C3%B3n-anterior" class="hash-link" aria-label="Enlace directo al Si vienes de una versión anterior" title="Enlace directo al Si vienes de una versión anterior" translate="no">​</a></h2>
+<p>Las versiones anteriores se distribuían de forma privada con otro nombre. MHM Temzilo 1.2.0 se instala desde cero: no lee sus
+datos.</p>]]></content>
+    </entry>
+</feed>
