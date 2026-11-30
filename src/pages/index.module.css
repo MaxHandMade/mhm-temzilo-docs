@@ -1,0 +1,84 @@
+/* Hero band in Temzilo colours: the dark navy of the banner (#0b1530) to the Temzilo purple (#5b5bd6), analogous to
+   Rentiva's navy -> turquoise and Currency Switcher's blue -> violet. White text on the lightest stop is 5.37:1. */
+.heroBanner {
+  background: linear-gradient(135deg, #0b1530 0%, #2b2b86 55%, #5b5bd6 100%);
+  /* Infima's .hero sets color: var(--ifm-hero-text-color) and wins the specificity tie with this module class, so the
+     variable is what has to change (same fix as the sibling sites). */
+  --ifm-hero-text-color: #fff;
+  color: #fff;
+  padding: 3rem 1rem 2.5rem;
+  text-align: center;
+}
+
+.heroTitle {
+  font-size: 2.25rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Docusaurus' `img:not(#\#):not(#\#) { max-width: 100% }` outranks any class rule on the <img>, so the 1000px ceiling
+   sits on a wrapper <div> (same as the sibling sites). */
+.heroBannerFrame {
+  max-width: 1000px;
+  margin: 1.5rem auto 0;
+}
+
+.heroBannerImage {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  max-width: 1000px;
+  margin: 3rem auto 0;
+  padding: 0 1rem;
+}
+
+.card {
+  display: block;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: var(--ifm-card-border-radius);
+  overflow: hidden;
+  color: inherit;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+  border-color: var(--ifm-color-primary);
+  box-shadow: 0 4px 16px rgb(0 0 0 / 0.08);
+  color: inherit;
+  text-decoration: none;
+}
+
+.card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  /* The checkout shot is portrait: keep its heading and day chips in view. */
+  object-position: top;
+  display: block;
+  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+}
+
+.cardBody {
+  padding: 1rem 1.25rem 1.5rem;
+}
+
+.cardBody p {
+  margin: 0;
+  color: var(--ifm-color-emphasis-800);
+}
+
+.requires {
+  max-width: 1000px;
+  margin: 2rem auto 3rem;
+  padding: 0 1rem;
+  text-align: center;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.95rem;
+}

@@ -1,0 +1,18 @@
+# <docs-relative-path> <heading-id>
+# Contract for plugin help links (the setup wizard links here): never rename; TR files keep the same ids.
+01-getting-started/setup-wizard.md step-1
+01-getting-started/setup-wizard.md step-2
+01-getting-started/setup-wizard.md step-3
+01-getting-started/setup-wizard.md step-4
+01-getting-started/setup-wizard.md step-5
+05-faq/faq.md picker-missing
+05-faq/faq.md no-free-times
+05-faq/faq.md time-zone
+05-faq/faq.md no-payment-method
+05-faq/faq.md held-vs-confirmed
+05-faq/faq.md too-many-holds
+05-faq/faq.md emails
+05-faq/faq.md uninstall
+02-configuration/settings.md emails
+03-daily-use/customer-checkout.md while-paying
+03-daily-use/appointments.md conflicts
