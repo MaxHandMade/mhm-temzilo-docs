@@ -1,0 +1,50 @@
+{
+  "link.title.Documentation": {
+    "message": "Documentatie",
+    "description": "The title of the footer links column with title=Documentation in the footer"
+  },
+  "link.title.Reference": {
+    "message": "Naslag",
+    "description": "The title of the footer links column with title=Reference in the footer"
+  },
+  "link.title.More": {
+    "message": "Meer",
+    "description": "The title of the footer links column with title=More in the footer"
+  },
+  "link.item.label.Quick start": {
+    "message": "Snel aan de slag",
+    "description": "The label of footer link with label=Quick start linking to /docs/getting-started/installation"
+  },
+  "link.item.label.Setup wizard": {
+    "message": "Installatiewizard",
+    "description": "The label of footer link with label=Setup wizard linking to /docs/getting-started/setup-wizard"
+  },
+  "link.item.label.Managing appointments": {
+    "message": "Afspraken beheren",
+    "description": "The label of footer link with label=Managing appointments linking to /docs/daily-use/appointments"
+  },
+  "link.item.label.FAQ": {
+    "message": "Veelgestelde vragen",
+    "description": "The label of footer link with label=FAQ linking to /docs/faq/faq"
+  },
+  "link.item.label.Getting help": {
+    "message": "Hulp krijgen",
+    "description": "The label of footer link with label=Getting help linking to /docs/support/support"
+  },
+  "link.item.label.Release Notes": {
+    "message": "Release-opmerkingen",
+    "description": "The label of footer link with label=Release Notes linking to /release-notes"
+  },
+  "link.item.label.WordPress.org plugin page": {
+    "message": "Pluginpagina op WordPress.org",
+    "description": "The label of footer link with label=WordPress.org plugin page linking to https://wordpress.org/plugins/mhm-temzilo/"
+  },
+  "link.item.label.Support forum": {
+    "message": "Ondersteuningsforum",
+    "description": "The label of footer link with label=Support forum linking to https://wordpress.org/support/plugin/mhm-temzilo/"
+  },
+  "copyright": {
+    "message": "Copyright © 2026 MaxHandMade.",
+    "description": "The footer copyright"
+  }
+}

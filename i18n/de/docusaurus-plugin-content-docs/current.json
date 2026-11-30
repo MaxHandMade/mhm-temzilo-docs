@@ -1,0 +1,46 @@
+{
+  "version.label": {
+    "message": "Nächste",
+    "description": "The label for version current"
+  },
+  "sidebar.docsSidebar.category.Getting started": {
+    "message": "Erste Schritte",
+    "description": "The label for category 'Getting started' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.Getting started.link.generated-index.description": {
+    "message": "Installiere Temzilo und schließe die Einrichtung in wenigen Minuten ab.",
+    "description": "The generated-index page description for category 'Getting started' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.Configuration": {
+    "message": "Konfiguration",
+    "description": "The label for category 'Configuration' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.Configuration.link.generated-index.description": {
+    "message": "Arbeitszeiten, buchbare Produkte und allgemeine Einstellungen.",
+    "description": "The generated-index page description for category 'Configuration' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.Daily use": {
+    "message": "Täglicher Gebrauch",
+    "description": "The label for category 'Daily use' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.Daily use.link.generated-index.description": {
+    "message": "Was deine Kunden sehen und wie du Termine verwaltest.",
+    "description": "The generated-index page description for category 'Daily use' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.Support": {
+    "message": "Support",
+    "description": "The label for category 'Support' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.Support.link.generated-index.description": {
+    "message": "Hier bekommst du Hilfe zu Temzilo.",
+    "description": "The generated-index page description for category 'Support' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.FAQ": {
+    "message": "FAQ",
+    "description": "The label for category 'FAQ' in sidebar 'docsSidebar'"
+  },
+  "sidebar.docsSidebar.category.FAQ.link.generated-index.description": {
+    "message": "Antworten auf die häufigsten Fragen von Shop-Betreibern.",
+    "description": "The generated-index page description for category 'FAQ' in sidebar 'docsSidebar'"
+  }
+}

@@ -28,10 +28,17 @@ const config = {
 
   i18n: {
     defaultLocale: 'en',
-    locales: ['en', 'tr'],
+    locales: ['en', 'tr', 'de', 'es', 'fr', 'pt-BR', 'it', 'nl', 'pl'],
     localeConfigs: {
       en: { label: 'English', htmlLang: 'en-US' },
       tr: { label: 'Türkçe', htmlLang: 'tr-TR' },
+      de: { label: 'Deutsch', htmlLang: 'de-DE' },
+      es: { label: 'Español', htmlLang: 'es-ES' },
+      fr: { label: 'Français', htmlLang: 'fr-FR' },
+      'pt-BR': { label: 'Português (Brasil)', htmlLang: 'pt-BR' },
+      it: { label: 'Italiano', htmlLang: 'it-IT' },
+      nl: { label: 'Nederlands', htmlLang: 'nl-NL' },
+      pl: { label: 'Polski', htmlLang: 'pl-PL' },
     },
   },
 
@@ -132,8 +139,8 @@ const config = {
     ],
     [
       require.resolve('@easyops-cn/docusaurus-search-local'),
-      // Same options as the sibling docs sites: both locales indexed, release notes findable.
-      { hashed: true, language: ['en', 'tr'], indexBlog: true },
+      // Every site locale is indexed (pt covers pt-BR); release notes findable.
+      { hashed: true, language: ['en', 'tr', 'de', 'es', 'fr', 'pt', 'it', 'nl', 'pl'], indexBlog: true },
     ],
   ],
 };

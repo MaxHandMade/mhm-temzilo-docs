@@ -1,0 +1,69 @@
+---
+sidebar_position: 2
+title: "Termine verwalten"
+description: "Die Terminliste, die Termindetails, Termine manuell hinzufügen, Uhrzeiten ändern, stornieren und exportieren."
+---
+
+# Termine verwalten
+
+## Die Terminliste
+
+**Temzilo → Termine** öffnet sich mit vier Zählern – **Heute**, **Diese Woche**, **Zahlung ausstehend** und **Zahlung vor Ort** – und der
+Liste in vier Tabs: **Heute**, **Anstehend**, **Vergangen** und **Storniert**.
+
+![Temzilo → Termine](/img/docs/admin/appointments-en.webp)
+
+Jede Zeile zeigt Datum und Uhrzeit, Kunde und Telefonnummer, die Dienstleistung, den Terminstatus, den Zahlungsstatus und die Bestellung.
+In der Zeile kannst du den Termin **Öffnen**, die **Uhrzeit ändern** oder **Abbrechen**. Alle Uhrzeiten beziehen sich auf die Zeitzone deiner Website (angezeigt unter
+der Liste).
+
+### Gebuchte Plätze {#seats}
+
+Bei Produkten mit einer [Kapazität](../02-configuration/bookable-product.md#capacity) von mehr als einem Platz zeigt die Liste eine
+Spalte **Gebucht**: die gebuchten und die gesamten Plätze dieser Uhrzeit, zum Beispiel **1 / 3**. Die Spalte erscheint, sobald ein aufgeführter
+Termin zu einer Uhrzeit mit mehr als einem Platz gehört; ist die Kapazität überall eins, sieht die Liste wie oben aus. Jeder Kunde, der einen Platz bucht,
+hat eine eigene Terminzeile.
+
+![Die Spalte „Gebucht“ in der Terminliste](/img/docs/admin/appointments-capacity-en.webp)
+
+### Status
+
+- **Vorgemerkt** – der Kunde bezahlt gerade; die Uhrzeit (bzw. sein Platz) wird für ihn freigehalten.
+- **Bestätigt** – gebucht.
+- **Abgeschlossen** / **Nicht erschienen** – von dir nach dem Termin markiert.
+- **Storniert**.
+- **Abgelaufen** – die Zahlung ist nicht innerhalb der Vormerkungszeit eingegangen; die Uhrzeit wurde wieder freigegeben.
+- **Konflikt** – eine verspätete Zahlung ist eingegangen, aber die Uhrzeit war bereits vergeben (siehe [unten](#conflicts)).
+
+## Die Termindetails
+
+Klicke auf **Öffnen**, um den Kunden, die Dienstleistung, den Ort, die Bestellung, die Anzahl der genutzten Änderungen und den vollständigen **Verlauf** des
+Termins zu sehen.
+
+![Die Details eines Termins](/img/docs/admin/appointment-detail-en.webp)
+
+Hier kannst du:
+
+- **Uhrzeit ändern** – einen neuen Tag und eine neue Uhrzeit wählen. Zuerst wird die neue Uhrzeit gesperrt, dann die alte freigegeben, sodass sie niemand
+  zwischendurch belegen kann. Aktiviere **Neue Uhrzeit per E-Mail an den Kunden senden**, um die E-Mail *Buchungszeit geändert* zu senden, und **Als Änderung zählen**,
+  wenn der Kunde die Änderung gewünscht hat.
+- **Als abgeschlossen markieren** oder **Als nicht erschienen markieren** nach dem Termin.
+- **Termin stornieren …** – die Uhrzeit wird wieder frei (ein Termin mit *Konflikt* hatte nie eine Uhrzeit vorgemerkt, daher wird nichts frei).
+- Bei einer Bestellung per Banküberweisung, deren Zahlung aussteht, **das Zahlungsfenster verlängern**.
+
+## Einen Termin manuell hinzufügen
+
+Für telefonische Buchungen oder Laufkundschaft klickst du auf **+ Termin hinzufügen**, wählst die Dienstleistung und eine freie Uhrzeit und gibst den Namen des Kunden
+(Pflichtfeld), die Telefonnummer und die E-Mail-Adresse ein.
+Der Termin wird ohne WooCommerce-Bestellung angelegt und als **Manuell** markiert.
+
+## Exportieren
+
+**CSV-Datei exportieren** lädt die Liste herunter. Die Datei öffnet sich korrekt in Excel mit türkischen Einstellungen (UTF-8, Trennzeichen `;`), und die Zellen werden
+gegen Tabellenformeln abgesichert.
+
+## Verspätete Zahlungen und Konflikte {#conflicts}
+
+Manchmal geht eine Zahlung erst ein, nachdem ihre Vormerkung abgelaufen ist. Ist die Uhrzeit noch frei, bucht Temzilo sie erneut. Hat inzwischen jemand anderes
+sie belegt, wird der Termin als Konflikt markiert und der Shop erhält die E-Mail **Buchungskonflikt**: Erstatte die Bestellung oder lege
+manuell eine neue Uhrzeit fest.

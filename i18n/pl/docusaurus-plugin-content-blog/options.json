@@ -1,0 +1,14 @@
+{
+  "title": {
+    "message": "Informacje o wydaniach",
+    "description": "The title for the blog used in SEO"
+  },
+  "description": {
+    "message": "Co zmienia się w twoim sklepie w każdym wydaniu MHM Temzilo.",
+    "description": "The description for the blog used in SEO"
+  },
+  "sidebar.title": {
+    "message": "Wszystkie wydania",
+    "description": "The label for the left sidebar"
+  }
+}

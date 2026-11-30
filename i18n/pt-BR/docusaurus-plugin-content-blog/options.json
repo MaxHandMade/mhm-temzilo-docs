@@ -1,0 +1,14 @@
+{
+  "title": {
+    "message": "Notas de versão",
+    "description": "The title for the blog used in SEO"
+  },
+  "description": {
+    "message": "O que muda na sua loja em cada versão do MHM Temzilo.",
+    "description": "The description for the blog used in SEO"
+  },
+  "sidebar.title": {
+    "message": "Todas as versões",
+    "description": "The label for the left sidebar"
+  }
+}

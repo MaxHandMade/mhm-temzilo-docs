@@ -1,0 +1,14 @@
+{
+  "title": {
+    "message": "Releaseopmerkingen",
+    "description": "The title for the blog used in SEO"
+  },
+  "description": {
+    "message": "Wat er in elke release van MHM Temzilo verandert voor je winkel.",
+    "description": "The description for the blog used in SEO"
+  },
+  "sidebar.title": {
+    "message": "Alle releases",
+    "description": "The label for the left sidebar"
+  }
+}

@@ -1,0 +1,69 @@
+---
+sidebar_position: 2
+title: "Gerenciando agendamentos"
+description: "A lista de agendamentos, os detalhes do agendamento, como adicionar agendamentos manualmente, alterar horários, cancelar e exportar."
+---
+
+# Gerenciando agendamentos
+
+## A lista de agendamentos
+
+**Temzilo → Agendamentos** abre com quatro contadores — **Hoje**, **Esta semana**, **Aguardando pagamento** e **Pagar no local** — e a
+lista em quatro abas: **Hoje**, **Próximos**, **Passados** e **Cancelado**.
+
+![Temzilo → Agendamentos](/img/docs/admin/appointments-en.webp)
+
+Cada linha mostra a data e o horário, o cliente e o telefone, o serviço, o status do agendamento, o status do pagamento e o pedido.
+Na linha, você pode **Abrir** o agendamento, **Alterar horário** ou **Cancelar**. Todos os horários estão no fuso horário do seu site (exibido abaixo
+da lista).
+
+### Vagas reservadas {#seats}
+
+Para produtos com [capacidade](../02-configuration/bookable-product.md#capacity) de mais de uma vaga, a lista mostra uma coluna
+**Reservadas**: as vagas reservadas e o total de vagas daquele horário, por exemplo **1 / 3**. A coluna aparece assim que um agendamento
+listado pertence a um horário com mais de uma vaga; com capacidade um em todos os lugares, a lista fica como mostrado acima. Cada cliente que reserva uma vaga
+tem sua própria linha de agendamento.
+
+![A coluna Reservadas na lista de agendamentos](/img/docs/admin/appointments-capacity-en.webp)
+
+### Status
+
+- **Bloqueado** — o cliente está pagando; o horário (ou a vaga dele) fica guardado para ele.
+- **Confirmado** — reservado.
+- **Concluído** / **Não compareceu** — marcado por você após o agendamento.
+- **Cancelado**.
+- **Expirado** — o pagamento não chegou dentro do tempo de bloqueio provisório; o horário foi liberado novamente.
+- **Conflito** — um pagamento atrasado chegou, mas o horário já estava ocupado (veja [abaixo](#conflicts)).
+
+## Os detalhes do agendamento
+
+Clique em **Abrir** para ver o cliente, o serviço, o local, o pedido, o número de alterações utilizadas e o **Histórico** completo do
+agendamento.
+
+![Os detalhes de um agendamento](/img/docs/admin/appointment-detail-en.webp)
+
+A partir daqui, você pode:
+
+- **Alterar horário** — escolher um novo dia e horário. O novo horário é travado primeiro e só então o antigo é liberado, para que ninguém possa ocupá-lo
+  nesse intervalo. Marque **Enviar o novo horário por e-mail ao cliente** para enviar o e-mail *Horário da reserva alterado* e **Contar como alteração**
+  quando o cliente tiver solicitado a mudança.
+- **Marcar como concluído** ou **Marcar como não compareceu** após o agendamento.
+- **Cancelar agendamento…** — o horário é liberado novamente (um agendamento em *Conflito* nunca bloqueou um horário, então nada é liberado).
+- Para um pedido por transferência bancária que está aguardando pagamento, **estender o prazo de pagamento**.
+
+## Adicionando um agendamento manualmente
+
+Para reservas por telefone ou presenciais, clique em **+ Adicionar agendamento**, escolha o serviço e um horário livre e informe o nome do cliente
+(obrigatório), o telefone e o e-mail.
+O agendamento é criado sem um pedido do WooCommerce e marcado como **Manual**.
+
+## Exportando
+
+**Exportar CSV** baixa a lista. O arquivo abre corretamente no Excel com configurações turcas (UTF-8, separador `;`) e as células são
+protegidas contra fórmulas de planilha.
+
+## Pagamentos atrasados e conflitos {#conflicts}
+
+Às vezes, um pagamento chega depois que o bloqueio provisório expirou. Se o horário ainda estiver livre, o Temzilo o reserva novamente. Se outra pessoa o tiver ocupado
+nesse meio-tempo, o agendamento é marcado como conflito e a loja recebe o e-mail **Conflito de reserva**: reembolse o pedido ou defina
+um novo horário manualmente.

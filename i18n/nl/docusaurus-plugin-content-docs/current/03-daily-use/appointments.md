@@ -1,0 +1,69 @@
+---
+sidebar_position: 2
+title: "Afspraken beheren"
+description: "De afsprakenlijst, de afspraakdetails, handmatig afspraken toevoegen, tijden wijzigen, annuleren en exporteren."
+---
+
+# Afspraken beheren
+
+## De afsprakenlijst
+
+**Temzilo → Afspraken** opent met vier tellers — **Vandaag**, **Deze week**, **Wacht op betaling** en **Ter plaatse betalen** — en de
+lijst in vier tabbladen: **Vandaag**, **Aankomend**, **Afgelopen** en **Geannuleerd**.
+
+![Temzilo → Afspraken](/img/docs/admin/appointments-en.webp)
+
+Elke rij toont de datum en tijd, de klant en het telefoonnummer, de dienst, de afspraakstatus, de betaalstatus en de bestelling.
+Vanuit de rij kun je de afspraak **Openen**, de **Tijd wijzigen** of **Annuleren**. Alle tijden staan in de tijdzone van je site (weergegeven onder
+de lijst).
+
+### Geboekte plaatsen {#seats}
+
+Voor producten met een [capaciteit](../02-configuration/bookable-product.md#capacity) van meer dan één plaats toont de lijst een
+kolom **Geboekt**: de geboekte en totale plaatsen van dat tijdslot, bijvoorbeeld **1 / 3**. De kolom verschijnt zodra een vermelde
+afspraak bij een tijdslot met meer dan één plaats hoort; met overal capaciteit één ziet de lijst er uit zoals hierboven. Elke klant die een plaats boekt,
+heeft een eigen afspraakrij.
+
+![De kolom Geboekt in de afsprakenlijst](/img/docs/admin/appointments-capacity-en.webp)
+
+### Statussen
+
+- **Tijdelijk geblokkeerd** — de klant is aan het betalen; het tijdslot (of diens plaats) wordt voor hem vastgehouden.
+- **Bevestigd** — geboekt.
+- **Voltooid** / **Niet verschenen** — door jou gemarkeerd na de afspraak.
+- **Geannuleerd**.
+- **Verlopen** — de betaling is niet binnen de blokkeringstijd binnengekomen; het tijdslot is weer vrijgegeven.
+- **Conflict** — er kwam een late betaling binnen, maar het tijdslot was al bezet (zie [hieronder](#conflicts)).
+
+## De afspraakdetails
+
+Klik op **Openen** om de klant, dienst, locatie, bestelling, het aantal gebruikte wijzigingen en de volledige **Geschiedenis** van de
+afspraak te zien.
+
+![De details van een afspraak](/img/docs/admin/appointment-detail-en.webp)
+
+Vanaf hier kun je:
+
+- **Tijd wijzigen** — kies een nieuwe dag en tijd. Het nieuwe tijdslot wordt eerst vastgezet en daarna wordt het oude vrijgegeven, zodat niemand het
+  tussendoor kan pakken. Vink **Nieuwe tijd naar de klant e-mailen** aan om de e-mail *Boekingstijd gewijzigd* te versturen, en **Als wijziging meetellen**
+  wanneer de klant erom heeft gevraagd.
+- **Als voltooid markeren** of **Als niet verschenen markeren** na de afspraak.
+- **Afspraak annuleren…** — het tijdslot komt weer vrij (een *Conflict*-afspraak heeft nooit een tijdslot vastgehouden, dus er komt niets vrij).
+- Voor een bestelling met bankoverschrijving die op betaling wacht, **het betaalvenster verlengen**.
+
+## Handmatig een afspraak toevoegen
+
+Voor telefonische boekingen of klanten die zonder afspraak binnenlopen, klik je op **+ Afspraak toevoegen**, kies je de dienst en een vrij tijdslot en vul je de naam van de klant
+(verplicht), het telefoonnummer en het e-mailadres in.
+De afspraak wordt aangemaakt zonder WooCommerce-bestelling en gemarkeerd als **Handmatig**.
+
+## Exporteren
+
+**CSV exporteren** downloadt de lijst. Het bestand opent correct in Excel met Turkse instellingen (UTF-8, scheidingsteken `;`) en cellen worden
+beveiligd tegen spreadsheetformules.
+
+## Late betalingen en conflicten {#conflicts}
+
+Soms komt een betaling binnen nadat de tijdelijke blokkering is verlopen. Als het tijdslot nog vrij is, boekt Temzilo het opnieuw. Als iemand anders het
+intussen heeft genomen, wordt de afspraak gemarkeerd als conflict en ontvangt de winkel de e-mail **Boekingsconflict**: betaal de bestelling terug of stel
+handmatig een nieuwe tijd in.
