@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="atom.xsl"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes</id>
+    <title>MHM Temzilo Documentation Blog</title>
+    <updated>2026-11-30T00:00:00.000Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <link rel="alternate" href="https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes"/>
+    <subtitle>MHM Temzilo Documentation Blog</subtitle>
+    <icon>https://MaxHandMade.github.io/mhm-temzilo-docs/img/favicon.png</icon>
+    <entry>
+        <title type="html"><![CDATA[MHM Temzilo 1.2.0]]></title>
+        <id>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-2-0</id>
+        <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-2-0"/>
+        <updated>2026-11-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The first release on WordPress.org. Capacity per product lets several customers book the same time; German and Spanish translations are included.]]></summary>
+        <content type="html"><![CDATA[<p>MHM Temzilo 1.2.0 is the first release on WordPress.org. It is a free plugin: install it from the plugin directory and updates
+arrive like any other WordPress.org plugin. The biggest new feature is <strong>capacity</strong>: a product can now let several customers
+book the same time.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="new">New<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-2-0#new" class="hash-link" aria-label="Direct link to New" title="Direct link to New" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>On WordPress.org as MHM Temzilo.</strong> Install it from <strong>Plugins → Add Plugin</strong> by searching for <strong>MHM Temzilo</strong>. See
+<a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/docs/getting-started/installation">Installation</a>.</li>
+<li class=""><strong>Capacity per product.</strong> Up to 50 customers can book the same time — set <strong>Capacity (seats per time)</strong> on the product's
+Temzilo tab (default 1). The time picker shows the seats left, and <strong>Temzilo → Appointments</strong> shows booked and total seats.
+Lowering the capacity keeps existing bookings and blocks new ones above the limit; raising it applies to times that have no
+bookings yet. See <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/docs/configuration/bookable-product#capacity">Capacity</a>.</li>
+<li class=""><strong>German and Spanish translations</strong> are included next to Turkish.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="changed">Changed<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-2-0#changed" class="hash-link" aria-label="Direct link to Changed" title="Direct link to Changed" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>The last seat at the same moment:</strong> when two customers take the last seat of a time at the same moment, one gets it and the
+other sees that the time was just taken and can choose again — never an error page.</li>
+<li class=""><strong>Calendar file in emails:</strong> if the calendar file cannot be written, the problem is logged and the email is still sent.</li>
+<li class=""><strong>Safer admin screens:</strong> stricter escaping and request handling on the admin screens and the calendar file link.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="coming-from-an-earlier-version">Coming from an earlier version<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-2-0#coming-from-an-earlier-version" class="hash-link" aria-label="Direct link to Coming from an earlier version" title="Direct link to Coming from an earlier version" translate="no">​</a></h2>
+<p>Earlier versions were distributed privately under a different name. MHM Temzilo 1.2.0 installs fresh: it does not read their
+data.</p>]]></content>
+    </entry>
+</feed>
