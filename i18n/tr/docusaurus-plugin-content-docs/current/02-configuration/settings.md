@@ -20,6 +20,11 @@ Her randevulu ürün; süresi, siparişteki saat sayısı ve fiyatlamasıyla (**
 **İptal ve değişiklik politikası** — metnin müşteriye saat seçicinin altında ve sipariş sayfasında randevuyla birlikte gösterilir.
 Boş bırakırsan hiçbir şey gösterilmez. Bir ürün bunu kendi metniyle değiştirebilir.
 
+## Müşteri değişiklikleri
+
+Müşterilerin kendi randevularını taşımasına ya da iptal etmesine izin ver; kesim saatlerini ve değişiklik sayısını sen belirlersin.
+Varsayılan olarak kapalıdır. Bkz. [Müşteri değişiklikleri](./customer-changes.md).
+
 ## Kişisel veriler
 
 - **Kişisel bilgileri saklama süresi** (varsayılan 24 ay, 1 ile 120 arası) — bu süreden sonra geçmiş randevuların adı, e-postası ve
@@ -28,7 +33,8 @@ Boş bırakırsan hiçbir şey gösterilmez. Bir ürün bunu kendi metniyle değ
   ayarları korur. Açıkken eklentiyi silmek onları kalıcı olarak kaldırır. WooCommerce siparişlerine hiç dokunulmaz.
 
 WordPress'in kendi **kişisel veri dışa aktarma ve silme** araçları (Araçlar → Kişisel verileri dışa aktar / Kişisel verileri sil)
-randevuları ve geçmişlerini de kapsar.
+randevuları ve geçmişlerini, ayrıca [randevu sorularının](./booking-questions.md#privacy) yanıtlarını da kapsar. Yanıtlar da aynı
+saklama süresine tabidir. Süreyi seçmeden önce ülkendeki saklama yükümlülüklerini kontrol et.
 
 ## E-postalar {#emails}
 
@@ -42,6 +48,8 @@ ve metnini düzenleyebilirsin (**WooCommerce e-posta ayarlarını aç** düğmes
 | Randevu saati değişti | Müşteri | Randevuyu taşıdın ve *Müşteriye yeni saati e-postayla bildir*'i işaretledin. |
 | Randevu iptal edildi | Müşteri | Bir randevu iptal edildi ya da havale süresi doldu. |
 | Yeni randevu | Mağaza | Sipariş başına bir kez, randevu onaylanınca. |
+| Randevu yönetim bağlantısı | Müşteri | Bir misafir randevuyu değiştirmek ya da iptal etmek için **Bana bağlantı gönder**'e bastı (bkz. [Müşteri değişiklikleri](./customer-changes.md)). Misafirlerin yapabilmesini istiyorsan açık tut. |
+| Müşteri randevuyu değiştirdi | Mağaza | Bir müşteri kendi randevusunu taşıdı ya da iptal etti. |
 | Randevu çakışması | Mağaza | Ödenmiş bir sipariş saatini koruyamadı (bkz. [Randevular](../03-daily-use/appointments.md#conflicts)). İade et ya da elle yeni saat ver. |
 
 Bu e-postalar bir takvim dosyası (.ics) taşır; iptal e-postası bir takvim iptali taşır, böylece randevu müşterinin takvim

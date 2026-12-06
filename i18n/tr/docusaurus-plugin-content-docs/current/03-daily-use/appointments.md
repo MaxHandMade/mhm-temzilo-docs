@@ -44,9 +44,14 @@ Buradan şunları yapabilirsin:
 - **Saati değiştir** — yeni bir gün ve saat seç. Önce yeni saat kilitlenir, sonra eskisi bırakılır; arada kimse alamaz. *Randevu
   saati değişti* e-postasını göndermek için **Müşteriye yeni saati e-postayla bildir**'i, değişikliği müşteri istediyse **Değişiklik
   hakkından düş (müşteri istedi)**'yi işaretle.
+- Hizmetin [randevu soruları](../02-configuration/booking-questions.md) varsa **Müşteri yanıtları**nı görmek.
 - Randevudan sonra **Tamamlandı işaretle** ya da **Gelmedi işaretle**.
 - **Randevuyu iptal et…** — saat yeniden açılır (*Çakışma* durumundaki bir randevu hiç saat tutmadığı için açılan bir şey olmaz).
 - Ödeme bekleyen bir havale siparişinde **ödeme süresini uzat**.
+
+Bir müşteri kendi randevusunu taşıdığında ya da iptal ettiğinde (bkz. [Müşteri değişiklikleri](../02-configuration/customer-changes.md))
+geçmişte *müşteri tarafından* yazar ve sana e-posta gelir. Müşterinin iptali WooCommerce siparişini değiştirmez: gerekirse iadeyi
+WooCommerce'te yap.
 
 ## Elle randevu eklemek
 
@@ -55,7 +60,7 @@ Telefonla ya da gelerek alınan randevular için **+ Randevu ekle**'ye tıkla, h
 
 ## Dışa aktarmak
 
-**CSV dışa aktar** listeyi indirir. Dosya Türkçe ayarlı Excel'de doğru açılır (UTF-8, `;` ayırıcı) ve hücreler elektronik tablo
+**CSV dışa aktar** listeyi indirir; randevu sorularının yanıtları **Yanıtlar** sütunundadır. Dosya Türkçe ayarlı Excel'de doğru açılır (UTF-8, `;` ayırıcı) ve hücreler elektronik tablo
 formüllerine karşı güvenli hâle getirilir.
 
 ## Geç ödemeler ve çakışmalar {#conflicts}

@@ -23,6 +23,8 @@ for more products, or to fine-tune one, open the product and go to **Product dat
 | **Location** | Optional. Shown with the appointment (for example an address or "Online"). |
 | **Earliest booking (hours ahead)** | Optional. Leave empty to use the general rule on Temzilo → Working hours. |
 | **Latest booking (days ahead)** | Optional, 1 to 62. Leave empty to use the general rule. |
+| **Customer changes** | Optional. Allow or forbid online changes for this service and set its own cut-off hours. See [Customer changes](./customer-changes.md). |
+| **Questions for the customer** | Optional. Up to 10 short questions at checkout. See [Booking questions](./booking-questions.md). |
 | **Cancellation and change policy** | Optional. Leave empty to use the general policy from Temzilo → Settings. |
 
 If a value is not valid (for example a length of 50 or 600 minutes), WooCommerce shows an error at the top of the product page — for

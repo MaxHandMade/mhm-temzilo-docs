@@ -23,6 +23,8 @@ da hazırlar; başka ürünler için ya da birini ince ayarlamak için ürünü 
 | **Yer** | İsteğe bağlı. Randevuyla birlikte gösterilir (örneğin bir adres ya da "Online"). |
 | **En erken randevu (saat sonrası)** | İsteğe bağlı. Boş bırakırsan Temzilo → Çalışma saatleri'ndeki genel kural geçerli olur. |
 | **En geç randevu (gün ileri)** | İsteğe bağlı, 1 ile 62 arası. Boş bırakırsan genel kural geçerli olur. |
+| **Müşteri değişiklikleri** | İsteğe bağlı. Bu hizmet için çevrim içi değişikliğe izin ver ya da verme ve kendi kesim saatlerini belirle. Bkz. [Müşteri değişiklikleri](./customer-changes.md). |
+| **Müşteriye sorular** | İsteğe bağlı. Ödeme sayfasında en fazla 10 kısa soru. Bkz. [Randevu soruları](./booking-questions.md). |
 | **İptal ve değişiklik politikası** | İsteğe bağlı. Boş bırakırsan Temzilo → Ayarlar'daki genel politika kullanılır. |
 
 Bir değer geçerli değilse (örneğin 50 ya da 600 dakikalık bir süre) WooCommerce ürün sayfasının üstünde bir hata gösterir — süre

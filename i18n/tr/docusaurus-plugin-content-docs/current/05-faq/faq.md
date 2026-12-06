@@ -61,6 +61,26 @@ Varsayılan olarak **korunur**: randevular, çalışma saatleri ve ayarlar verit
 bulursun. Eklentiyi silerken her şeyi kaldırmak için önce **Temzilo → Ayarlar**'da **Eklenti silinince tüm Temzilo verilerini sil**'i
 işaretle. WooCommerce siparişleri hiçbir zaman silinmez.
 
+## Müşteriler randevularını değiştirebilir ya da iptal edebilir mi? {#customer-changes}
+
+Yalnız sen izin verirsen. **Temzilo → Ayarlar**'dan müşteri değişikliklerini aç, sonra kesim saatlerini ve değişiklik sayısını belirle.
+Oturum açmış müşteriler sipariş sayfasındaki düğmeleri kullanır; misafirler **Bana bağlantı gönder**'e basar ve e-postayla, 30 dakika
+geçerli tek kullanımlık bir bağlantı alır. Müşterinin iptali saati açar ama WooCommerce siparişini hiçbir zaman değiştirmez ve hiçbir şey
+iade etmez: istersen iadeyi WooCommerce'te kendin yaparsın. Bkz. [Müşteri değişiklikleri](../02-configuration/customer-changes.md).
+
+## Temzilo kuponlarla çalışır mı? {#coupons}
+
+Evet. Yüzde kuponları ve ürün başına sabit tutarlı kuponlar WooCommerce tarafından fiyatın üzerine uygulanır. Ürün başına sabit tutarlı
+kupon WooCommerce'in kuralını izler: indirim adetle çarpılır, burada adet seçilen saat sayısıdır; yani indirim sipariş başına bir kez
+değil, saat başına bir kez uygulanır. %100 kupon siparişi ücretsiz yapar ve randevu hemen onaylanır. Bkz.
+[Kuponlar, vergiler ve faturalar](../02-configuration/coupons-taxes-invoices.md).
+
+## Temamda e-posta şablonlarını değiştirdim. Randevu yanıtları görünür mü? {#email-templates}
+
+Yeni şablonu kopyalayana kadar hayır. Değiştirdiğin şablonlar çalışmaya devam eder, ama yanıtları eklentinin `templates/emails/`
+klasöründeki güncel `mhmtemzilo-booking-details.php` dosyası (HTML ve düz metin) yazdırır. Onu yeniden temanın `woocommerce/emails/`
+klasörüne kopyala ve değişikliklerini tekrar uygula.
+
 ## Yardımı nereden alırım? {#help}
 
 WordPress.org'daki [MHM Temzilo destek forumundan](https://wordpress.org/support/plugin/mhm-temzilo/). Neleri yazman gerektiği

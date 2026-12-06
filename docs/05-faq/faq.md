@@ -59,6 +59,26 @@ By default it is **kept**: appointments, working hours and settings stay in the 
 Temzilo later. To remove everything when deleting the plugin, tick **Delete all Temzilo data when the plugin is deleted** on
 **Temzilo → Settings** first. WooCommerce orders are never deleted.
 
+## Can customers change or cancel their appointment? {#customer-changes}
+
+Only if you allow it. Turn on customer changes in **Temzilo → Settings**, then set the cut-off hours and the number of changes.
+Logged-in customers use the buttons on their order page; guests press **Send me a link** and get a one-time link by email, valid for
+30 minutes. A customer cancelling frees the time but never changes the WooCommerce order and refunds nothing: refund it in
+WooCommerce if you want to. See [Customer changes](../02-configuration/customer-changes.md).
+
+## Does Temzilo work with coupons? {#coupons}
+
+Yes. Percentage coupons and fixed-amount-per-product coupons are applied by WooCommerce on top of the price. A fixed-amount-per-product
+coupon follows WooCommerce's rule: the discount is multiplied by the quantity, here the number of chosen times, so it applies once
+per time and not once per order. A 100 % coupon makes the order free and the appointment is confirmed at once. See
+[Coupons, taxes and invoices](../02-configuration/coupons-taxes-invoices.md).
+
+## I changed the email templates in my theme. Do the booking answers show up? {#email-templates}
+
+Not until you copy the new template. Your overridden templates keep working, but the answers are printed by the updated
+`mhmtemzilo-booking-details.php` (HTML and plain text) in the plugin's `templates/emails/` folder. Copy it to your theme's
+`woocommerce/emails/` folder again and re-apply your changes.
+
 ## Where do I ask for help? {#help}
 
 In the [MHM Temzilo support forum](https://wordpress.org/support/plugin/mhm-temzilo/) on WordPress.org. See

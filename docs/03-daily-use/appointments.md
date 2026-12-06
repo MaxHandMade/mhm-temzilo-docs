@@ -47,9 +47,14 @@ From here you can:
 - **Change time** — pick a new day and time. The new time is locked first, then the old one is released, so nobody can take it in
   between. Tick **Email the new time to the customer** to send the *Booking time changed* email, and **Count this as a change**
   when the customer asked for it.
+- **Customer answers** to your [booking questions](../02-configuration/booking-questions.md), when the service has any.
 - **Mark completed** or **Mark no-show** after the appointment.
 - **Cancel appointment…** — the time opens again (a *Conflict* appointment never held a time, so nothing opens).
 - For a bank-transfer order that is awaiting payment, **extend the payment window**.
+
+When a customer moves or cancels their own appointment (see [Customer changes](../02-configuration/customer-changes.md)), the history
+says *by the customer* and you receive an email. A customer cancelling does not change the WooCommerce order: refund it in
+WooCommerce if needed.
 
 ## Adding an appointment by hand
 
@@ -59,7 +64,7 @@ The appointment is created without a WooCommerce order and marked **Manual**.
 
 ## Exporting
 
-**Export CSV** downloads the list. The file opens correctly in Excel with Turkish settings (UTF-8, `;` separator) and cells are
+**Export CSV** downloads the list, including the answers to booking questions in an **Answers** column. The file opens correctly in Excel with Turkish settings (UTF-8, `;` separator) and cells are
 made safe against spreadsheet formulas.
 
 ## Late payments and conflicts {#conflicts}

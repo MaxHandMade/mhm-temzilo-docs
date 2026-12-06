@@ -42,6 +42,11 @@ anlatıldığı gibi görünür.
 İki müşteri aynı boş saate (ya da bir saatin son boş yerine) bakıyor olabilir. Siparişi önce veren saati alır; ikincisi
 saatlerinden birinin az önce alındığını görür, boş saatler yenilenir ve **bilgileri doldurulmuş kalır**, yalnız yeniden seçer.
 
+### Sorular
+
+Hizmetin [randevu soruları](../02-configuration/booking-questions.md) varsa saat seçicinin altında **Birkaç soru** adlı bir bölüm çıkar.
+Gerekli sorular yanıtlanmadan sipariş verilemez.
+
 ## Müşteri öderken {#while-paying}
 
 | Ödeme | Saate ne olur |
@@ -59,6 +64,9 @@ Sipariş onay sayfası ve **Hesabım → Siparişler**, alınan her saat için t
 (.ics)** ve bir **Google Takvim** bağlantısı bulunur.
 
 ![Sipariş onay sayfasındaki randevu kartları](/img/docs/checkout/order-received-tr.webp)
+
+[Müşteri değişikliklerine](../02-configuration/customer-changes.md) izin verirsen kart, kesim anına kadar **Saati değiştir** ve
+**Randevuyu iptal et** düğmelerini de sunar; misafirler önce **Bana bağlantı gönder**'e basar.
 
 Müşteriye ayrıca e-postalar gider: randevu onaylandı, randevudan önce hatırlatma, saat değişti ve randevu iptal edildi — bkz.
 [Ayarlar ve e-postalar](../02-configuration/settings.md#emails).

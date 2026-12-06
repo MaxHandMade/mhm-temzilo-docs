@@ -43,6 +43,11 @@ Two customers can look at the same free time (or the last free seat of a time). 
 second sees that one of their times was just taken, the free times are refreshed and **their details stay filled in**, so they
 only choose again.
 
+### Questions
+
+If the service has [booking questions](../02-configuration/booking-questions.md), a section called **A few questions** appears under the
+time picker. Required questions must be answered before the order can be placed.
+
 ## While the customer pays {#while-paying}
 
 | Payment | What happens to the time |
@@ -60,6 +65,9 @@ time zone, service and its status (for example *Awaiting payment, your time slot
 **calendar file (.ics)** and a **Google Calendar** link.
 
 ![The appointment cards on the order confirmation page](/img/docs/checkout/order-received-en.webp)
+
+If you allow [customer changes](../02-configuration/customer-changes.md), the card also offers **Change time** and **Cancel
+appointment** until the cut-off; guests first press **Send me a link**.
 
 The customer also receives emails: booking confirmed, a reminder before the appointment, time changed and booking cancelled — see
 [Settings and emails](../02-configuration/settings.md#emails).
