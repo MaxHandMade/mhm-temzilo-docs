@@ -43,6 +43,11 @@ Dwóch klientów może oglądać ten sam wolny termin (lub ostatnie wolne miejsc
 drugi zobaczy, że jeden z jego terminów został właśnie zajęty, wolne terminy zostaną odświeżone, a **jego dane pozostaną wypełnione**, więc
 wystarczy, że wybierze ponownie.
 
+### Pytania
+
+Jeśli usługa ma [pytania do rezerwacji](../02-configuration/booking-questions.md), pod wyborem godzin pojawia się sekcja o nazwie **Kilka pytań**.
+Na wymagane pytania trzeba odpowiedzieć, zanim zamówienie będzie można złożyć.
+
 ## Podczas płatności klienta {#while-paying}
 
 | Płatność | Co dzieje się z terminem |
@@ -60,6 +65,8 @@ strefą czasową, usługą i jej statusem (na przykład *Oczekuje na płatność
 **plik kalendarza (.ics)** oraz link **Kalendarz Google**.
 
 ![Karty wizyt na stronie potwierdzenia zamówienia](/img/docs/checkout/order-received-en.webp)
+
+Jeśli zezwolisz na [zmiany klienta](../02-configuration/customer-changes.md), karta oferuje do terminu granicznego także **Zmień termin** i **Anuluj wizytę**; goście najpierw naciskają **Wyślij mi link**.
 
 Klient otrzymuje też e-maile: potwierdzenie rezerwacji, przypomnienie przed wizytą, zmiana terminu i anulowanie rezerwacji — zobacz
 [Ustawienia i e-maile](../02-configuration/settings.md#emails).

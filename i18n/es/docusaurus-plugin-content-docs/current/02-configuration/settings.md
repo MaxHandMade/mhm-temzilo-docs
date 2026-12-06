@@ -20,6 +20,11 @@ Cada producto reservable con su duración, horas por pedido y precio (**Fijo** o
 **Política de cancelación y cambios**: tu texto se muestra al cliente debajo del selector de hora y junto a la cita en la
 página del pedido. Déjalo vacío para no mostrar nada. Un producto puede sustituirlo por su propio texto.
 
+## Cambios del cliente
+
+Permite que los clientes muevan o cancelen sus propias citas, con horas límite y un número de cambios. Desactivado por defecto. Consulta
+[Cambios del cliente](./customer-changes.md).
+
 ## Datos personales
 
 - **Conservar los datos personales durante** (por defecto 24 meses, de 1 a 120): pasado este plazo, el nombre, el correo electrónico y el teléfono de las citas pasadas se
@@ -29,6 +34,9 @@ página del pedido. Déjalo vacío para no mostrar nada. Un producto puede susti
 
 Las herramientas propias de WordPress de **exportación y borrado de datos personales** (Herramientas → Exportar / Borrar datos personales) incluyen las citas y su
 historial.
+
+Los datos personales incluyen también las respuestas a las [preguntas de la reserva](./booking-questions.md#privacy), que se exportan y se borran junto con las citas y siguen el mismo periodo de conservación.
+Comprueba las obligaciones de conservación de tu país antes de elegirlo.
 
 ## Correos electrónicos {#emails}
 
@@ -42,6 +50,8 @@ Correos electrónicos** (el botón **Open WooCommerce email settings** te lleva 
 | Cambio de hora de la reserva | Cliente | Has movido la cita y has marcado *Email the new time to the customer*. |
 | Reserva cancelada | Cliente | Se cancela una cita o vence el plazo de una transferencia bancaria. |
 | Nueva reserva | Tienda | Una vez por pedido, cuando se confirma una reserva. |
+| Enlace para gestionar la cita | Cliente | Un invitado pulsó **Enviarme un enlace** para cambiar o cancelar una reserva (consulta [Cambios del cliente](./customer-changes.md)). Mantenlo activado si quieres que los invitados puedan hacerlo. |
+| El cliente cambió la cita | Tienda | Un cliente movió o canceló su propia reserva. |
 | Conflicto de reserva | Tienda | Un pedido pagado no ha podido conservar su hora (consulta [Citas](../03-daily-use/appointments.md#conflicts)). Haz un reembolso o asigna una nueva hora manualmente. |
 
 Estos correos electrónicos llevan un archivo de calendario (.ics); el correo de cancelación lleva una cancelación de calendario, de modo que la cita desaparece

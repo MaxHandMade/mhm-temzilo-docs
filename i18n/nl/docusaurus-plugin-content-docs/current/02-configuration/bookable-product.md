@@ -24,6 +24,8 @@ voor meer producten, of om een product te verfijnen, open je het product en ga j
 | **Vroegste boeking (uren vooruit)** | Optioneel. Laat leeg om de algemene regel onder Temzilo → Werktijden te gebruiken. |
 | **Laatste boeking (dagen vooruit)** | Optioneel, 1 tot 62. Laat leeg om de algemene regel te gebruiken. |
 | **Annulerings- en wijzigingsbeleid** | Optioneel. Laat leeg om het algemene beleid uit Temzilo → Instellingen te gebruiken. |
+| **Wijzigingen door klanten** | Optioneel. Sta online wijzigingen voor deze dienst toe of verbied ze, en stel eigen grensuren in. Zie [Wijzigingen door klanten](./customer-changes.md). |
+| **Vragen voor de klant** | Optioneel. Tot 10 korte vragen bij het afrekenen. Zie [Boekingsvragen](./booking-questions.md). |
 
 Als een waarde niet geldig is (bijvoorbeeld een lengte van 50 of 600 minuten), toont WooCommerce bovenaan de productpagina een foutmelding — voor
 de lengte: *Temzilo: de lengte van het tijdslot moet een veelvoud van 15 minuten zijn (15 tot 480).* — en wordt geen enkel Temzilo-veld opgeslagen, zodat

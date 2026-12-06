@@ -43,6 +43,11 @@ Twee klanten kunnen naar hetzelfde vrije tijdslot kijken (of naar de laatste vri
 tweede ziet dat een van zijn tijdsloten zojuist bezet is geraakt, de vrije tijdsloten worden vernieuwd en **zijn gegevens blijven ingevuld**, zodat hij
 alleen opnieuw hoeft te kiezen.
 
+### Vragen
+
+Heeft de dienst [boekingsvragen](../02-configuration/booking-questions.md), dan verschijnt onder de tijdkiezer een sectie met de naam **Een paar vragen**.
+Verplichte vragen moeten worden beantwoord voordat de bestelling kan worden geplaatst.
+
 ## Terwijl de klant betaalt {#while-paying}
 
 | Betaling | Wat er met het tijdslot gebeurt |
@@ -60,6 +65,8 @@ tijdzone, dienst en de status ervan (bijvoorbeeld *Wacht op betaling, je tijdslo
 **kalenderbestand (.ics)** en een link naar **Google Calendar**.
 
 ![De afspraakkaarten op de orderbevestigingspagina](/img/docs/checkout/order-received-en.webp)
+
+Als je [wijzigingen door klanten](../02-configuration/customer-changes.md) toestaat, biedt de kaart tot de deadline ook **Tijd wijzigen** en **Afspraak annuleren** aan; gasten drukken eerst op **Stuur me een link**.
 
 De klant ontvangt ook e-mails: boeking bevestigd, een herinnering vóór de afspraak, tijd gewijzigd en boeking geannuleerd — zie
 [Instellingen en e-mails](../02-configuration/settings.md#emails).

@@ -50,6 +50,10 @@ Da qui puoi:
 - **Segna come completato** o **Segna come non presentato** dopo l'appuntamento.
 - **Annulla appuntamento…** — la fascia oraria torna disponibile (un appuntamento in *Conflitto* non ha mai bloccato una fascia oraria, quindi non si libera nulla).
 - Per un ordine con bonifico bancario in attesa di pagamento, **prolungare il periodo di pagamento**.
+- **Risposte del cliente** alle tue [domande sulla prenotazione](../02-configuration/booking-questions.md), se il servizio ne ha.
+
+Quando un cliente sposta o annulla il proprio appuntamento (vedi [Modifiche del cliente](../02-configuration/customer-changes.md)), la cronologia dice *dal cliente* e ricevi un'e-mail. L'annullamento del cliente non cambia l'ordine WooCommerce:
+rimborsalo in WooCommerce se serve.
 
 ## Aggiungere un appuntamento manualmente
 
@@ -61,6 +65,8 @@ L'appuntamento viene creato senza un ordine WooCommerce e contrassegnato come **
 
 **Esporta CSV** scarica l'elenco. Il file si apre correttamente in Excel con impostazioni turche (UTF-8, separatore `;`) e le celle sono
 protette dalle formule dei fogli di calcolo.
+
+Le risposte alle domande sulla prenotazione compaiono nel file CSV, nella colonna **Risposte**.
 
 ## Pagamenti in ritardo e conflitti {#conflicts}
 

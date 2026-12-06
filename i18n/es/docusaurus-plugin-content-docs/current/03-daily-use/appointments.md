@@ -50,6 +50,10 @@ Desde aquí puedes:
 - **Marcar como completada** o **Marcar como «no se presentó»** después de la cita.
 - **Cancelar cita…**: la franja horaria vuelve a quedar libre (una cita en *Conflicto* nunca ha ocupado ninguna franja horaria, así que no se libera nada).
 - En un pedido por transferencia bancaria pendiente de pago, **ampliar el plazo de pago**.
+- **Respuestas del cliente** a tus [preguntas de la reserva](../02-configuration/booking-questions.md), si el servicio las tiene.
+
+Cuando un cliente mueve o cancela su propia cita (consulta [Cambios del cliente](../02-configuration/customer-changes.md)), el historial dice *por el cliente* y recibes un correo. Que el cliente cancele no cambia el pedido de WooCommerce:
+reembólsalo en WooCommerce si hace falta.
 
 ## Añadir una cita a mano
 
@@ -61,6 +65,8 @@ La cita se crea sin un pedido de WooCommerce y se marca como **Manual**.
 
 **Exportar en formato CSV** descarga la lista. El archivo se abre correctamente en Excel con la configuración turca (UTF-8, separador `;`) y las celdas
 se protegen frente a fórmulas de hoja de cálculo.
+
+Las respuestas a las preguntas de la reserva aparecen en el archivo CSV, en la columna **Respuestas**.
 
 ## Pagos tardíos y conflictos {#conflicts}
 

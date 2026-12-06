@@ -15,7 +15,7 @@ nasıl davrandığını listeler.
 |---|---|
 | **Yüzde indirimi** (sepet) | Seçilen saatlerin fiyatına uygulanır. Saat başına fiyat 100, üç saat ve %20 kupon ile toplam 3 × 100 × 0,8 = 240 olur. Üç saat her zamanki gibi tutulur. |
 | **Ürün başına sabit indirim** | WooCommerce bunu adetle çarpar. *Saat başına* fiyatlamada adet seçilen saat sayısıdır; yani indirim **sipariş başına bir kez değil, saat başına bir kez** uygulanır: üç saatte 10 indirim 30 indirim eder (fiyat 100 iken toplam 270). |
-| **%100 indirim** | Sipariş ücretsiz olur ve randevu **hemen onaylanır**. |
+| **%100 indirim** | Sipariş ücretsiz olur ve randevu **hemen onaylanır**; ödeme durumu **Ücretsiz** görünür. |
 
 Sepette kupon varken müşteri bir saat eklerse ya da çıkarırsa indirim yeniden hesaplanır ve önceden tutulan saat bırakılır.
 

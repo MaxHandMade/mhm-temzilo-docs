@@ -24,6 +24,8 @@ pour d’autres produits, ou pour en affiner un, ouvrez le produit et allez dans
 | **Réservation au plus tôt (heures à l’avance)** | Facultatif. Laissez vide pour utiliser la règle générale de Temzilo → Horaires de travail. |
 | **Réservation au plus tard (jours à l’avance)** | Facultatif, de 1 à 62. Laissez vide pour utiliser la règle générale. |
 | **Politique d’annulation et de modification** | Facultatif. Laissez vide pour utiliser la politique générale de Temzilo → Réglages. |
+| **Modifications par le client** | Facultatif. Autorisez ou interdisez les modifications en ligne pour ce service et fixez ses propres heures limites. Voir [Modifications par le client](./customer-changes.md). |
+| **Questions pour le client** | Facultatif. Jusqu’à 10 questions courtes au paiement. Voir [Questions de réservation](./booking-questions.md). |
 
 Si une valeur n’est pas valide (par exemple une durée de 50 ou 600 minutes), WooCommerce affiche une erreur en haut de la page du produit — pour
 la durée : *Temzilo : la durée du créneau doit être un multiple de 15 minutes (de 15 à 480).* — et aucun des champs Temzilo n’est enregistré ;

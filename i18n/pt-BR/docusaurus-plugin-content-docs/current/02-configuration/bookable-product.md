@@ -24,6 +24,8 @@ para outros produtos, ou para ajustar um deles, abra o produto e vá em **Dados 
 | **Reserva mais próxima (horas de antecedência)** | Opcional. Deixe em branco para usar a regra geral em Temzilo → Horário de trabalho. |
 | **Reserva mais distante (dias de antecedência)** | Opcional, de 1 a 62. Deixe em branco para usar a regra geral. |
 | **Política de cancelamento e alteração** | Opcional. Deixe em branco para usar a política geral de Temzilo → Configurações. |
+| **Alterações do cliente** | Opcional. Permita ou proíba alterações online para este serviço e defina as próprias horas-limite. Veja [Alterações do cliente](./customer-changes.md). |
+| **Perguntas para o cliente** | Opcional. Até 10 perguntas curtas no checkout. Veja [Perguntas do agendamento](./booking-questions.md). |
 
 Se um valor não for válido (por exemplo, uma duração de 50 ou 600 minutos), o WooCommerce exibe um erro no topo da página do produto — para
 a duração: *Temzilo: a duração do horário deve ser um múltiplo de 15 minutos (de 15 a 480).* — e nenhum dos campos do Temzilo é salvo, então

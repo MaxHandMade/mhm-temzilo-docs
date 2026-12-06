@@ -59,6 +59,23 @@ Domyślnie są one **zachowywane**: wizyty, godziny pracy i ustawienia pozostaj�
 Temzilo ponownie. Aby usunąć wszystko podczas usuwania wtyczki, najpierw zaznacz **Usuń wszystkie dane Temzilo podczas usuwania wtyczki** na stronie
 **Temzilo → Ustawienia**. Zamówienia WooCommerce nigdy nie są usuwane.
 
+## Czy klienci mogą zmienić lub anulować swoją wizytę? {#customer-changes}
+
+Tylko jeśli na to pozwolisz. Włącz zmiany klienta w **Temzilo → Ustawienia**, a potem ustaw graniczne godziny i liczbę zmian. Zalogowani klienci używają przycisków na stronie zamówienia; goście naciskają
+**Wyślij mi link** i dostają e-mailem jednorazowy link ważny 30 minut. Anulowanie przez klienta zwalnia godzinę, ale nigdy nie zmienia zamówienia WooCommerce i niczego nie zwraca: jeśli chcesz, zwróć je w WooCommerce.
+Zobacz [Zmiany klienta](../02-configuration/customer-changes.md).
+
+## Czy Temzilo działa z kuponami? {#coupons}
+
+Tak. Kupony procentowe i kupony o stałej kwocie na produkt są stosowane przez WooCommerce do ceny. Kupon o stałej kwocie na produkt działa według reguły WooCommerce: rabat jest mnożony przez ilość, tu liczbę wybranych godzin,
+więc stosuje się go raz na godzinę, a nie raz na zamówienie. Kupon 100 % czyni zamówienie bezpłatnym, a wizyta zostaje potwierdzona od razu. Zobacz
+[Kupony, podatki i faktury](../02-configuration/coupons-taxes-invoices.md).
+
+## Zmieniłem szablony e-maili w motywie. Czy odpowiedzi do rezerwacji się pokażą? {#email-templates}
+
+Nie, dopóki nie skopiujesz nowego szablonu. Nadpisane szablony nadal działają, ale odpowiedzi wypisuje zaktualizowany plik `mhmtemzilo-booking-details.php` (HTML i zwykły tekst) w folderze
+`templates/emails/` wtyczki. Skopiuj go ponownie do folderu `woocommerce/emails/` motywu i zastosuj swoje zmiany jeszcze raz.
+
 ## Gdzie mogę poprosić o pomoc? {#help}
 
 Na [forum wsparcia MHM Temzilo](https://wordpress.org/support/plugin/mhm-temzilo/) w serwisie WordPress.org. Zobacz

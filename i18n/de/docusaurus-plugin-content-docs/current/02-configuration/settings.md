@@ -20,6 +20,16 @@ Jedes buchbare Produkt mit seiner Dauer, den Stunden pro Bestellung und der Prei
 **Stornierungs- und Änderungsrichtlinie** – dein Text wird dem Kunden unter der Zeitauswahl und zusammen mit dem Termin auf der
 Bestellseite angezeigt. Lass das Feld leer, wenn nichts angezeigt werden soll. Ein Produkt kann ihn durch einen eigenen Text ersetzen.
 
+## Änderungen durch Kunden
+
+Erlaube Kunden, ihre Termine selbst zu verschieben oder zu stornieren, mit Fristen in Stunden und einer Anzahl erlaubter Änderungen. Standardmäßig aus. Siehe
+[Änderungen durch Kunden](./customer-changes.md).
+
+## Änderungen durch Kunden
+
+Erlaube Kunden, ihre Termine selbst zu verschieben oder zu stornieren, mit Fristen in Stunden und einer Anzahl erlaubter Änderungen. Standardmäßig aus. Siehe
+[Änderungen durch Kunden](./customer-changes.md).
+
 ## Persönliche Daten
 
 - **Persönliche Angaben aufbewahren für** (Standard 24 Monate, 1 bis 120) – danach werden Name, E-Mail-Adresse und Telefonnummer vergangener Termine
@@ -29,6 +39,12 @@ Bestellseite angezeigt. Lass das Feld leer, wenn nichts angezeigt werden soll. E
 
 Die WordPress-eigenen Werkzeuge zum **Exportieren und Löschen personenbezogener Daten** (Werkzeuge → Personenbezogene Daten exportieren / löschen) umfassen auch Termine und deren
 Verlauf.
+
+Zu den personenbezogenen Daten gehören auch die Antworten auf [Buchungsfragen](./booking-questions.md#privacy); sie werden mit den Terminen exportiert und gelöscht und folgen derselben
+Aufbewahrungsfrist. Prüfe die Aufbewahrungspflichten in deinem Land, bevor du die Frist wählst.
+
+Zu den personenbezogenen Daten gehören auch die Antworten auf [Buchungsfragen](./booking-questions.md#privacy); sie werden mit den Terminen exportiert und gelöscht und folgen derselben
+Aufbewahrungsfrist. Prüfe die Aufbewahrungspflichten in deinem Land, bevor du die Frist wählst.
 
 ## E-Mails {#emails}
 
@@ -42,6 +58,10 @@ E-Mails** bearbeiten (der Button **WooCommerce-E-Mail-Einstellungen öffnen** br
 | Terminzeit geändert | Kunde | Du hast den Termin verschoben und *Neue Uhrzeit per E-Mail an den Kunden senden* angehakt. |
 | Buchung storniert | Kunde | Ein Termin wird storniert oder eine Frist für die Banküberweisung läuft ab. |
 | Neue Buchung | Shop | Einmal pro Bestellung, wenn eine Buchung bestätigt wird. |
+| Link zur Terminverwaltung | Kunde | Ein Gast hat auf **Link senden** geklickt, um eine Buchung zu ändern oder zu stornieren (siehe [Änderungen durch Kunden](./customer-changes.md)). Lass sie eingeschaltet, wenn Gäste das können sollen. |
+| Kunde hat Termin geändert | Shop | Ein Kunde hat seine eigene Buchung verschoben oder storniert. |
+| Link zur Terminverwaltung | Kunde | Ein Gast hat auf **Link senden** geklickt, um eine Buchung zu ändern oder zu stornieren (siehe [Änderungen durch Kunden](./customer-changes.md)). Lass sie eingeschaltet, wenn Gäste das können sollen. |
+| Kunde hat Termin geändert | Shop | Ein Kunde hat seine eigene Buchung verschoben oder storniert. |
 | Buchungskonflikt | Shop | Eine bezahlte Bestellung konnte ihre Uhrzeit nicht behalten (siehe [Termine](../03-daily-use/appointments.md#conflicts)). Erstatte den Betrag oder lege manuell eine neue Uhrzeit fest. |
 
 Diese E-Mails enthalten eine Kalenderdatei (.ics); die Stornierungs-E-Mail enthält eine Kalenderabsage, sodass der Termin

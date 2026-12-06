@@ -43,6 +43,11 @@ Dois clientes podem ver o mesmo horário livre (ou a última vaga livre de um ho
 segundo vê que um dos seus horários acabou de ser ocupado, os horários livres são atualizados e **os dados dele continuam preenchidos**, então ele
 só precisa escolher novamente.
 
+### Perguntas
+
+Se o serviço tiver [perguntas do agendamento](../02-configuration/booking-questions.md), uma seção chamada **Algumas perguntas** aparece abaixo do seletor de horários.
+As perguntas obrigatórias precisam ser respondidas antes de o pedido poder ser feito.
+
 ## Enquanto o cliente paga {#while-paying}
 
 | Pagamento | O que acontece com o horário |
@@ -60,6 +65,8 @@ o fuso horário, o serviço e o status (por exemplo, *Aguardando pagamento, seu 
 **arquivo de calendário (.ics)** e um link do **Google Agenda**.
 
 ![Os cartões de agendamento na página de confirmação do pedido](/img/docs/checkout/order-received-en.webp)
+
+Se você permitir as [alterações do cliente](../02-configuration/customer-changes.md), o cartão também oferece **Alterar horário** e **Cancelar agendamento** até o prazo; os convidados tocam primeiro em **Enviar um link para mim**.
 
 O cliente também recebe e-mails: reserva confirmada, um lembrete antes do agendamento, horário alterado e reserva cancelada — veja
 [Configurações e e-mails](../02-configuration/settings.md#emails).

@@ -59,6 +59,23 @@ Por defecto se **conservan**: las citas, el horario de trabajo y los ajustes se 
 Temzilo más adelante. Para eliminarlo todo al borrar el plugin, marca antes **Borrar todos los datos de Temzilo al borrar el plugin** en
 **Temzilo → Ajustes**. Los pedidos de WooCommerce nunca se borran.
 
+## ¿Pueden los clientes cambiar o cancelar su cita? {#customer-changes}
+
+Solo si tú lo permites. Activa los cambios del cliente en **Temzilo → Ajustes** y fija las horas límite y el número de cambios. Los clientes con sesión iniciada usan los botones de la página de su pedido; los invitados pulsan **Enviarme un enlace**
+y reciben por correo un enlace de un solo uso, válido durante 30 minutos. Que un cliente cancele libera la hora, pero nunca cambia el pedido de WooCommerce ni reembolsa nada: reembólsalo en WooCommerce si quieres.
+Consulta [Cambios del cliente](../02-configuration/customer-changes.md).
+
+## ¿Funciona Temzilo con cupones? {#coupons}
+
+Sí. WooCommerce aplica los cupones de porcentaje y los de importe fijo por producto sobre el precio. Un cupón de importe fijo por producto sigue la regla de WooCommerce: el descuento se multiplica por la cantidad, aquí el número de horas elegidas,
+así que se aplica una vez por hora y no una vez por pedido. Un cupón del 100 % hace gratuito el pedido y la cita se confirma de inmediato. Consulta
+[Cupones, impuestos y facturas](../02-configuration/coupons-taxes-invoices.md).
+
+## Cambié las plantillas de correo en mi tema. ¿Aparecerán las respuestas de la reserva? {#email-templates}
+
+No hasta que copies la plantilla nueva. Tus plantillas sobrescritas siguen funcionando, pero las respuestas las imprime el archivo actualizado `mhmtemzilo-booking-details.php` (HTML y texto plano) de la carpeta
+`templates/emails/` del plugin. Cópialo de nuevo en la carpeta `woocommerce/emails/` de tu tema y aplica otra vez tus cambios.
+
 ## ¿Dónde puedo pedir ayuda? {#help}
 
 En el [foro de soporte de MHM Temzilo](https://wordpress.org/support/plugin/mhm-temzilo/) en WordPress.org. Consulta

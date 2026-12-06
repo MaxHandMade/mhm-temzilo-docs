@@ -59,6 +59,23 @@ Standaard worden ze **bewaard**: afspraken, werktijden en instellingen blijven i
 Temzilo later opnieuw installeert. Wil je alles verwijderen wanneer je de plugin verwijdert, vink dan eerst **Alle Temzilo-gegevens verwijderen wanneer de plugin wordt verwijderd** aan op
 **Temzilo → Instellingen**. WooCommerce-bestellingen worden nooit verwijderd.
 
+## Kunnen klanten hun afspraak wijzigen of annuleren? {#customer-changes}
+
+Alleen als jij het toestaat. Schakel de wijzigingen door klanten in onder **Temzilo → Instellingen** en stel dan de grensuren en het aantal wijzigingen in. Ingelogde klanten gebruiken de knoppen op hun bestelpagina; gasten drukken op
+**Stuur me een link** en krijgen per e-mail een eenmalige link die 30 minuten geldig is. Een annulering door een klant geeft de tijd vrij, maar wijzigt nooit de WooCommerce-bestelling en betaalt niets terug: betaal haar terug in WooCommerce als je wilt.
+Zie [Wijzigingen door klanten](../02-configuration/customer-changes.md).
+
+## Werkt Temzilo met kortingsbonnen? {#coupons}
+
+Ja. Percentagebonnen en bonnen met een vast bedrag per product worden door WooCommerce op de prijs toegepast. Een bon met een vast bedrag per product volgt de regel van WooCommerce: de korting wordt met de hoeveelheid vermenigvuldigd, hier het aantal gekozen tijden,
+en geldt dus één keer per tijd en niet één keer per bestelling. Een bon van 100 % maakt de bestelling gratis en de afspraak wordt meteen bevestigd. Zie
+[Kortingsbonnen, belastingen en facturen](../02-configuration/coupons-taxes-invoices.md).
+
+## Ik heb de e-mailsjablonen in mijn thema aangepast. Verschijnen de boekingsantwoorden? {#email-templates}
+
+Pas als je het nieuwe sjabloon kopieert. Je overschreven sjablonen blijven werken, maar de antwoorden worden afgedrukt door het bijgewerkte bestand `mhmtemzilo-booking-details.php` (HTML en platte tekst) in de map
+`templates/emails/` van de plugin. Kopieer het opnieuw naar de map `woocommerce/emails/` van je thema en pas je wijzigingen opnieuw toe.
+
 ## Waar kan ik hulp vragen? {#help}
 
 Op het [MHM Temzilo-supportforum](https://wordpress.org/support/plugin/mhm-temzilo/) op WordPress.org. Zie

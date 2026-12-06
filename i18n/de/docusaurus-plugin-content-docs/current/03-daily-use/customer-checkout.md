@@ -43,6 +43,16 @@ Zwei Kunden können dieselbe freie Zeit (oder den letzten freien Platz einer Zei
 zweite sieht, dass eine seiner Zeiten gerade vergeben wurde, die freien Zeiten werden aktualisiert und **seine Angaben bleiben ausgefüllt**, sodass er
 nur neu auswählen muss.
 
+### Fragen
+
+Hat die Dienstleistung [Buchungsfragen](../02-configuration/booking-questions.md), erscheint unter der Uhrzeitauswahl ein Abschnitt namens **Ein paar Fragen**.
+Erforderliche Fragen müssen beantwortet sein, bevor die Bestellung aufgegeben werden kann.
+
+### Fragen
+
+Hat die Dienstleistung [Buchungsfragen](../02-configuration/booking-questions.md), erscheint unter der Uhrzeitauswahl ein Abschnitt namens **Ein paar Fragen**.
+Erforderliche Fragen müssen beantwortet sein, bevor die Bestellung aufgegeben werden kann.
+
 ## Während der Kunde bezahlt {#while-paying}
 
 | Zahlung | Was mit der Zeit passiert |
@@ -60,6 +70,12 @@ Zeitzone, Dienstleistung und ihrem Status (zum Beispiel *Zahlung ausstehend, dei
 **Kalenderdatei (.ics)** und einen **Google Kalender**-Link.
 
 ![Die Terminkarten auf der Bestellbestätigungsseite](/img/docs/checkout/order-received-en.webp)
+
+Wenn du [Änderungen durch Kunden](../02-configuration/customer-changes.md) erlaubst, bietet die Karte bis zur Frist auch **Uhrzeit ändern** und **Termin stornieren** an;
+Gäste klicken zuerst auf **Link senden**.
+
+Wenn du [Änderungen durch Kunden](../02-configuration/customer-changes.md) erlaubst, bietet die Karte bis zur Frist auch **Uhrzeit ändern** und **Termin stornieren** an;
+Gäste klicken zuerst auf **Link senden**.
 
 Der Kunde erhält außerdem E-Mails: Buchung bestätigt, eine Erinnerung vor dem Termin, Zeit geändert und Buchung storniert – siehe
 [Einstellungen und E-Mails](../02-configuration/settings.md#emails).

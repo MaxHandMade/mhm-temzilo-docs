@@ -59,6 +59,46 @@ Standardmäßig bleiben sie **erhalten**: Termine, Arbeitszeiten und Einstellung
 Temzilo später installierst. Um beim Löschen des Plugins alles zu entfernen, hake vorher **Alle Temzilo-Daten beim Löschen des Plugins löschen** unter
 **Temzilo → Einstellungen** an. WooCommerce-Bestellungen werden niemals gelöscht.
 
+## Können Kunden ihren Termin ändern oder stornieren? {#customer-changes}
+
+Nur wenn du es erlaubst. Schalte die Änderungen durch Kunden unter **Temzilo → Einstellungen** ein und lege dann die Fristen und die Zahl der Änderungen fest.
+Angemeldete Kunden nutzen die Schaltflächen auf ihrer Bestellseite; Gäste klicken auf **Link senden** und erhalten per E-Mail einen einmaligen Link, der
+30 Minuten gültig ist. Die Stornierung durch einen Kunden gibt die Uhrzeit frei, ändert aber nie die WooCommerce-Bestellung und erstattet nichts: Erstatte sie in
+WooCommerce, wenn du möchtest. Siehe [Änderungen durch Kunden](../02-configuration/customer-changes.md).
+
+## Funktioniert Temzilo mit Gutscheinen? {#coupons}
+
+Ja. Prozentgutscheine und Gutscheine mit festem Betrag pro Produkt werden von WooCommerce auf den Preis angewendet. Ein Gutschein mit festem Betrag pro Produkt
+folgt der Regel von WooCommerce: Der Rabatt wird mit der Menge multipliziert, hier der Zahl der gewählten Uhrzeiten, und gilt daher einmal pro Uhrzeit und nicht einmal
+pro Bestellung. Ein 100-%-Gutschein macht die Bestellung kostenlos, und der Termin wird sofort bestätigt. Siehe
+[Gutscheine, Steuern und Rechnungen](../02-configuration/coupons-taxes-invoices.md).
+
+## Ich habe die E-Mail-Vorlagen in meinem Theme geändert. Erscheinen die Buchungsantworten? {#email-templates}
+
+Erst, wenn du die neue Vorlage kopierst. Deine überschriebenen Vorlagen funktionieren weiter, aber die Antworten gibt die aktualisierte Datei
+`mhmtemzilo-booking-details.php` (HTML und Nur-Text) im Ordner `templates/emails/` des Plugins aus. Kopiere sie erneut in den Ordner
+`woocommerce/emails/` deines Themes und wende deine Änderungen wieder an.
+
+## Können Kunden ihren Termin ändern oder stornieren? {#customer-changes}
+
+Nur wenn du es erlaubst. Schalte die Änderungen durch Kunden unter **Temzilo → Einstellungen** ein und lege dann die Fristen und die Zahl der Änderungen fest.
+Angemeldete Kunden nutzen die Schaltflächen auf ihrer Bestellseite; Gäste klicken auf **Link senden** und erhalten per E-Mail einen einmaligen Link, der
+30 Minuten gültig ist. Die Stornierung durch einen Kunden gibt die Uhrzeit frei, ändert aber nie die WooCommerce-Bestellung und erstattet nichts: Erstatte sie in
+WooCommerce, wenn du möchtest. Siehe [Änderungen durch Kunden](../02-configuration/customer-changes.md).
+
+## Funktioniert Temzilo mit Gutscheinen? {#coupons}
+
+Ja. Prozentgutscheine und Gutscheine mit festem Betrag pro Produkt werden von WooCommerce auf den Preis angewendet. Ein Gutschein mit festem Betrag pro Produkt
+folgt der Regel von WooCommerce: Der Rabatt wird mit der Menge multipliziert, hier der Zahl der gewählten Uhrzeiten, und gilt daher einmal pro Uhrzeit und nicht einmal
+pro Bestellung. Ein 100-%-Gutschein macht die Bestellung kostenlos, und der Termin wird sofort bestätigt. Siehe
+[Gutscheine, Steuern und Rechnungen](../02-configuration/coupons-taxes-invoices.md).
+
+## Ich habe die E-Mail-Vorlagen in meinem Theme geändert. Erscheinen die Buchungsantworten? {#email-templates}
+
+Erst, wenn du die neue Vorlage kopierst. Deine überschriebenen Vorlagen funktionieren weiter, aber die Antworten gibt die aktualisierte Datei
+`mhmtemzilo-booking-details.php` (HTML und Nur-Text) im Ordner `templates/emails/` des Plugins aus. Kopiere sie erneut in den Ordner
+`woocommerce/emails/` deines Themes und wende deine Änderungen wieder an.
+
 ## Wo bekomme ich Hilfe? {#help}
 
 Im [Support-Forum von MHM Temzilo](https://wordpress.org/support/plugin/mhm-temzilo/) auf WordPress.org. Unter

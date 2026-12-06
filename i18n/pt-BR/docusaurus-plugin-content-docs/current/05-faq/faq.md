@@ -59,6 +59,23 @@ Por padrão, eles são **mantidos**: agendamentos, horário de trabalho e config
 o Temzilo mais tarde. Para remover tudo ao excluir o plugin, marque antes **Excluir todos os dados do Temzilo quando o plugin for excluído** em
 **Temzilo → Configurações**. Os pedidos do WooCommerce nunca são excluídos.
 
+## Os clientes podem alterar ou cancelar o agendamento? {#customer-changes}
+
+Só se você permitir. Ative as alterações do cliente em **Temzilo → Configurações** e defina as horas-limite e o número de alterações. Clientes conectados usam os botões da página do pedido; convidados tocam em
+**Enviar um link para mim** e recebem por e-mail um link de uso único, válido por 30 minutos. O cancelamento de um cliente libera o horário, mas nunca altera o pedido do WooCommerce nem reembolsa nada: reembolse-o no WooCommerce, se quiser.
+Veja [Alterações do cliente](../02-configuration/customer-changes.md).
+
+## O Temzilo funciona com cupons? {#coupons}
+
+Sim. Cupons percentuais e cupons de valor fixo por produto são aplicados pelo WooCommerce sobre o preço. Um cupom de valor fixo por produto segue a regra do WooCommerce: o desconto é multiplicado pela quantidade, aqui o número de horários escolhidos,
+então vale uma vez por horário e não uma vez por pedido. Um cupom de 100 % torna o pedido gratuito e o agendamento é confirmado na hora. Veja
+[Cupons, impostos e faturas](../02-configuration/coupons-taxes-invoices.md).
+
+## Alterei os modelos de e-mail no meu tema. As respostas do agendamento vão aparecer? {#email-templates}
+
+Só depois de copiar o novo modelo. Seus modelos sobrescritos continuam funcionando, mas as respostas são impressas pelo arquivo atualizado `mhmtemzilo-booking-details.php` (HTML e texto simples) na pasta
+`templates/emails/` do plugin. Copie-o de novo para a pasta `woocommerce/emails/` do seu tema e reaplique as suas alterações.
+
 ## Onde peço ajuda? {#help}
 
 No [fórum de suporte do MHM Temzilo](https://wordpress.org/support/plugin/mhm-temzilo/) no WordPress.org. Consulte

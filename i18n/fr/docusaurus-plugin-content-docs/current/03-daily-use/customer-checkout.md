@@ -43,6 +43,11 @@ Deux clients peuvent consulter le même créneau libre (ou la dernière place li
 second voit que l’un de ses créneaux vient d’être pris, les créneaux libres sont actualisés et **ses informations restent remplies**, il lui suffit
 donc de choisir à nouveau.
 
+### Questions
+
+Si le service a des [questions de réservation](../02-configuration/booking-questions.md), une section appelée **Quelques questions** apparaît sous le sélecteur d’horaires.
+Les questions obligatoires doivent être remplies avant de pouvoir passer la commande.
+
 ## Pendant le paiement du client {#while-paying}
 
 | Paiement | Ce qu’il advient du créneau |
@@ -60,6 +65,8 @@ le fuseau horaire, le service et son statut (par exemple *En attente de paiement
 **fichier de calendrier (.ics)** et un lien **Google Agenda**.
 
 ![Les cartes de rendez-vous sur la page de confirmation de commande](/img/docs/checkout/order-received-en.webp)
+
+Si vous autorisez les [modifications par le client](../02-configuration/customer-changes.md), la carte propose aussi **Modifier le créneau** et **Annuler le rendez-vous** jusqu’à l’échéance ; les invités appuient d’abord sur **Envoyez-moi un lien**.
 
 Le client reçoit également des e-mails : réservation confirmée, rappel avant le rendez-vous, créneau modifié et réservation annulée — voir
 [Réglages et e-mails](../02-configuration/settings.md#emails).

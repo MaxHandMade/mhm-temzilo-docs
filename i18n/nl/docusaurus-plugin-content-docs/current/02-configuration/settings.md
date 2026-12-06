@@ -20,6 +20,11 @@ Elk boekbaar product met zijn duur, uren per bestelling en prijsstelling (**Vast
 **Annulerings- en wijzigingsbeleid** — je tekst wordt aan de klant getoond onder de tijdkiezer en bij de afspraak op de
 bestelpagina. Laat het leeg om niets te tonen. Een product kan het vervangen door een eigen tekst.
 
+## Wijzigingen door klanten
+
+Laat klanten hun eigen afspraken verplaatsen of annuleren, met grensuren en een aantal wijzigingen. Standaard uit. Zie
+[Wijzigingen door klanten](./customer-changes.md).
+
 ## Persoonsgegevens
 
 - **Persoonsgegevens bewaren gedurende** (standaard 24 maanden, 1 tot 120) — daarna worden de naam, het e-mailadres en het telefoonnummer van eerdere afspraken
@@ -29,6 +34,9 @@ bestelpagina. Laat het leeg om niets te tonen. Een product kan het vervangen doo
 
 De eigen tools van WordPress voor **het exporteren en wissen van persoonsgegevens** (Gereedschap → Persoonsgegevens exporteren / wissen) omvatten afspraken en hun
 geschiedenis.
+
+Persoonsgegevens omvatten ook de antwoorden op [boekingsvragen](./booking-questions.md#privacy); die worden samen met de afspraken geëxporteerd en gewist en volgen dezelfde bewaartermijn.
+Controleer de bewaarplichten in jouw land voordat je de termijn kiest.
 
 ## E-mails {#emails}
 
@@ -42,6 +50,8 @@ E-mails** (de knop **Open WooCommerce email settings** brengt je daarheen).
 | Tijd van boeking gewijzigd | Klant | Je hebt de afspraak verplaatst en *Email the new time to the customer* aangevinkt. |
 | Boeking geannuleerd | Klant | Een afspraak wordt geannuleerd, of een termijn voor een bankoverschrijving verstrijkt. |
 | Nieuwe boeking | Winkel | Eén keer per bestelling, wanneer een boeking is bevestigd. |
+| Link om de afspraak te beheren | Klant | Een gast drukte op **Stuur me een link** om een boeking te wijzigen of te annuleren (zie [Wijzigingen door klanten](./customer-changes.md)). Laat de e-mail aan staan als gasten dit moeten kunnen. |
+| Klant heeft afspraak gewijzigd | Winkel | Een klant heeft zijn eigen boeking verplaatst of geannuleerd. |
 | Boekingsconflict | Winkel | Een betaalde bestelling kon haar tijdslot niet behouden (zie [Afspraken](../03-daily-use/appointments.md#conflicts)). Betaal handmatig terug of stel handmatig een nieuw tijdstip in. |
 
 Deze e-mails bevatten een kalenderbestand (.ics); de annuleringsmail bevat een kalenderannulering, zodat de afspraak verdwijnt

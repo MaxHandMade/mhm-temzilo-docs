@@ -50,6 +50,10 @@ Z tego miejsca możesz:
 - **Oznacz jako zakończoną** lub **Oznacz „nie stawił się”** po wizycie.
 - **Anuluj wizytę…** — termin zostaje ponownie zwolniony (wizyta ze statusem *Konflikt* nigdy nie blokowała terminu, więc nic nie zostaje zwolnione).
 - W przypadku zamówienia opłacanego przelewem bankowym, które oczekuje na płatność, **wydłużyć czas na płatność**.
+- **Odpowiedzi klienta** na Twoje [pytania do rezerwacji](../02-configuration/booking-questions.md), jeśli usługa je ma.
+
+Gdy klient przesunie lub anuluje własną wizytę (zobacz [Zmiany klienta](../02-configuration/customer-changes.md)), historia mówi *przez klienta* i dostajesz e-mail. Anulowanie przez klienta nie zmienia zamówienia WooCommerce:
+w razie potrzeby zwróć je w WooCommerce.
 
 ## Ręczne dodawanie wizyty
 
@@ -61,6 +65,8 @@ Wizyta zostaje utworzona bez zamówienia WooCommerce i oznaczona jako **Ręcznie
 
 **Eksport do pliku CSV** pobiera listę. Plik otwiera się poprawnie w Excelu z tureckimi ustawieniami regionalnymi (UTF-8, separator `;`), a komórki są
 zabezpieczone przed formułami arkusza kalkulacyjnego.
+
+Odpowiedzi na pytania do rezerwacji znajdują się w pliku CSV, w kolumnie **Odpowiedzi**.
 
 ## Spóźnione płatności i konflikty {#conflicts}
 

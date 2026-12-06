@@ -59,6 +59,23 @@ Per impostazione predefinita vengono **conservati**: appuntamenti, orari di lavo
 Temzilo in seguito. Per rimuovere tutto quando elimini il plugin, spunta prima **Elimina tutti i dati di Temzilo quando il plugin viene eliminato** in
 **Temzilo → Impostazioni**. Gli ordini di WooCommerce non vengono mai eliminati.
 
+## I clienti possono modificare o annullare il loro appuntamento? {#customer-changes}
+
+Solo se lo consenti tu. Attiva le modifiche del cliente in **Temzilo → Impostazioni**, poi stabilisci le ore limite e il numero di modifiche. I clienti con accesso effettuato usano i pulsanti nella pagina del loro ordine; gli ospiti premono
+**Inviami un link** e ricevono via e-mail un link monouso, valido 30 minuti. L'annullamento di un cliente libera l'orario ma non cambia mai l'ordine WooCommerce e non rimborsa nulla: rimborsalo in WooCommerce se vuoi.
+Vedi [Modifiche del cliente](../02-configuration/customer-changes.md).
+
+## Temzilo funziona con i coupon? {#coupons}
+
+Sì. I coupon percentuali e quelli a importo fisso per prodotto vengono applicati da WooCommerce sul prezzo. Un coupon a importo fisso per prodotto segue la regola di WooCommerce: lo sconto viene moltiplicato per la quantità, qui il numero di orari scelti,
+quindi si applica una volta per orario e non una volta per ordine. Un coupon del 100 % rende l'ordine gratuito e l'appuntamento viene confermato subito. Vedi
+[Coupon, imposte e fatture](../02-configuration/coupons-taxes-invoices.md).
+
+## Ho modificato i modelli e-mail nel mio tema. Le risposte alla prenotazione compariranno? {#email-templates}
+
+Non finché non copi il nuovo modello. I tuoi modelli sovrascritti continuano a funzionare, ma le risposte vengono stampate dal file aggiornato `mhmtemzilo-booking-details.php` (HTML e testo semplice) nella cartella
+`templates/emails/` del plugin. Copialo di nuovo nella cartella `woocommerce/emails/` del tuo tema e riapplica le tue modifiche.
+
 ## Dove posso chiedere aiuto? {#help}
 
 Nel [forum di supporto di MHM Temzilo](https://wordpress.org/support/plugin/mhm-temzilo/) su WordPress.org. Consulta

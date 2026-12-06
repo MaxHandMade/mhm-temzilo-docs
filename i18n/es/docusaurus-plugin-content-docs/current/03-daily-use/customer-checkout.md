@@ -43,6 +43,11 @@ Dos clientes pueden estar viendo la misma hora libre (o la última plaza libre d
 segundo ve que una de sus horas acaba de ocuparse, las horas libres se actualizan y **sus datos siguen rellenados**, así que
 solo tiene que volver a elegir.
 
+### Preguntas
+
+Si el servicio tiene [preguntas de la reserva](../02-configuration/booking-questions.md), debajo del selector de horas aparece una sección llamada **Unas preguntas**.
+Las preguntas obligatorias deben responderse antes de poder hacer el pedido.
+
 ## Mientras el cliente paga {#while-paying}
 
 | Pago | Qué pasa con la hora |
@@ -60,6 +65,8 @@ la zona horaria, el servicio y su estado (por ejemplo, *Pendiente de pago, tu fr
 **archivo de calendario (.ics)** y un enlace de **Google Calendar**.
 
 ![Las tarjetas de cita en la página de confirmación del pedido](/img/docs/checkout/order-received-en.webp)
+
+Si permites los [cambios del cliente](../02-configuration/customer-changes.md), la tarjeta también ofrece **Cambiar hora** y **Cancelar cita** hasta el límite; los invitados pulsan primero **Enviarme un enlace**.
 
 El cliente también recibe correos electrónicos: reserva confirmada, un recordatorio antes de la cita, hora cambiada y reserva cancelada; consulta
 [Ajustes y correos electrónicos](../02-configuration/settings.md#emails).

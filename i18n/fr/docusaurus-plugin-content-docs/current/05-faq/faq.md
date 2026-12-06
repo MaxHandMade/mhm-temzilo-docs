@@ -59,6 +59,23 @@ Par défaut, elles sont **conservées** : les rendez-vous, les horaires de trava
 Temzilo plus tard. Pour tout supprimer lors de la suppression de l’extension, cochez d’abord **Supprimer toutes les données de Temzilo lors de la suppression de l’extension** dans
 **Temzilo → Réglages**. Les commandes WooCommerce ne sont jamais supprimées.
 
+## Les clients peuvent-ils modifier ou annuler leur rendez-vous ? {#customer-changes}
+
+Seulement si vous l’autorisez. Activez les modifications par le client dans **Temzilo → Réglages**, puis fixez les heures limites et le nombre de modifications. Les clients connectés utilisent les boutons de la page de leur commande ; les invités appuient sur
+**Envoyez-moi un lien** et reçoivent par e-mail un lien à usage unique, valable 30 minutes. L’annulation par un client libère l’horaire mais ne modifie jamais la commande WooCommerce et ne rembourse rien : remboursez-la dans WooCommerce si vous le souhaitez.
+Voir [Modifications par le client](../02-configuration/customer-changes.md).
+
+## Temzilo fonctionne-t-il avec les coupons ? {#coupons}
+
+Oui. Les coupons en pourcentage et les coupons à montant fixe par produit sont appliqués par WooCommerce sur le prix. Un coupon à montant fixe par produit suit la règle de WooCommerce : la remise est multipliée par la quantité, ici le nombre d’horaires choisis,
+et s’applique donc une fois par horaire et non une fois par commande. Un coupon de 100 % rend la commande gratuite et le rendez-vous est confirmé immédiatement. Voir
+[Coupons, taxes et factures](../02-configuration/coupons-taxes-invoices.md).
+
+## J’ai modifié les modèles d’e-mail dans mon thème. Les réponses de réservation s’afficheront-elles ? {#email-templates}
+
+Pas tant que vous n’avez pas copié le nouveau modèle. Vos modèles surchargés continuent de fonctionner, mais les réponses sont imprimées par le fichier mis à jour `mhmtemzilo-booking-details.php` (HTML et texte brut) du dossier
+`templates/emails/` de l’extension. Recopiez-le dans le dossier `woocommerce/emails/` de votre thème et réappliquez vos modifications.
+
 ## Où demander de l’aide ? {#help}
 
 Sur le [forum d’assistance de MHM Temzilo](https://wordpress.org/support/plugin/mhm-temzilo/) sur WordPress.org. Consultez

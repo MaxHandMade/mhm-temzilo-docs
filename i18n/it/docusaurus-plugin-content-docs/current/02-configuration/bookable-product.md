@@ -24,6 +24,8 @@ per altri prodotti, o per perfezionarne uno, apri il prodotto e vai su **Dati pr
 | **Prenotazione più vicina (ore di anticipo)** | Facoltativo. Lascia vuoto per usare la regola generale in Temzilo → Orari di lavoro. |
 | **Prenotazione più lontana (giorni di anticipo)** | Facoltativo, da 1 a 62. Lascia vuoto per usare la regola generale. |
 | **Politica di annullamento e modifica** | Facoltativo. Lascia vuoto per usare la politica generale da Temzilo → Impostazioni. |
+| **Modifiche del cliente** | Facoltativo. Consenti o vieta le modifiche online per questo servizio e stabilisci le sue ore limite. Vedi [Modifiche del cliente](./customer-changes.md). |
+| **Domande per il cliente** | Facoltativo. Fino a 10 domande brevi al pagamento. Vedi [Domande sulla prenotazione](./booking-questions.md). |
 
 Se un valore non è valido (ad esempio una durata di 50 o 600 minuti), WooCommerce mostra un errore in cima alla pagina del prodotto — per
 la durata: *Temzilo: la durata della fascia oraria deve essere un multiplo di 15 minuti (da 15 a 480).* — e nessuno dei campi di Temzilo viene salvato, quindi

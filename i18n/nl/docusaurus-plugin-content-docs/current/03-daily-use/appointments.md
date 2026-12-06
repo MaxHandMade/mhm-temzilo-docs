@@ -50,6 +50,10 @@ Vanaf hier kun je:
 - **Als voltooid markeren** of **Als niet verschenen markeren** na de afspraak.
 - **Afspraak annuleren…** — het tijdslot komt weer vrij (een *Conflict*-afspraak heeft nooit een tijdslot vastgehouden, dus er komt niets vrij).
 - Voor een bestelling met bankoverschrijving die op betaling wacht, **het betaalvenster verlengen**.
+- **Antwoorden van de klant** op je [boekingsvragen](../02-configuration/booking-questions.md), als de dienst die heeft.
+
+Als een klant zijn eigen afspraak verplaatst of annuleert (zie [Wijzigingen door klanten](../02-configuration/customer-changes.md)), staat in de geschiedenis *door de klant* en ontvang je een e-mail. Dat een klant annuleert, wijzigt de WooCommerce-bestelling niet:
+betaal haar zo nodig terug in WooCommerce.
 
 ## Handmatig een afspraak toevoegen
 
@@ -61,6 +65,8 @@ De afspraak wordt aangemaakt zonder WooCommerce-bestelling en gemarkeerd als **H
 
 **CSV exporteren** downloadt de lijst. Het bestand opent correct in Excel met Turkse instellingen (UTF-8, scheidingsteken `;`) en cellen worden
 beveiligd tegen spreadsheetformules.
+
+De antwoorden op boekingsvragen staan in het CSV-bestand in de kolom **Antwoorden**.
 
 ## Late betalingen en conflicten {#conflicts}
 

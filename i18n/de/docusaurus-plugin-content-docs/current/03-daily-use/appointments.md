@@ -50,6 +50,14 @@ Hier kannst du:
 - **Als abgeschlossen markieren** oder **Als nicht erschienen markieren** nach dem Termin.
 - **Termin stornieren …** – die Uhrzeit wird wieder frei (ein Termin mit *Konflikt* hatte nie eine Uhrzeit vorgemerkt, daher wird nichts frei).
 - Bei einer Bestellung per Banküberweisung, deren Zahlung aussteht, **das Zahlungsfenster verlängern**.
+- **Antworten des Kunden** auf deine [Buchungsfragen](../02-configuration/booking-questions.md), wenn die Dienstleistung welche hat.
+
+Verschiebt oder storniert ein Kunde seinen eigenen Termin (siehe [Änderungen durch Kunden](../02-configuration/customer-changes.md)), steht im Verlauf *durch den Kunden*, und
+du erhältst eine E-Mail. Die Stornierung durch den Kunden ändert die WooCommerce-Bestellung nicht: Erstatte sie bei Bedarf in WooCommerce.
+- **Antworten des Kunden** auf deine [Buchungsfragen](../02-configuration/booking-questions.md), wenn die Dienstleistung welche hat.
+
+Verschiebt oder storniert ein Kunde seinen eigenen Termin (siehe [Änderungen durch Kunden](../02-configuration/customer-changes.md)), steht im Verlauf *durch den Kunden*, und
+du erhältst eine E-Mail. Die Stornierung durch den Kunden ändert die WooCommerce-Bestellung nicht: Erstatte sie bei Bedarf in WooCommerce.
 
 ## Einen Termin manuell hinzufügen
 
@@ -61,6 +69,10 @@ Der Termin wird ohne WooCommerce-Bestellung angelegt und als **Manuell** markier
 
 **CSV-Datei exportieren** lädt die Liste herunter. Die Datei öffnet sich korrekt in Excel mit türkischen Einstellungen (UTF-8, Trennzeichen `;`), und die Zellen werden
 gegen Tabellenformeln abgesichert.
+
+Die Antworten auf Buchungsfragen stehen in der CSV-Datei in der Spalte **Antworten**.
+
+Die Antworten auf Buchungsfragen stehen in der CSV-Datei in der Spalte **Antworten**.
 
 ## Verspätete Zahlungen und Konflikte {#conflicts}
 

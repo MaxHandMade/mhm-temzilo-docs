@@ -20,6 +20,11 @@ Chaque produit réservable avec sa durée, ses heures par commande et sa tarific
 **Politique d’annulation et de modification** — votre texte est affiché au client sous le sélecteur de créneau et avec le rendez-vous sur la
 page de la commande. Laissez-le vide pour ne rien afficher. Un produit peut le remplacer par son propre texte.
 
+## Modifications par le client
+
+Permettez aux clients de déplacer ou d’annuler leurs propres rendez-vous, avec des heures limites et un nombre de modifications. Désactivé par défaut. Voir
+[Modifications par le client](./customer-changes.md).
+
 ## Données personnelles
 
 - **Conserver les données personnelles pendant** (24 mois par défaut, de 1 à 120) — passé ce délai, le nom, l’adresse e-mail et le téléphone des rendez-vous passés sont
@@ -29,6 +34,9 @@ page de la commande. Laissez-le vide pour ne rien afficher. Un produit peut le r
 
 Les outils d’**exportation et d’effacement des données personnelles** propres à WordPress (Outils → Exporter les données personnelles / Effacer les données personnelles) incluent les rendez-vous et leur
 historique.
+
+Les données personnelles incluent aussi les réponses aux [questions de réservation](./booking-questions.md#privacy), exportées et effacées avec les rendez-vous, et soumises à la même durée de conservation.
+Vérifiez les obligations de conservation de votre pays avant de la choisir.
 
 ## E-mails {#emails}
 
@@ -42,6 +50,8 @@ E-mails** (le bouton **Ouvrir les réglages des e-mails WooCommerce** vous y am�
 | Créneau de réservation modifié | Client | Vous avez déplacé le rendez-vous et coché *Envoyer le nouveau créneau au client par e-mail*. |
 | Réservation annulée | Client | Un rendez-vous est annulé ou le délai d’un virement bancaire est dépassé. |
 | Nouvelle réservation | Boutique | Une fois par commande, lorsqu’une réservation est confirmée. |
+| Lien de gestion du rendez-vous | Client | Un invité a appuyé sur **Envoyez-moi un lien** pour modifier ou annuler une réservation (voir [Modifications par le client](./customer-changes.md)). Laissez-le activé si les invités doivent pouvoir le faire. |
+| Le client a modifié un rendez-vous | Boutique | Un client a déplacé ou annulé sa propre réservation. |
 | Conflit de réservation | Boutique | Une commande payée n’a pas pu conserver son créneau (voir [Rendez-vous](../03-daily-use/appointments.md#conflicts)). Remboursez ou définissez manuellement un nouveau créneau. |
 
 Ces e-mails contiennent un fichier de calendrier (.ics) ; l’e-mail d’annulation contient une annulation de calendrier, de sorte que le rendez-vous disparaît

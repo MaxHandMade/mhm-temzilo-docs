@@ -50,6 +50,10 @@ A partir daqui, você pode:
 - **Marcar como concluído** ou **Marcar como não compareceu** após o agendamento.
 - **Cancelar agendamento…** — o horário é liberado novamente (um agendamento em *Conflito* nunca bloqueou um horário, então nada é liberado).
 - Para um pedido por transferência bancária que está aguardando pagamento, **estender o prazo de pagamento**.
+- **Respostas do cliente** às suas [perguntas do agendamento](../02-configuration/booking-questions.md), quando o serviço as tem.
+
+Quando um cliente move ou cancela o próprio agendamento (veja [Alterações do cliente](../02-configuration/customer-changes.md)), o histórico diz *pelo cliente* e você recebe um e-mail. O cancelamento do cliente não altera o pedido do WooCommerce:
+reembolse-o no WooCommerce, se necessário.
 
 ## Adicionando um agendamento manualmente
 
@@ -61,6 +65,8 @@ O agendamento é criado sem um pedido do WooCommerce e marcado como **Manual**.
 
 **Exportar CSV** baixa a lista. O arquivo abre corretamente no Excel com configurações turcas (UTF-8, separador `;`) e as células são
 protegidas contra fórmulas de planilha.
+
+As respostas das perguntas do agendamento aparecem no arquivo CSV, na coluna **Respostas**.
 
 ## Pagamentos atrasados e conflitos {#conflicts}
 

@@ -24,6 +24,10 @@ für weitere Produkte oder zur Feinabstimmung öffnest du das Produkt und gehst 
 | **Früheste Buchung (Stunden im Voraus)** | Optional. Lass das Feld leer, um die allgemeine Regel unter Temzilo → Arbeitszeiten zu verwenden. |
 | **Späteste Buchung (Tage im Voraus)** | Optional, 1 bis 62. Lass das Feld leer, um die allgemeine Regel zu verwenden. |
 | **Stornierungs- und Änderungsrichtlinie** | Optional. Lass das Feld leer, um die allgemeine Richtlinie aus Temzilo → Einstellungen zu verwenden. |
+| **Änderungen durch Kunden** | Optional. Online-Änderungen für diese Dienstleistung erlauben oder verbieten und eigene Fristen festlegen. Siehe [Änderungen durch Kunden](./customer-changes.md). |
+| **Fragen an den Kunden** | Optional. Bis zu 10 kurze Fragen an der Kasse. Siehe [Buchungsfragen](./booking-questions.md). |
+| **Änderungen durch Kunden** | Optional. Online-Änderungen für diese Dienstleistung erlauben oder verbieten und eigene Fristen festlegen. Siehe [Änderungen durch Kunden](./customer-changes.md). |
+| **Fragen an den Kunden** | Optional. Bis zu 10 kurze Fragen an der Kasse. Siehe [Buchungsfragen](./booking-questions.md). |
 
 Ist ein Wert ungültig (zum Beispiel eine Dauer von 50 oder 600 Minuten), zeigt WooCommerce oben auf der Produktseite einen Fehler an — für
 die Dauer: *Temzilo: Die Dauer des Zeitfensters muss ein Vielfaches von 15 Minuten sein (15 bis 480).* — und keines der Temzilo-Felder wird gespeichert, sodass

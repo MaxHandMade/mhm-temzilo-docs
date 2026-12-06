@@ -50,6 +50,10 @@ Depuis cet écran, vous pouvez :
 - **Marquer comme terminé** ou **Marquer comme absent** après le rendez-vous.
 - **Annuler le rendez-vous…** — le créneau est libéré (un rendez-vous en *Conflit* n'a jamais bloqué de créneau, donc rien n'est libéré).
 - Pour une commande par virement bancaire en attente de paiement, **prolonger le délai de paiement**.
+- **Réponses du client** à vos [questions de réservation](../02-configuration/booking-questions.md), si le service en a.
+
+Lorsqu’un client déplace ou annule son propre rendez-vous (voir [Modifications par le client](../02-configuration/customer-changes.md)), l’historique indique *par le client* et vous recevez un e-mail. L’annulation par le client ne modifie pas la commande WooCommerce :
+remboursez-la dans WooCommerce si nécessaire.
 
 ## Ajouter un rendez-vous manuellement
 
@@ -61,6 +65,8 @@ Le rendez-vous est créé sans commande WooCommerce et marqué **Manuel**.
 
 **Exporter CSV** télécharge la liste. Le fichier s'ouvre correctement dans Excel avec des paramètres régionaux turcs (UTF-8, séparateur `;`) et les cellules sont
 protégées contre les formules de tableur.
+
+Les réponses aux questions de réservation figurent dans le fichier CSV, dans la colonne **Réponses**.
 
 ## Paiements tardifs et conflits {#conflicts}
 

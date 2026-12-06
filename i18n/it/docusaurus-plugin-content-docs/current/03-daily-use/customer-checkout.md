@@ -43,6 +43,11 @@ Due clienti possono vedere la stessa fascia oraria libera (o l'ultimo posto libe
 secondo vede che una delle sue fasce orarie è appena stata occupata, le fasce orarie libere vengono aggiornate e **i suoi dati restano compilati**, quindi deve
 solo scegliere di nuovo.
 
+### Domande
+
+Se il servizio ha [domande sulla prenotazione](../02-configuration/booking-questions.md), sotto il selettore degli orari compare una sezione chiamata **Qualche domanda**.
+Le domande obbligatorie devono avere una risposta prima di poter effettuare l'ordine.
+
 ## Mentre il cliente paga {#while-paying}
 
 | Pagamento | Cosa succede alla fascia oraria |
@@ -60,6 +65,8 @@ fuso orario, servizio e relativo stato (ad esempio *In attesa di pagamento, la t
 **file di calendario (.ics)** e un link a **Google Calendar**.
 
 ![Le schede degli appuntamenti nella pagina di conferma dell'ordine](/img/docs/checkout/order-received-en.webp)
+
+Se consenti le [modifiche del cliente](../02-configuration/customer-changes.md), la scheda offre anche **Cambia orario** e **Annulla appuntamento** fino alla scadenza; gli ospiti premono prima **Inviami un link**.
 
 Il cliente riceve anche delle email: prenotazione confermata, un promemoria prima dell'appuntamento, fascia oraria modificata e prenotazione annullata — vedi
 [Impostazioni ed email](../02-configuration/settings.md#emails).

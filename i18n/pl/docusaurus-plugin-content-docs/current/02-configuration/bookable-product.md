@@ -24,6 +24,8 @@ aby dodać kolejne produkty lub dopracować ustawienia jednego z nich, otwórz p
 | **Najwcześniejsza rezerwacja (godziny naprzód)** | Opcjonalne. Pozostaw puste, aby użyć ogólnej reguły z Temzilo → Godziny pracy. |
 | **Najpóźniejsza rezerwacja (dni naprzód)** | Opcjonalne, od 1 do 62. Pozostaw puste, aby użyć ogólnej reguły. |
 | **Zasady anulowania i zmian** | Opcjonalne. Pozostaw puste, aby użyć ogólnych zasad z Temzilo → Ustawienia. |
+| **Zmiany klienta** | Opcjonalne. Zezwól na zmiany online dla tej usługi lub je zakaż i ustaw własne graniczne godziny. Zobacz [Zmiany klienta](./customer-changes.md). |
+| **Pytania do klienta** | Opcjonalne. Do 10 krótkich pytań przy składaniu zamówienia. Zobacz [Pytania do rezerwacji](./booking-questions.md). |
 
 Jeśli wartość jest nieprawidłowa (na przykład długość 50 lub 600 minut), WooCommerce wyświetla błąd na górze strony produktu — dla
 długości: *Temzilo: długość terminu musi być wielokrotnością 15 minut (od 15 do 480).* — i żadne z pól Temzilo nie zostaje zapisane, więc

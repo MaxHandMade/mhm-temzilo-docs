@@ -24,6 +24,8 @@ para más productos, o para ajustar uno con más detalle, abre el producto y ve 
 | **Reserva más temprana (horas de antelación)** | Opcional. Déjalo vacío para usar la regla general de Temzilo → Horario de trabajo. |
 | **Reserva más tardía (días de antelación)** | Opcional, de 1 a 62. Déjalo vacío para usar la regla general. |
 | **Política de cancelación y cambios** | Opcional. Déjalo vacío para usar la política general de Temzilo → Ajustes. |
+| **Cambios del cliente** | Opcional. Permite o prohíbe los cambios en línea para este servicio y fija sus propias horas límite. Consulta [Cambios del cliente](./customer-changes.md). |
+| **Preguntas para el cliente** | Opcional. Hasta 10 preguntas breves al pagar. Consulta [Preguntas de la reserva](./booking-questions.md). |
 
 Si un valor no es válido (por ejemplo, una duración de 50 o 600 minutos), WooCommerce muestra un error en la parte superior de la página del producto —para
 la duración: *Temzilo: la duración de la franja debe ser un múltiplo de 15 minutos (de 15 a 480).*— y no se guarda ninguno de los campos de Temzilo, de modo que
