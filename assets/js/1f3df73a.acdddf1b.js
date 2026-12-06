@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkmhm_temzilo_docs=globalThis.webpackChunkmhm_temzilo_docs||[]).push([[9382],{1234(e){e.exports=JSON.parse('{"metadata":{"permalink":"/mhm-temzilo-docs/release-notes","page":1,"postsPerPage":10,"totalPages":1,"totalCount":2,"blogDescription":"What changes for your shop in each MHM Temzilo release.","blogTitle":"Release notes"}}')}}]);

@@ -1,1 +1,0 @@
-"use strict";(globalThis.webpackChunkmhm_temzilo_docs=globalThis.webpackChunkmhm_temzilo_docs||[]).push([[903],{1912(e){e.exports=JSON.parse('{"blogBasePath":"/mhm-temzilo-docs/de/release-notes","blogTitle":"Release notes","authorsListPath":"/mhm-temzilo-docs/de/release-notes/authors"}')}}]);
