@@ -2,11 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes</id>
     <title>MHM Temzilo Documentation Blog</title>
-    <updated>2026-11-30T00:00:00.000Z</updated>
+    <updated>2026-12-06T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes"/>
     <subtitle>MHM Temzilo Documentation Blog</subtitle>
     <icon>https://MaxHandMade.github.io/mhm-temzilo-docs/img/favicon.png</icon>
+    <entry>
+        <title type="html"><![CDATA[MHM Temzilo 1.3.0]]></title>
+        <id>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-3-0</id>
+        <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-3-0"/>
+        <updated>2026-12-06T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Customers can change or cancel their own appointments, you can ask booking questions at checkout, and free orders show "Free".]]></summary>
+        <content type="html"><![CDATA[<p>MHM Temzilo 1.3.0 lets customers move or cancel their own appointments, and lets you ask a few short questions when they book.
+Both are optional: after updating, nothing changes for your shop until you turn them on.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="new">New<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-3-0#new" class="hash-link" aria-label="Direct link to New" title="Direct link to New" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Customers can change or cancel their appointment.</strong> Turn it on in <strong>Temzilo → Settings</strong>, set how many hours before the
+appointment it stops and how many changes one booking may have, and override the rules per service. Logged-in customers use
+buttons on their order page; guests ask for a one-time link by email that works for 30 minutes. You are told by email, and a
+customer's cancellation never changes or refunds the WooCommerce order. See <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/docs/configuration/customer-changes">Customer changes</a>.</li>
+<li class=""><strong>Booking questions.</strong> Add up to 10 short questions to a service (short text, long text, choice, checkbox), each optional or
+required. The answers are saved with the booking and appear in the emails, the appointment detail, the order box, the
+appointment card and the CSV export. They are covered by the WordPress personal data export and erasure and by the retention
+period. Please do not ask for health or other sensitive information. See <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/docs/configuration/booking-questions">Booking questions</a>.</li>
+<li class=""><strong>Coupons.</strong> Percentage and fixed-amount-per-product coupons are documented, including how a fixed amount follows the number of
+chosen times. See <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/docs/configuration/coupons-taxes-invoices">Coupons, taxes and invoices</a>.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="changed">Changed<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-3-0#changed" class="hash-link" aria-label="Direct link to Changed" title="Direct link to Changed" translate="no">​</a></h2>
+<ul>
+<li class="">An order with a zero total (for example a 100 % coupon) now shows the payment state <strong>Free</strong> instead of <strong>Paid</strong>.</li>
+<li class="">The Turkish and Dutch translations follow the WordPress glossaries more closely.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="coming-from-121">Coming from 1.2.1<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-3-0#coming-from-121" class="hash-link" aria-label="Direct link to Coming from 1.2.1" title="Direct link to Coming from 1.2.1" translate="no">​</a></h2>
+<p>Update as usual: your settings, products and appointments stay as they are, and customer changes start <strong>off</strong>. If you changed
+the email templates in your theme, copy the plugin's updated <code>mhmtemzilo-booking-details.php</code> again so booking answers show up.</p>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[MHM Temzilo 1.2.0]]></title>
         <id>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-2-0</id>

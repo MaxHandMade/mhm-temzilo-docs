@@ -2,11 +2,38 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes</id>
     <title>MHM Temzilo Documentation Blog</title>
-    <updated>2026-11-30T00:00:00.000Z</updated>
+    <updated>2026-12-06T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes"/>
     <subtitle>MHM Temzilo Documentation Blog</subtitle>
     <icon>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/img/favicon.png</icon>
+    <entry>
+        <title type="html"><![CDATA[MHM Temzilo 1.3.0]]></title>
+        <id>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-3-0</id>
+        <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-3-0"/>
+        <updated>2026-12-06T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Les clients peuvent modifier ou annuler leurs propres rendez-vous, et vous pouvez poser des questions de réservation au paiement.]]></summary>
+        <content type="html"><![CDATA[<p>MHM Temzilo 1.3.0 permet aux clients de déplacer ou d’annuler leurs propres rendez-vous, et à vous de poser quelques questions courtes lors de la réservation.
+Les deux sont facultatives : après la mise à jour, rien ne change pour votre boutique tant que vous ne les activez pas.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="nouveautés">Nouveautés<a href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-3-0#nouveaut%C3%A9s" class="hash-link" aria-label="Lien direct vers Nouveautés" title="Lien direct vers Nouveautés" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Les clients peuvent modifier ou annuler leur rendez-vous.</strong> Activez-le dans <strong>Temzilo → Réglages</strong>, fixez combien d’heures avant le rendez-vous cela s’arrête et combien de modifications une réservation peut avoir, puis surchargez les règles par service.
+Les clients connectés utilisent des boutons sur la page de leur commande ; les invités demandent par e-mail un lien à usage unique valable 30 minutes. Vous êtes prévenu par e-mail, et l’annulation d’un client ne modifie ni ne rembourse jamais
+la commande WooCommerce. Voir <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/docs/configuration/customer-changes">Modifications par le client</a>.</li>
+<li class=""><strong>Questions de réservation.</strong> Ajoutez jusqu’à 10 questions courtes à un service (texte court, texte long, choix, case à cocher), chacune facultative ou obligatoire. Les réponses sont enregistrées avec la réservation et apparaissent dans les e-mails,
+le détail du rendez-vous, le bloc de la commande, la carte du rendez-vous et l’export CSV. Elles sont couvertes par l’export et l’effacement des données personnelles de WordPress et par la durée de conservation. Merci de ne pas demander d’informations de santé
+ni d’autres informations sensibles. Voir <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/docs/configuration/booking-questions">Questions de réservation</a>.</li>
+<li class=""><strong>Coupons.</strong> Les coupons en pourcentage et à montant fixe par produit sont documentés, y compris la façon dont un montant fixe suit le nombre d’horaires choisis. Voir <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/docs/configuration/coupons-taxes-invoices">Coupons, taxes et factures</a>.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="modifié">Modifié<a href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-3-0#modifi%C3%A9" class="hash-link" aria-label="Lien direct vers Modifié" title="Lien direct vers Modifié" translate="no">​</a></h2>
+<ul>
+<li class="">Une commande de total zéro (par exemple avec un coupon de 100 %) affiche désormais l’état de paiement comme gratuit plutôt que payé.</li>
+<li class="">Les traductions turque et néerlandaise suivent de plus près les glossaires de WordPress.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="si-vous-venez-de-la-121">Si vous venez de la 1.2.1<a href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-3-0#si-vous-venez-de-la-121" class="hash-link" aria-label="Lien direct vers Si vous venez de la 1.2.1" title="Lien direct vers Si vous venez de la 1.2.1" translate="no">​</a></h2>
+<p>Mettez à jour comme d’habitude : vos réglages, produits et rendez-vous restent tels quels, et les modifications par le client démarrent <strong>désactivées</strong>. Si vous avez modifié les modèles d’e-mail dans votre thème, recopiez le fichier mis à jour
+<code>mhmtemzilo-booking-details.php</code> de l’extension pour que les réponses de réservation s’affichent.</p>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[MHM Temzilo 1.2.0]]></title>
         <id>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-2-0</id>
