@@ -33,7 +33,7 @@ wygrywa w obu kierunkach: możesz dopuścić zmiany dla jednej usługi, gdy resz
 
 ## Co widzi klient
 
-Zmienić można tylko **potwierdzoną** wizytę z zamówienia, które nie jest anulowane, zwrócone ani nieudane. Na stronie zamówienia i w **Moje konto → Zamówienia** jej karta mówi
+Zmienić można tylko **potwierdzoną** wizytę z zamówienia, które nie jest anulowane, zwrócone ani nieudane. Na stronie zamówienia, także w widoku zamówienia otwieranym z **Moje konto → Zamówienia**, jej karta mówi
 *Tę wizytę możesz zmienić lub anulować do …* wraz z terminem i oferuje **Zmień termin** oraz **Anuluj wizytę**.
 
 - **Zmień termin** otwiera pasek dni i wolne godziny, tak jak przy składaniu zamówienia. Nowa godzina jest najpierw blokowana, a stara zwalniana później, więc klient nigdy nie zostaje
@@ -84,9 +84,6 @@ kiedy zechcesz; pełny zwrot zamyka też wizytę (zobacz [Kupony, podatki i fakt
 
 ## Jeśli Twoja strona działa za serwerem proxy
 
-Aby zapobiec zgadywaniu, Temzilo ogranicza **nieudane próby** otwarcia wizyty z błędnym kluczem lub logowaniem (20 na 10 minut dla jednego adresu odwiedzającego) oraz liczbę żądanych linków
-(3 na zamówienie na godzinę). Temzilo odczytuje adres odwiedzającego z serwera i nie ufa przekazywanym nagłówkom.
+Aby zapobiec zgadywaniu i nadużyciom, Temzilo ogranicza nieudane próby otwarcia wizyty z błędnym kluczem lub logowaniem (20 na 10 minut dla jednego adresu odwiedzającego), żądania linków (3 na zamówienie na godzinę i 10 na godzinę dla jednego adresu odwiedzającego) oraz ładowanie wolnych godzin przy zmianie terminu (60 na minutę dla jednego adresu odwiedzającego). Temzilo odczytuje adres odwiedzającego z serwera i nie ufa przekazywanym nagłówkom.
 
-Na stronie za odwrotnym proxy lub CDN, które nie przekazuje serwerowi prawdziwego adresu, wszyscy odwiedzający mogą wyglądać jak jeden adres. Wtedy seria nieudanych prób od kogokolwiek może na jakiś czas zablokować
-*nieudane* próby wszystkich. Zalogowani klienci i goście z ważnym linkiem nie są dotknięci, bo ich żądania nie są tak liczone. Jeśli to zauważysz, poproś hosting o przekazywanie
-prawdziwego adresu odwiedzającego do WordPressa.
+Na stronie za odwrotnym proxy lub CDN, które nie przekazuje serwerowi prawdziwego adresu, wszyscy odwiedzający mogą wyglądać jak jeden adres. Wtedy seria żądań od kogokolwiek może na jakiś czas wyczerpać te limity dla wszystkich: kolejne nieudane próby, żądania linków i sprawdzanie godzin są odrzucane, aż okno minie. Jeśli to zauważysz, poproś hosting o przekazywanie prawdziwego adresu odwiedzającego do WordPressa.

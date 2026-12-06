@@ -33,7 +33,7 @@ prevale in entrambe le direzioni: puoi consentire le modifiche per un servizio m
 
 ## Cosa vede il cliente
 
-Si può modificare solo un appuntamento **confermato** di un ordine non annullato, non rimborsato e non fallito. Nella pagina dell'ordine e in **Il mio account → Ordini**, la sua scheda dice
+Si può modificare solo un appuntamento **confermato** di un ordine non annullato, non rimborsato e non fallito. Nella pagina dell'ordine, compresa la vista dell'ordine che apri da **Il mio account → Ordini**, la sua scheda dice
 *Puoi modificare o annullare questo appuntamento fino a …* con la scadenza, e offre **Cambia orario** e **Annulla appuntamento**.
 
 - **Cambia orario** apre la striscia dei giorni e gli orari liberi, come al pagamento. Il nuovo orario viene prima bloccato e il vecchio liberato dopo, così il cliente non resta mai
@@ -85,9 +85,6 @@ quando vuoi; un rimborso totale chiude anche l'appuntamento (vedi [Coupon, impos
 
 ## Se il tuo sito è dietro un proxy
 
-Per impedire tentativi alla cieca, Temzilo limita i **tentativi falliti** di aprire un appuntamento con una chiave o un accesso errati (20 in 10 minuti per indirizzo di visitatore) e il numero di link richiesti
-(3 per ordine all'ora). Temzilo legge l'indirizzo del visitatore dal server e non si fida delle intestazioni inoltrate.
+Per impedire tentativi alla cieca e abusi, Temzilo limita i tentativi falliti di aprire un appuntamento con una chiave o un accesso errati (20 in 10 minuti per indirizzo di visitatore), le richieste di link (3 per ordine all'ora e 10 all'ora per un indirizzo di visitatore) e il caricamento degli orari liberi quando si cambia un orario (60 al minuto per un indirizzo di visitatore). Temzilo legge l'indirizzo del visitatore dal server e non si fida delle intestazioni inoltrate.
 
-Su un sito dietro un reverse proxy o una CDN che non passa l'indirizzo reale al server, tutti i visitatori possono sembrare un unico indirizzo. In quel caso una raffica di tentativi falliti di chiunque può bloccare per un po'
-i tentativi *falliti* di tutti. I clienti con accesso effettuato e gli ospiti con un link valido non sono interessati, perché le loro richieste non vengono contate così. Se te ne accorgi, chiedi al tuo hosting di passare
-a WordPress l'indirizzo reale del visitatore.
+Su un sito dietro un reverse proxy o una CDN che non passa l'indirizzo reale al server, tutti i visitatori possono sembrare un unico indirizzo. In quel caso una raffica di richieste di chiunque può esaurire questi limiti per tutti per un po': ulteriori tentativi falliti, richieste di link e ricerche di orari vengono rifiutati finché la finestra non passa. Se te ne accorgi, chiedi al tuo hosting di passare a WordPress l'indirizzo reale del visitatore.

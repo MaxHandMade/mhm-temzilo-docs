@@ -33,7 +33,7 @@ l’emporte dans les deux sens : vous pouvez autoriser les modifications pour un
 
 ## Ce que voit le client
 
-Seul un rendez-vous **confirmé** d’une commande non annulée, non remboursée et non échouée peut être modifié. Sur la page de la commande et dans **Mon compte → Commandes**, sa carte indique
+Seul un rendez-vous **confirmé** d’une commande non annulée, non remboursée et non échouée peut être modifié. Sur la page de la commande, y compris la vue de la commande que vous ouvrez depuis **Mon compte → Commandes**, sa carte indique
 *Vous pouvez modifier ou annuler ce rendez-vous jusqu’au …* avec l’échéance, et propose **Modifier le créneau** et **Annuler le rendez-vous**.
 
 - **Modifier le créneau** ouvre la bande des jours et les horaires libres, comme au paiement. Le nouvel horaire est d’abord verrouillé, puis l’ancien est libéré : le client ne se retrouve jamais sans
@@ -85,9 +85,6 @@ quand vous le souhaitez ; un remboursement total clôt aussi le rendez-vous (voi
 
 ## Si votre site est derrière un proxy
 
-Pour empêcher les essais au hasard, Temzilo limite les **tentatives échouées** d’ouvrir un rendez-vous avec une mauvaise clé ou une mauvaise connexion (20 en 10 minutes par adresse de visiteur) et le nombre de liens demandés
-(3 par commande et par heure). Temzilo lit l’adresse du visiteur sur le serveur et ne se fie pas aux en-têtes transférés.
+Pour empêcher les essais au hasard et les abus, Temzilo limite les tentatives échouées d’ouvrir un rendez-vous avec une mauvaise clé ou une mauvaise connexion (20 en 10 minutes par adresse de visiteur), les demandes de lien (3 par commande et par heure, et 10 par heure pour une adresse de visiteur) et le chargement des horaires libres lors d’un changement d’horaire (60 par minute pour une adresse de visiteur). Temzilo lit l’adresse du visiteur sur le serveur et ne se fie pas aux en-têtes transférés.
 
-Sur un site derrière un proxy inverse ou un CDN qui ne transmet pas l’adresse réelle au serveur, tous les visiteurs peuvent sembler n’avoir qu’une seule adresse. Une rafale de tentatives échouées de n’importe qui peut alors bloquer un
-moment les tentatives *échouées* de tout le monde. Les clients connectés et les invités avec un lien valide ne sont pas touchés, car leurs requêtes ne sont pas comptées ainsi. Si vous le constatez, demandez à votre hébergeur de transmettre
-l’adresse réelle du visiteur à WordPress.
+Sur un site derrière un proxy inverse ou un CDN qui ne transmet pas l’adresse réelle au serveur, tous les visiteurs peuvent sembler n’avoir qu’une seule adresse. Une rafale de requêtes de n’importe qui peut alors épuiser ces limites pour tout le monde pendant un moment : les nouvelles tentatives échouées, demandes de lien et consultations d’horaires sont refusées jusqu’à la fin de la fenêtre. Si vous le constatez, demandez à votre hébergeur de transmettre l’adresse réelle du visiteur à WordPress.

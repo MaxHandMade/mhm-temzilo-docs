@@ -36,8 +36,7 @@ Dienstleistung erlauben, während sie sonst aus bleiben, oder umgekehrt.
 
 ## Was der Kunde sieht
 
-Nur ein **bestätigter** Termin einer Bestellung, die nicht storniert, erstattet oder fehlgeschlagen ist, kann geändert werden. Auf der Bestellseite und unter
-**Mein Konto → Bestellungen** zeigt die Terminkarte *Du kannst diesen Termin bis … ändern oder stornieren.* mit der Frist und bietet
+Nur ein **bestätigter** Termin einer Bestellung, die nicht storniert, erstattet oder fehlgeschlagen ist, kann geändert werden. Auf der Bestellseite, auch in der Bestellansicht, die du über **Mein Konto → Bestellungen** öffnest, zeigt die Terminkarte *Du kannst diesen Termin bis … ändern oder stornieren.* mit der Frist und bietet
 **Uhrzeit ändern** und **Termin stornieren** an.
 
 - **Uhrzeit ändern** öffnet den Tagesstreifen und die freien Uhrzeiten, genau wie an der Kasse. Die neue Uhrzeit wird zuerst gesperrt und die alte danach freigegeben,
@@ -94,9 +93,6 @@ Bestellung bezahlt, erstattest du sie selbst in WooCommerce, wann du möchtest; 
 
 ## Wenn deine Website hinter einem Proxy läuft
 
-Um Raten zu verhindern, begrenzt Temzilo **fehlgeschlagene Versuche**, einen Termin mit falschem Schlüssel oder falscher Anmeldung zu öffnen (20 in 10 Minuten pro Besucheradresse),
-und die Zahl der angeforderten Links (3 pro Bestellung und Stunde). Temzilo liest die Adresse des Besuchers vom Server und vertraut weitergeleiteten Headern nicht.
+Um Raten und Missbrauch zu verhindern, begrenzt Temzilo fehlgeschlagene Versuche, einen Termin mit falschem Schlüssel oder falscher Anmeldung zu öffnen (20 in 10 Minuten pro Besucheradresse), Link-Anfragen (3 pro Bestellung und Stunde sowie 10 pro Stunde für eine Besucheradresse) und das Laden freier Uhrzeiten beim Ändern einer Uhrzeit (60 pro Minute für eine Besucheradresse). Temzilo liest die Adresse des Besuchers vom Server und vertraut weitergeleiteten Headern nicht.
 
-Bei einer Website hinter einem Reverse-Proxy oder CDN, der die echte Adresse nicht an den Server weitergibt, können alle Besucher wie eine einzige Adresse aussehen. Dann kann
-eine Serie fehlgeschlagener Versuche von irgendjemandem weitere *fehlgeschlagene* Versuche aller eine Weile blockieren. Angemeldete Kunden und Gäste mit einem gültigen Link
-sind nicht betroffen, weil ihre Anfragen so nicht gezählt werden. Siehst du das, bitte deinen Hoster, die echte Besucheradresse an WordPress weiterzugeben.
+Bei einer Website hinter einem Reverse-Proxy oder CDN, der die echte Adresse nicht an den Server weitergibt, können alle Besucher wie eine einzige Adresse aussehen. Dann kann eine Serie von Anfragen von irgendjemandem diese Grenzen für alle eine Weile aufbrauchen: Weitere fehlgeschlagene Versuche, Link-Anfragen und Abfragen freier Uhrzeiten werden abgelehnt, bis das Zeitfenster vorbei ist. Siehst du das, bitte deinen Hoster, die echte Besucheradresse an WordPress weiterzugeben.

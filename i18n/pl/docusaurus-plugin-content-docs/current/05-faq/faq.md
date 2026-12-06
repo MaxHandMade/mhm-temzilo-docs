@@ -67,9 +67,7 @@ Zobacz [Zmiany klienta](../02-configuration/customer-changes.md).
 
 ## Czy Temzilo działa z kuponami? {#coupons}
 
-Tak. Kupony procentowe i kupony o stałej kwocie na produkt są stosowane przez WooCommerce do ceny. Kupon o stałej kwocie na produkt działa według reguły WooCommerce: rabat jest mnożony przez ilość, tu liczbę wybranych godzin,
-więc stosuje się go raz na godzinę, a nie raz na zamówienie. Kupon 100 % czyni zamówienie bezpłatnym, a wizyta zostaje potwierdzona od razu. Zobacz
-[Kupony, podatki i faktury](../02-configuration/coupons-taxes-invoices.md).
+Tak, w przypadkach wymienionych na [stronie o kuponach](../02-configuration/coupons-taxes-invoices.md): kupony procentowe i kupony o stałej kwocie na produkt są stosowane przez WooCommerce do ceny. Kupon o stałej kwocie na produkt działa według reguły WooCommerce: rabat jest mnożony przez ilość, tu liczbę wybranych godzin, więc stosuje się go raz na godzinę, a nie raz na zamówienie. Kupon 100 % czyni zamówienie bezpłatnym, a wizyta zostaje potwierdzona od razu. Zobacz [Kupony, podatki i faktury](../02-configuration/coupons-taxes-invoices.md).
 
 ## Zmieniłem szablony e-maili w motywie. Czy odpowiedzi do rezerwacji się pokażą? {#email-templates}
 

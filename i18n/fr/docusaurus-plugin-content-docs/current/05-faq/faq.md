@@ -67,9 +67,7 @@ Voir [Modifications par le client](../02-configuration/customer-changes.md).
 
 ## Temzilo fonctionne-t-il avec les coupons ? {#coupons}
 
-Oui. Les coupons en pourcentage et les coupons à montant fixe par produit sont appliqués par WooCommerce sur le prix. Un coupon à montant fixe par produit suit la règle de WooCommerce : la remise est multipliée par la quantité, ici le nombre d’horaires choisis,
-et s’applique donc une fois par horaire et non une fois par commande. Un coupon de 100 % rend la commande gratuite et le rendez-vous est confirmé immédiatement. Voir
-[Coupons, taxes et factures](../02-configuration/coupons-taxes-invoices.md).
+Oui, pour les cas listés sur la [page des coupons](../02-configuration/coupons-taxes-invoices.md) : les coupons en pourcentage et les coupons à montant fixe par produit sont appliqués par WooCommerce sur le prix. Un coupon à montant fixe par produit suit la règle de WooCommerce : la remise est multipliée par la quantité, ici le nombre d’horaires choisis, et s’applique donc une fois par horaire et non une fois par commande. Un coupon de 100 % rend la commande gratuite et le rendez-vous est confirmé immédiatement. Voir [Coupons, taxes et factures](../02-configuration/coupons-taxes-invoices.md).
 
 ## J’ai modifié les modèles d’e-mail dans mon thème. Les réponses de réservation s’afficheront-elles ? {#email-templates}
 

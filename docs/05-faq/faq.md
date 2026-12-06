@@ -68,10 +68,7 @@ WooCommerce if you want to. See [Customer changes](../02-configuration/customer-
 
 ## Does Temzilo work with coupons? {#coupons}
 
-Yes. Percentage coupons and fixed-amount-per-product coupons are applied by WooCommerce on top of the price. A fixed-amount-per-product
-coupon follows WooCommerce's rule: the discount is multiplied by the quantity, here the number of chosen times, so it applies once
-per time and not once per order. A 100 % coupon makes the order free and the appointment is confirmed at once. See
-[Coupons, taxes and invoices](../02-configuration/coupons-taxes-invoices.md).
+Yes, for the cases listed on the [coupons page](../02-configuration/coupons-taxes-invoices.md): percentage coupons and fixed-amount-per-product coupons are applied by WooCommerce on top of the price. A fixed-amount-per-product coupon follows WooCommerce's rule: the discount is multiplied by the quantity, here the number of chosen times, so it applies once per time and not once per order. A 100 % coupon makes the order free and the appointment is confirmed at once. See [Coupons, taxes and invoices](../02-configuration/coupons-taxes-invoices.md).
 
 ## I changed the email templates in my theme. Do the booking answers show up? {#email-templates}
 

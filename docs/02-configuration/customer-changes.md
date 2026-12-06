@@ -35,8 +35,7 @@ service while the rest stay off, or the other way round.
 
 ## What the customer sees
 
-Only a **confirmed** appointment of an order that is not cancelled, refunded or failed can be changed. On the order page and in
-**My account → Orders**, its card says *You can change or cancel this appointment until …* with the deadline, and offers
+Only a **confirmed** appointment of an order that is not cancelled, refunded or failed can be changed. On the order page, including the order view you open from **My account → Orders**, its card says *You can change or cancel this appointment until …* with the deadline, and offers
 **Change time** and **Cancel appointment**.
 
 - **Change time** opens the day strip and the free times, the same as at checkout. The new time is locked first and the old one is
@@ -95,11 +94,6 @@ says *by the customer*, and the changes used count includes the customer's moves
 
 ## If you run the site behind a proxy
 
-To prevent guessing, Temzilo limits **failed attempts** to open a booking with a wrong key or login (20 in 10 minutes for one visitor
-address) and the number of links requested (3 per order per hour). Temzilo reads the visitor's address from the server and does
-not trust forwarded headers.
+To prevent guessing and abuse, Temzilo limits failed attempts to open a booking with a wrong key or login (20 in 10 minutes for one visitor address), link requests (3 per order per hour and 10 per hour for one visitor address) and the loading of free times when changing a time (60 per minute for one visitor address). Temzilo reads the visitor's address from the server and does not trust forwarded headers.
 
-On a site behind a reverse proxy or CDN that does not pass the real address on to the server, all visitors can look like one
-address. Then a burst of failed attempts from anyone can block further *failed* attempts for everybody for a while. Logged-in
-customers and guests with a valid link are not affected, because their requests are not counted that way. If you see this, ask
-your host to pass the real visitor address to WordPress.
+On a site behind a reverse proxy or CDN that does not pass the real address on to the server, all visitors can look like one address. Then a burst of requests from anyone can use up these limits for everybody for a while: further failed attempts, link requests and time lookups are refused until the window passes. If you see this, ask your host to pass the real visitor address to WordPress.

@@ -33,7 +33,7 @@ je kunt wijzigingen voor één dienst toestaan terwijl de rest uit blijft, of an
 
 ## Wat de klant ziet
 
-Alleen een **bevestigde** afspraak van een bestelling die niet is geannuleerd, terugbetaald of mislukt, kan worden gewijzigd. Op de bestelpagina en onder **Mijn account → Bestellingen** zegt de afspraakkaart
+Alleen een **bevestigde** afspraak van een bestelling die niet is geannuleerd, terugbetaald of mislukt, kan worden gewijzigd. Op de bestelpagina, ook in de bestelweergave die je opent via **Mijn account → Bestellingen**, zegt de afspraakkaart
 *Je kunt deze afspraak wijzigen of annuleren tot …* met de deadline, en biedt **Tijd wijzigen** en **Afspraak annuleren** aan.
 
 - **Tijd wijzigen** opent de dagenstrook en de vrije tijden, net als bij het afrekenen. De nieuwe tijd wordt eerst vergrendeld en de oude daarna vrijgegeven, zodat de klant nooit zonder tijd komt te zitten.
@@ -84,9 +84,6 @@ een volledige terugbetaling sluit ook de afspraak (zie [Kortingsbonnen, belastin
 
 ## Als je site achter een proxy draait
 
-Om gokken te voorkomen beperkt Temzilo het aantal **mislukte pogingen** om een afspraak te openen met een verkeerde sleutel of login (20 per 10 minuten per bezoekersadres) en het aantal aangevraagde links
-(3 per bestelling per uur). Temzilo leest het adres van de bezoeker van de server en vertrouwt doorgestuurde headers niet.
+Om gokken en misbruik te voorkomen beperkt Temzilo mislukte pogingen om een afspraak te openen met een verkeerde sleutel of login (20 per 10 minuten per bezoekersadres), linkaanvragen (3 per bestelling per uur en 10 per uur per bezoekersadres) en het laden van vrije tijden bij het wijzigen van een tijd (60 per minuut per bezoekersadres). Temzilo leest het adres van de bezoeker van de server en vertrouwt doorgestuurde headers niet.
 
-Op een site achter een reverse proxy of CDN die het echte adres niet aan de server doorgeeft, kunnen alle bezoekers op één adres lijken. Dan kan een reeks mislukte pogingen van wie dan ook een tijdlang
-de *mislukte* pogingen van iedereen blokkeren. Ingelogde klanten en gasten met een geldige link merken daar niets van, omdat hun verzoeken niet zo worden geteld. Zie je dit, vraag dan je hostingpartij het echte bezoekersadres
-aan WordPress door te geven.
+Op een site achter een reverse proxy of CDN die het echte adres niet aan de server doorgeeft, kunnen alle bezoekers op één adres lijken. Dan kan een reeks verzoeken van wie dan ook deze grenzen een tijdlang voor iedereen opgebruiken: verdere mislukte pogingen, linkaanvragen en tijdopvragingen worden geweigerd totdat het venster voorbij is. Zie je dit, vraag dan je hostingpartij het echte bezoekersadres aan WordPress door te geven.

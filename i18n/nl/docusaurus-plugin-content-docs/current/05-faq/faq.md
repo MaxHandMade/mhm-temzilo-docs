@@ -67,9 +67,7 @@ Zie [Wijzigingen door klanten](../02-configuration/customer-changes.md).
 
 ## Werkt Temzilo met kortingsbonnen? {#coupons}
 
-Ja. Percentagebonnen en bonnen met een vast bedrag per product worden door WooCommerce op de prijs toegepast. Een bon met een vast bedrag per product volgt de regel van WooCommerce: de korting wordt met de hoeveelheid vermenigvuldigd, hier het aantal gekozen tijden,
-en geldt dus één keer per tijd en niet één keer per bestelling. Een bon van 100 % maakt de bestelling gratis en de afspraak wordt meteen bevestigd. Zie
-[Kortingsbonnen, belastingen en facturen](../02-configuration/coupons-taxes-invoices.md).
+Ja, voor de gevallen die op de [pagina over kortingsbonnen](../02-configuration/coupons-taxes-invoices.md) staan: percentagebonnen en bonnen met een vast bedrag per product worden door WooCommerce op de prijs toegepast. Een bon met een vast bedrag per product volgt de regel van WooCommerce: de korting wordt met de hoeveelheid vermenigvuldigd, hier het aantal gekozen tijden, en geldt dus één keer per tijd en niet één keer per bestelling. Een bon van 100 % maakt de bestelling gratis en de afspraak wordt meteen bevestigd. Zie [Kortingsbonnen, belastingen en facturen](../02-configuration/coupons-taxes-invoices.md).
 
 ## Ik heb de e-mailsjablonen in mijn thema aangepast. Verschijnen de boekingsantwoorden? {#email-templates}
 

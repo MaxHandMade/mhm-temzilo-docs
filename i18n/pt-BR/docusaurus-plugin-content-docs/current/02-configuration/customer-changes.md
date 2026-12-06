@@ -33,7 +33,7 @@ prevalece nos dois sentidos: você pode permitir alterações para um serviço e
 
 ## O que o cliente vê
 
-Só um agendamento **confirmado** de um pedido que não esteja cancelado, reembolsado nem com falha pode ser alterado. Na página do pedido e em **Minha conta → Pedidos**, o cartão diz
+Só um agendamento **confirmado** de um pedido que não esteja cancelado, reembolsado nem com falha pode ser alterado. Na página do pedido, inclusive na visualização do pedido que você abre em **Minha conta → Pedidos**, o cartão diz
 *Você pode alterar ou cancelar este agendamento até …* com o prazo, e oferece **Alterar horário** e **Cancelar agendamento**.
 
 - **Alterar horário** abre a faixa de dias e os horários livres, como no checkout. O novo horário é bloqueado primeiro e o antigo liberado depois, para que o cliente nunca fique
@@ -85,9 +85,6 @@ quando quiser; um reembolso total também encerra o agendamento (veja [Cupons, i
 
 ## Se o seu site está atrás de um proxy
 
-Para evitar tentativas de adivinhação, o Temzilo limita as **tentativas malsucedidas** de abrir um agendamento com uma chave ou login errados (20 em 10 minutos por endereço de visitante) e o número de links
-solicitados (3 por pedido por hora). O Temzilo lê o endereço do visitante do servidor e não confia em cabeçalhos encaminhados.
+Para evitar tentativas de adivinhação e abusos, o Temzilo limita as tentativas malsucedidas de abrir um agendamento com uma chave ou login errados (20 em 10 minutos por endereço de visitante), os pedidos de link (3 por pedido por hora e 10 por hora para um endereço de visitante) e o carregamento de horários livres ao alterar um horário (60 por minuto para um endereço de visitante). O Temzilo lê o endereço do visitante do servidor e não confia em cabeçalhos encaminhados.
 
-Em um site atrás de um proxy reverso ou CDN que não repassa o endereço real ao servidor, todos os visitantes podem parecer um único endereço. Aí uma rajada de tentativas malsucedidas de qualquer pessoa pode bloquear por um tempo
-as tentativas *malsucedidas* de todos. Clientes conectados e convidados com um link válido não são afetados, porque suas requisições não são contadas assim. Se isso acontecer, peça à sua hospedagem que repasse
-o endereço real do visitante ao WordPress.
+Em um site atrás de um proxy reverso ou CDN que não repassa o endereço real ao servidor, todos os visitantes podem parecer um único endereço. Aí uma rajada de requisições de qualquer pessoa pode esgotar esses limites para todos por um tempo: novas tentativas malsucedidas, pedidos de link e consultas de horários são recusados até a janela passar. Se isso acontecer, peça à sua hospedagem que repasse o endereço real do visitante ao WordPress.

@@ -33,7 +33,7 @@ La elección del producto prevalece en ambos sentidos: puedes permitir los cambi
 
 ## Qué ve el cliente
 
-Solo se puede cambiar una cita **confirmada** de un pedido que no esté cancelado, reembolsado ni fallido. En la página del pedido y en **Mi cuenta → Pedidos**, su tarjeta dice
+Solo se puede cambiar una cita **confirmada** de un pedido que no esté cancelado, reembolsado ni fallido. En la página del pedido, incluida la vista del pedido que abres desde **Mi cuenta → Pedidos**, su tarjeta dice
 *Puedes cambiar o cancelar esta cita hasta …* con el plazo, y ofrece **Cambiar hora** y **Cancelar cita**.
 
 - **Cambiar hora** abre la tira de días y las horas libres, igual que al pagar. La nueva hora se bloquea primero y la anterior se libera después, así que el cliente nunca se queda
@@ -85,8 +85,6 @@ cambios usados incluye los movimientos del cliente.
 
 ## Si tu sitio está detrás de un proxy
 
-Para evitar que se adivinen claves, Temzilo limita los **intentos fallidos** de abrir una cita con una clave o un inicio de sesión incorrectos (20 en 10 minutos por dirección de visitante) y el número de enlaces
-solicitados (3 por pedido y hora). Temzilo lee la dirección del visitante desde el servidor y no se fía de las cabeceras reenviadas.
+Para evitar que se adivinen claves y los abusos, Temzilo limita los intentos fallidos de abrir una cita con una clave o un inicio de sesión incorrectos (20 en 10 minutos por dirección de visitante), las solicitudes de enlace (3 por pedido y hora y 10 por hora para una dirección de visitante) y la carga de horas libres al cambiar una hora (60 por minuto para una dirección de visitante). Temzilo lee la dirección del visitante desde el servidor y no se fía de las cabeceras reenviadas.
 
-En un sitio detrás de un proxy inverso o una CDN que no pasa la dirección real al servidor, todos los visitantes pueden parecer una sola dirección. Entonces una ráfaga de intentos fallidos de cualquiera puede bloquear durante un tiempo
-los intentos *fallidos* de todos. Los clientes con sesión iniciada y los invitados con un enlace válido no se ven afectados, porque sus peticiones no se cuentan así. Si lo ves, pide a tu proveedor de alojamiento que pase la dirección real del visitante a WordPress.
+En un sitio detrás de un proxy inverso o una CDN que no pasa la dirección real al servidor, todos los visitantes pueden parecer una sola dirección. Entonces una ráfaga de solicitudes de cualquiera puede agotar estos límites para todos durante un tiempo: los nuevos intentos fallidos, las solicitudes de enlace y las consultas de horas se rechazan hasta que pase la ventana. Si lo ves, pide a tu proveedor de alojamiento que pase la dirección real del visitante a WordPress.

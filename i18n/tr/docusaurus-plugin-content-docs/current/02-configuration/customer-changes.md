@@ -36,8 +36,7 @@ verebilir, ya da tersini yapabilirsin.
 
 ## Müşteri ne görür
 
-Yalnız iptal edilmemiş, iade edilmemiş ve başarısız olmamış bir siparişin **onaylı** randevusu değiştirilebilir. Sipariş sayfasında ve
-**Hesabım → Siparişler**'de randevu kartı son tarihle birlikte *Bu randevuyu … tarihine kadar değiştirebilir ya da iptal
+Yalnız iptal edilmemiş, iade edilmemiş ve başarısız olmamış bir siparişin **onaylı** randevusu değiştirilebilir. Sipariş sayfasında, **Hesabım → Siparişler**'den açtığın sipariş görünümü dahil, randevu kartı son tarihle birlikte *Bu randevuyu … tarihine kadar değiştirebilir ya da iptal
 edebilirsin.* der ve **Saati değiştir** ile **Randevuyu iptal et** düğmelerini sunar.
 
 - **Saati değiştir**, ödeme sayfasındaki gibi gün şeridini ve boş saatleri açar. Yeni saat önce kilitlenir, eskisi sonra bırakılır;
@@ -95,11 +94,6 @@ Sipariş ödenmişse istediğinde iadeyi WooCommerce'te kendin yaparsın; tam ia
 
 ## Siteniz bir vekil sunucunun arkasındaysa
 
-Tahmin yürütmeyi önlemek için Temzilo, yanlış anahtar ya da oturumla bir randevuyu açmaya yönelik **başarısız denemeleri** (bir
-ziyaretçi adresi için 10 dakikada 20) ve istenen bağlantı sayısını (sipariş başına saatte 3) sınırlar. Temzilo ziyaretçinin adresini
-sunucudan okur; iletilmiş (forwarded) başlıklara güvenmez.
+Tahmin yürütmeyi ve kötüye kullanımı önlemek için Temzilo; yanlış anahtar ya da oturumla bir randevuyu açmaya yönelik başarısız denemeleri (bir ziyaretçi adresi için 10 dakikada 20), bağlantı isteklerini (sipariş başına saatte 3 ve bir ziyaretçi adresi için saatte 10) ve saat değiştirirken boş saatlerin yüklenmesini (bir ziyaretçi adresi için dakikada 60) sınırlar. Temzilo ziyaretçinin adresini sunucudan okur; iletilmiş (forwarded) başlıklara güvenmez.
 
-Gerçek adresi sunucuya iletmeyen bir ters vekil ya da CDN arkasındaki sitede bütün ziyaretçiler tek adres gibi görünebilir. O zaman
-herhangi birinden gelen bir yığın başarısız deneme, bir süre herkesin *başarısız* denemelerini engelleyebilir. Oturum açmış müşteriler
-ve geçerli bağlantılı misafirler etkilenmez, çünkü istekleri bu şekilde sayılmaz. Bunu görürsen barındırma sağlayıcından gerçek
-ziyaretçi adresini WordPress'e iletmesini iste.
+Gerçek adresi sunucuya iletmeyen bir ters vekil ya da CDN arkasındaki sitede bütün ziyaretçiler tek adres gibi görünebilir. O zaman herhangi birinden gelen bir yığın istek, bu sınırları bir süre herkes için tüketebilir: pencere geçene kadar yeni başarısız denemeler, bağlantı istekleri ve saat sorguları reddedilir. Bunu görürsen barındırma sağlayıcından gerçek ziyaretçi adresini WordPress'e iletmesini iste.

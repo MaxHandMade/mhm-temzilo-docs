@@ -67,9 +67,7 @@ Consulta [Cambios del cliente](../02-configuration/customer-changes.md).
 
 ## ¿Funciona Temzilo con cupones? {#coupons}
 
-Sí. WooCommerce aplica los cupones de porcentaje y los de importe fijo por producto sobre el precio. Un cupón de importe fijo por producto sigue la regla de WooCommerce: el descuento se multiplica por la cantidad, aquí el número de horas elegidas,
-así que se aplica una vez por hora y no una vez por pedido. Un cupón del 100 % hace gratuito el pedido y la cita se confirma de inmediato. Consulta
-[Cupones, impuestos y facturas](../02-configuration/coupons-taxes-invoices.md).
+Sí, en los casos que se enumeran en la [página de cupones](../02-configuration/coupons-taxes-invoices.md): WooCommerce aplica los cupones de porcentaje y los de importe fijo por producto sobre el precio. Un cupón de importe fijo por producto sigue la regla de WooCommerce: el descuento se multiplica por la cantidad, aquí el número de horas elegidas, así que se aplica una vez por hora y no una vez por pedido. Un cupón del 100 % hace gratuito el pedido y la cita se confirma de inmediato. Consulta [Cupones, impuestos y facturas](../02-configuration/coupons-taxes-invoices.md).
 
 ## Cambié las plantillas de correo en mi tema. ¿Aparecerán las respuestas de la reserva? {#email-templates}
 

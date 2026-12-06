@@ -70,10 +70,7 @@ iade etmez: istersen iadeyi WooCommerce'te kendin yaparsın. Bkz. [Müşteri de�
 
 ## Temzilo kuponlarla çalışır mı? {#coupons}
 
-Evet. Yüzde kuponları ve ürün başına sabit tutarlı kuponlar WooCommerce tarafından fiyatın üzerine uygulanır. Ürün başına sabit tutarlı
-kupon WooCommerce'in kuralını izler: indirim adetle çarpılır, burada adet seçilen saat sayısıdır; yani indirim sipariş başına bir kez
-değil, saat başına bir kez uygulanır. %100 kupon siparişi ücretsiz yapar ve randevu hemen onaylanır. Bkz.
-[Kuponlar, vergiler ve faturalar](../02-configuration/coupons-taxes-invoices.md).
+Evet, [kuponlar sayfasında](../02-configuration/coupons-taxes-invoices.md) listelenen durumlar için: yüzde kuponları ve ürün başına sabit tutarlı kuponlar WooCommerce tarafından fiyatın üzerine uygulanır. Ürün başına sabit tutarlı kupon WooCommerce'in kuralını izler: indirim adetle çarpılır, burada adet seçilen saat sayısıdır; yani indirim sipariş başına bir kez değil, saat başına bir kez uygulanır. %100 kupon siparişi ücretsiz yapar ve randevu hemen onaylanır. Bkz. [Kuponlar, vergiler ve faturalar](../02-configuration/coupons-taxes-invoices.md).
 
 ## Temamda e-posta şablonlarını değiştirdim. Randevu yanıtları görünür mü? {#email-templates}
 

@@ -67,9 +67,7 @@ Veja [Alterações do cliente](../02-configuration/customer-changes.md).
 
 ## O Temzilo funciona com cupons? {#coupons}
 
-Sim. Cupons percentuais e cupons de valor fixo por produto são aplicados pelo WooCommerce sobre o preço. Um cupom de valor fixo por produto segue a regra do WooCommerce: o desconto é multiplicado pela quantidade, aqui o número de horários escolhidos,
-então vale uma vez por horário e não uma vez por pedido. Um cupom de 100 % torna o pedido gratuito e o agendamento é confirmado na hora. Veja
-[Cupons, impostos e faturas](../02-configuration/coupons-taxes-invoices.md).
+Sim, nos casos listados na [página de cupons](../02-configuration/coupons-taxes-invoices.md): cupons percentuais e cupons de valor fixo por produto são aplicados pelo WooCommerce sobre o preço. Um cupom de valor fixo por produto segue a regra do WooCommerce: o desconto é multiplicado pela quantidade, aqui o número de horários escolhidos, então vale uma vez por horário e não uma vez por pedido. Um cupom de 100 % torna o pedido gratuito e o agendamento é confirmado na hora. Veja [Cupons, impostos e faturas](../02-configuration/coupons-taxes-invoices.md).
 
 ## Alterei os modelos de e-mail no meu tema. As respostas do agendamento vão aparecer? {#email-templates}
 
