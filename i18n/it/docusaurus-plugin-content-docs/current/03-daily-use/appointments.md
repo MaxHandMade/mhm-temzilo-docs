@@ -8,7 +8,7 @@ description: "L'elenco degli appuntamenti, il dettaglio dell'appuntamento, l'agg
 
 ## L'elenco degli appuntamenti
 
-**Temzilo → Appuntamenti** si apre con quattro contatori — **Oggi**, **Questa settimana**, **In attesa di pagamento** e **Pagamento in sede** — e
+**Temzilo → Appuntamenti** si apre con quattro contatori — **Oggi**, **Questa settimana**, **In attesa di bonifico** e **Pagamento in sede** — e
 l'elenco suddiviso in quattro schede: **Oggi**, **Prossimi**, **Passati** e **Annullato**.
 
 ![Temzilo → Appuntamenti](/img/docs/admin/appointments-en.webp)

@@ -8,7 +8,7 @@ description: Randevu listesi, randevu ayrıntısı, elle randevu eklemek, saati 
 
 ## Randevu listesi
 
-**Temzilo → Randevular** dört sayaçla açılır — **Bugün**, **Bu hafta**, **Ödeme bekleyen** ve **İşletmede ödenecek** — ve liste dört
+**Temzilo → Randevular** dört sayaçla açılır — **Bugün**, **Bu hafta**, **Havale bekleniyor** ve **İşletmede ödenecek** — ve liste dört
 sekmededir: **Bugün**, **Yaklaşan**, **Geçmiş** ve **İptal edildi**.
 
 ![Temzilo → Randevular](/img/docs/admin/appointments-tr.webp)

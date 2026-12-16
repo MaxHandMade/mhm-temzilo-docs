@@ -8,7 +8,7 @@ description: "Die Terminliste, die Termindetails, Termine manuell hinzufügen, U
 
 ## Die Terminliste
 
-**Temzilo → Termine** öffnet sich mit vier Zählern – **Heute**, **Diese Woche**, **Zahlung ausstehend** und **Zahlung vor Ort** – und der
+**Temzilo → Termine** öffnet sich mit vier Zählern – **Heute**, **Diese Woche**, **Überweisung ausstehend** und **Zahlung vor Ort** – und der
 Liste in vier Tabs: **Heute**, **Anstehend**, **Vergangen** und **Storniert**.
 
 ![Temzilo → Termine](/img/docs/admin/appointments-en.webp)

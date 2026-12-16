@@ -8,7 +8,7 @@ description: "A lista de agendamentos, os detalhes do agendamento, como adiciona
 
 ## A lista de agendamentos
 
-**Temzilo → Agendamentos** abre com quatro contadores — **Hoje**, **Esta semana**, **Aguardando pagamento** e **Pagar no local** — e a
+**Temzilo → Agendamentos** abre com quatro contadores — **Hoje**, **Esta semana**, **Aguardando transferência bancária** e **Pagar no local** — e a
 lista em quatro abas: **Hoje**, **Próximos**, **Passados** e **Cancelado**.
 
 ![Temzilo → Agendamentos](/img/docs/admin/appointments-en.webp)

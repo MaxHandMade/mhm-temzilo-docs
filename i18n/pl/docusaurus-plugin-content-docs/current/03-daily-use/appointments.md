@@ -8,7 +8,7 @@ description: "Lista wizyt, szczegóły wizyty, ręczne dodawanie wizyt, zmiana t
 
 ## Lista wizyt
 
-Ekran **Temzilo → Wizyty** otwiera się z czterema licznikami — **Dzisiaj**, **Ten tydzień**, **Oczekuje na płatność** i **Płatność na miejscu** — oraz
+Ekran **Temzilo → Wizyty** otwiera się z czterema licznikami — **Dzisiaj**, **Ten tydzień**, **Oczekuje na przelew** i **Płatność na miejscu** — oraz
 listą podzieloną na cztery karty: **Dzisiaj**, **Nadchodzące**, **Minione** i **Anulowana**.
 
 ![Temzilo → Wizyty](/img/docs/admin/appointments-en.webp)

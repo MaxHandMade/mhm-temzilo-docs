@@ -8,7 +8,7 @@ description: "La lista de citas, el detalle de una cita, cómo añadir citas a m
 
 ## La lista de citas
 
-**Temzilo → Citas** se abre con cuatro contadores (**Hoy**, **Esta semana**, **Pendiente de pago** y **Pago en el establecimiento**) y la
+**Temzilo → Citas** se abre con cuatro contadores (**Hoy**, **Esta semana**, **Esperando transferencia** y **Pago en el establecimiento**) y la
 lista en cuatro pestañas: **Hoy**, **Próximas**, **Pasadas** y **Cancelada**.
 
 ![Temzilo → Citas](/img/docs/admin/appointments-en.webp)

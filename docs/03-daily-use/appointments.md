@@ -8,7 +8,7 @@ description: The appointments list, the appointment detail, adding appointments 
 
 ## The appointments list
 
-**Temzilo → Appointments** opens with four counters — **Today**, **This week**, **Awaiting payment** and **Pay on site** — and the
+**Temzilo → Appointments** opens with four counters — **Today**, **This week**, **Awaiting transfer** and **Pay on site** — and the
 list in four tabs: **Today**, **Upcoming**, **Past** and **Cancelled**.
 
 ![Temzilo → Appointments](/img/docs/admin/appointments-en.webp)

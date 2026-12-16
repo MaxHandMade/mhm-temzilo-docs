@@ -8,7 +8,7 @@ description: "La liste des rendez-vous, le détail d'un rendez-vous, l'ajout man
 
 ## La liste des rendez-vous
 
-**Temzilo → Rendez-vous** s'ouvre sur quatre compteurs — **Aujourd’hui**, **Cette semaine**, **En attente de paiement** et **Paiement sur place** — et la
+**Temzilo → Rendez-vous** s'ouvre sur quatre compteurs — **Aujourd’hui**, **Cette semaine**, **Virement en attente** et **Paiement sur place** — et la
 liste répartie en quatre onglets : **Aujourd’hui**, **À venir**, **Passés** et **Annulé**.
 
 ![Temzilo → Rendez-vous](/img/docs/admin/appointments-en.webp)

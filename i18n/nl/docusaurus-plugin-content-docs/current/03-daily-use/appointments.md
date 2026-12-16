@@ -8,7 +8,7 @@ description: "De afsprakenlijst, de afspraakdetails, handmatig afspraken toevoeg
 
 ## De afsprakenlijst
 
-**Temzilo → Afspraken** opent met vier tellers — **Vandaag**, **Deze week**, **Wacht op betaling** en **Ter plaatse betalen** — en de
+**Temzilo → Afspraken** opent met vier tellers — **Vandaag**, **Deze week**, **Wacht op overschrijving** en **Ter plaatse betalen** — en de
 lijst in vier tabbladen: **Vandaag**, **Aankomend**, **Afgelopen** en **Geannuleerd**.
 
 ![Temzilo → Afspraken](/img/docs/admin/appointments-en.webp)
