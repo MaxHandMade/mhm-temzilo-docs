@@ -2,11 +2,29 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes</id>
     <title>MHM Temzilo Documentation Blog</title>
-    <updated>2026-12-06T00:00:00.000Z</updated>
+    <updated>2026-12-17T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes"/>
     <subtitle>MHM Temzilo Documentation Blog</subtitle>
     <icon>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/img/favicon.png</icon>
+    <entry>
+        <title type="html"><![CDATA[MHM Temzilo 1.3.1]]></title>
+        <id>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-3-1</id>
+        <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-3-1"/>
+        <updated>2026-12-17T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Compatible avec WordPress 7.2, les sélecteurs d'heure suivent le format d'heure de votre site, et de petites corrections pour les clients qui modifient leur rendez-vous.]]></summary>
+        <content type="html"><![CDATA[<p>MHM Temzilo 1.3.1 est une petite mise à jour : elle est testée avec WordPress 7.2 et améliore les sélecteurs d'heure. La base de données ne change pas.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="corrigé">Corrigé<a href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-3-1#corrig%C3%A9" class="hash-link" aria-label="Lien direct vers Corrigé" title="Lien direct vers Corrigé" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>WordPress 7.2.</strong> Testé avec WordPress 7.2.</li>
+<li class=""><strong>Votre format d'heure partout.</strong> Les heures du sélecteur à la validation de commande, du sélecteur de changement d'heure du client et des écrans d'administration suivent le format d'heure de <strong>Réglages → Général</strong> (par exemple <em>2:00 pm</em>), comme la page de commande et les e-mails.</li>
+<li class=""><strong>Changer l'heure s'ouvre sur un jour réservable.</strong> Quand un client change l'heure d'un rendez-vous, le sélecteur s'ouvre sur le premier jour réservable (vos horaires et votre délai de réservation) au lieu d'aujourd'hui.</li>
+<li class=""><strong>Après une annulation.</strong> Quand un client annule en ligne, le focus du clavier et du lecteur d'écran passe au message de confirmation.</li>
+<li class=""><strong>Un compteur plus clair.</strong> Dans <strong>Temzilo → Rendez-vous</strong>, le compteur <em>En attente de paiement</em> s'appelle désormais <strong>Virement en attente</strong> : il compte les commandes par virement dont l'heure est réservée.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="depuis-130">Depuis 1.3.0<a href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-3-1#depuis-130" class="hash-link" aria-label="Lien direct vers Depuis 1.3.0" title="Lien direct vers Depuis 1.3.0" translate="no">​</a></h2>
+<p>Mettez à jour comme d'habitude : vos réglages, produits et rendez-vous restent tels quels.</p>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[MHM Temzilo 1.3.0]]></title>
         <id>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-3-0</id>

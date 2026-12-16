@@ -2,11 +2,29 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes</id>
     <title>MHM Temzilo Documentation Blog</title>
-    <updated>2026-12-06T00:00:00.000Z</updated>
+    <updated>2026-12-17T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes"/>
     <subtitle>MHM Temzilo Documentation Blog</subtitle>
     <icon>https://MaxHandMade.github.io/mhm-temzilo-docs/tr/img/favicon.png</icon>
+    <entry>
+        <title type="html"><![CDATA[MHM Temzilo 1.3.1]]></title>
+        <id>https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-3-1</id>
+        <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-3-1"/>
+        <updated>2026-12-17T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[WordPress 7.2 ile uyumlu; saat seçiciler sitenin saat biçimini izliyor, randevusunu değiştiren müşteriler için küçük düzeltmeler.]]></summary>
+        <content type="html"><![CDATA[<p>MHM Temzilo 1.3.1 küçük bir güncellemedir: WordPress 7.2 ile test edildi ve saat seçicileri iyileştirir. Veritabanında değişiklik yok.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="düzeltilenler">Düzeltilenler<a href="https://maxhandmade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-3-1#d%C3%BCzeltilenler" class="hash-link" aria-label="Düzeltilenler doğrudan bağlantı" title="Düzeltilenler doğrudan bağlantı" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>WordPress 7.2.</strong> WordPress 7.2 ile test edildi.</li>
+<li class=""><strong>Her yerde senin saat biçimin.</strong> Ödeme sayfasındaki seçicide, müşterinin saat değiştirme seçicisinde ve yönetim ekranlarında saatler <strong>Ayarlar → Genel</strong>'deki saat biçimini izler (örneğin <em>14:00</em> ya da <em>2:00 pm</em>); sipariş sayfası ve e-postalarla aynı.</li>
+<li class=""><strong>Saat değiştirme randevu alınabilir güne açılır.</strong> Müşteri randevusunun saatini değiştirirken seçici bugün yerine ilk randevu alınabilir güne (çalışma saatlerin ve ön süren) açılır.</li>
+<li class=""><strong>İptalden sonra.</strong> Müşteri çevrim içi iptal ettiğinde klavye ve ekran okuyucu odağı onay mesajına geçer.</li>
+<li class=""><strong>Daha açık sayaç.</strong> <strong>Temzilo → Randevular</strong> ekranındaki <em>Ödeme bekleyen</em> sayacının adı artık <strong>Havale bekleniyor</strong>: saati tutulan havale siparişlerini sayar.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="130dan-geçerken">1.3.0'dan geçerken<a href="https://maxhandmade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-3-1#130dan-ge%C3%A7erken" class="hash-link" aria-label="1.3.0'dan geçerken doğrudan bağlantı" title="1.3.0'dan geçerken doğrudan bağlantı" translate="no">​</a></h2>
+<p>Her zamanki gibi güncelle: ayarların, ürünlerin ve randevuların olduğu gibi kalır.</p>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[MHM Temzilo 1.3.0]]></title>
         <id>https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-3-0</id>

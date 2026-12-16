@@ -4,10 +4,28 @@
         <title>MHM Temzilo Documentation Blog</title>
         <link>https://MaxHandMade.github.io/mhm-temzilo-docs/pt-BR/release-notes</link>
         <description>MHM Temzilo Documentation Blog</description>
-        <lastBuildDate>Sun, 06 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>pt-BR</language>
+        <item>
+            <title><![CDATA[MHM Temzilo 1.3.1]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-3-1</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-3-1</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Funciona com o WordPress 7.2, os seletores de horário seguem o formato de hora do seu site e há pequenas correções para clientes que alteram o agendamento.]]></description>
+            <content:encoded><![CDATA[<p>O MHM Temzilo 1.3.1 é uma atualização pequena: foi testado com o WordPress 7.2 e melhora os seletores de horário. O banco de dados não muda.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="corrigido">Corrigido<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-3-1#corrigido" class="hash-link" aria-label="Link direto para Corrigido" title="Link direto para Corrigido" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>WordPress 7.2.</strong> Testado com o WordPress 7.2.</li>
+<li class=""><strong>Seu formato de hora em todo lugar.</strong> Os horários no seletor da finalização da compra, no seletor do cliente para alterar o horário e nas telas de administração seguem o formato de hora em <strong>Configurações → Geral</strong> (por exemplo <em>2:00 pm</em>), como a página do pedido e os e-mails.</li>
+<li class=""><strong>Alterar horário abre num dia disponível.</strong> Quando um cliente altera o horário de um agendamento, o seletor abre no primeiro dia disponível para agendamento (seu horário de funcionamento e antecedência) em vez de hoje.</li>
+<li class=""><strong>Depois de cancelar.</strong> Quando um cliente cancela on-line, o foco do teclado e do leitor de tela vai para a mensagem de confirmação.</li>
+<li class=""><strong>Contador mais claro.</strong> Em <strong>Temzilo → Agendamentos</strong>, o contador <em>Aguardando pagamento</em> agora se chama <strong>Aguardando transferência bancária</strong>: ele conta os pedidos por transferência cujo horário está reservado.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="vindo-da-130">Vindo da 1.3.0<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-3-1#vindo-da-130" class="hash-link" aria-label="Link direto para Vindo da 1.3.0" title="Link direto para Vindo da 1.3.0" translate="no">​</a></h2>
+<p>Atualize como de costume: suas configurações, produtos e agendamentos continuam como estão.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[MHM Temzilo 1.3.0]]></title>
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-3-0</link>

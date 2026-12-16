@@ -4,10 +4,28 @@
         <title>MHM Temzilo Documentation Blog</title>
         <link>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes</link>
         <description>MHM Temzilo Documentation Blog</description>
-        <lastBuildDate>Sun, 06 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>pl</language>
+        <item>
+            <title><![CDATA[MHM Temzilo 1.3.1]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-3-1</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-3-1</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Działa z WordPress 7.2, wybór godziny używa formatu czasu Twojej witryny, a klienci zmieniający wizytę dostają drobne poprawki.]]></description>
+            <content:encoded><![CDATA[<p>MHM Temzilo 1.3.1 to niewielka aktualizacja: przetestowana z WordPress 7.2, poprawia wybór godziny. Baza danych się nie zmienia.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="poprawione">Poprawione<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-3-1#poprawione" class="hash-link" aria-label="Bezpośredni link do Poprawione" title="Bezpośredni link do Poprawione" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>WordPress 7.2.</strong> Przetestowano z WordPress 7.2.</li>
+<li class=""><strong>Twój format czasu wszędzie.</strong> Godziny w wyborze przy zamówieniu, w wyborze zmiany godziny przez klienta i na ekranach administracyjnych używają formatu czasu z <strong>Ustawienia → Ogólne</strong> (na przykład <em>2:00 pm</em>), tak jak strona zamówienia i e-maile.</li>
+<li class=""><strong>Zmiana godziny otwiera dzień, który można zarezerwować.</strong> Gdy klient zmienia godzinę wizyty, wybór otwiera się na pierwszym dniu dostępnym do rezerwacji (Twoje godziny otwarcia i czas wyprzedzenia), a nie na dzisiejszym.</li>
+<li class=""><strong>Po anulowaniu.</strong> Gdy klient anuluje online, fokus klawiatury i czytnika ekranu przechodzi do potwierdzenia.</li>
+<li class=""><strong>Czytelniejszy licznik.</strong> W <strong>Temzilo → Wizyty</strong> licznik <em>Oczekuje na płatność</em> nazywa się teraz <strong>Oczekuje na przelew</strong>: liczy zamówienia z przelewem, których termin jest zarezerwowany.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="z-wersji-130">Z wersji 1.3.0<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-3-1#z-wersji-130" class="hash-link" aria-label="Bezpośredni link do Z wersji 1.3.0" title="Bezpośredni link do Z wersji 1.3.0" translate="no">​</a></h2>
+<p>Zaktualizuj jak zwykle: ustawienia, produkty i wizyty pozostają bez zmian.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[MHM Temzilo 1.3.0]]></title>
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-3-0</link>
