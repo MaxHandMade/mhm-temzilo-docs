@@ -38,6 +38,7 @@ Alleen een **bevestigde** afspraak van een bestelling die niet is geannuleerd, t
 
 - **Tijd wijzigen** opent de dagenstrook en de vrije tijden, net als bij het afrekenen. De nieuwe tijd wordt eerst vergrendeld en de oude daarna vrijgegeven, zodat de klant nooit zonder tijd komt te zitten.
   Een tijd die ondertussen is vergeven, wordt geweigerd en de klant kiest opnieuw. Bij meerdere tijden in één bestelling wordt elke afspraak apart verplaatst.
+  De kiezer opent op de eerste boekbare dag (werktijden en vroegste boeking), niet op vandaag.
 - **Afspraak annuleren** vraagt om een bevestiging met de deadline, jouw annulerings- en wijzigingsbeleid en de opmerking dat **annuleren de betaling niet automatisch terugbetaalt**. De tijd komt weer vrij voor andere klanten.
 
 De afspraak-e-mails zeggen *Je boeking bekijken of wijzigen* in plaats van *Je boeking bekijken* zolang de klant nog kan wijzigen.

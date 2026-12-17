@@ -17,6 +17,8 @@ nur eine Zeit pro Bestellung zulässt):
 - die **freien Zeiten** des ausgewählten Tages;
 - **Deine Auswahl** mit dem Preis und einem Button, um jede Zeit wieder zu entfernen.
 
+Die Uhrzeiten erscheinen im Zeitformat deiner Website, eingestellt unter **Einstellungen → Allgemein** (zum Beispiel *2:00 pm* oder *14:00*).
+
 ![Die Zeitauswahl an der Kasse, noch nichts ausgewählt](/img/docs/checkout/picker-empty-en.webp)
 
 Kunden können eine oder mehrere Zeiten auswählen, auch an **verschiedenen Tagen**, bis zum Maximum des Produkts. Bei Preisen pro Zeitfenster richtet sich die

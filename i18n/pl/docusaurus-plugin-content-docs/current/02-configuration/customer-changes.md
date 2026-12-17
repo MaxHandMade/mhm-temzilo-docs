@@ -38,6 +38,7 @@ Zmienić można tylko **potwierdzoną** wizytę z zamówienia, które nie jest a
 
 - **Zmień termin** otwiera pasek dni i wolne godziny, tak jak przy składaniu zamówienia. Nowa godzina jest najpierw blokowana, a stara zwalniana później, więc klient nigdy nie zostaje
   bez godziny. Godzina zajęta w międzyczasie jest odrzucana i klient wybiera ponownie. Gdy zamówienie ma kilka godzin, każda wizyta jest przesuwana osobno.
+  Wybór otwiera się na pierwszym dniu dostępnym do rezerwacji (godziny pracy i minimalne wyprzedzenie), a nie na dzisiejszym.
 - **Anuluj wizytę** prosi o potwierdzenie, które pokazuje termin, Twoją politykę anulowania i zmian oraz uwagę, że **anulowanie nie zwraca płatności automatycznie**. Godzina znów jest wolna dla innych klientów.
 
 E-maile o wizycie mówią *Zobacz lub zmień swoją rezerwację* zamiast *Zobacz swoją rezerwację*, dopóki klient może ją jeszcze zmienić.

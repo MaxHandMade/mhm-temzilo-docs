@@ -17,6 +17,8 @@ Als er een boekbaar product in de winkelwagen zit, toont de afrekenpagina **Kies
 - de **vrije tijdsloten** van de geselecteerde dag;
 - **Je selectie**, met de prijs en een knop om elk tijdslot te verwijderen.
 
+Tijden verschijnen in de tijdnotatie van je site, in te stellen onder **Instellingen → Algemeen** (bijvoorbeeld *2:00 pm* of *14:00*).
+
 ![De tijdkiezer bij het afrekenen, nog niets gekozen](/img/docs/checkout/picker-empty-en.webp)
 
 Klanten kunnen één of meer tijdsloten kiezen, ook op **verschillende dagen**, tot het maximum van het product. Bij prijzen per tijdslot

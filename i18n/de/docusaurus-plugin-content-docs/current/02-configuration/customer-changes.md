@@ -42,6 +42,7 @@ Nur ein **bestätigter** Termin einer Bestellung, die nicht storniert, erstattet
 - **Uhrzeit ändern** öffnet den Tagesstreifen und die freien Uhrzeiten, genau wie an der Kasse. Die neue Uhrzeit wird zuerst gesperrt und die alte danach freigegeben,
   sodass der Kunde nie ohne Termin dasteht. Eine Uhrzeit, die inzwischen vergeben wurde, wird abgelehnt, und der Kunde wählt neu. Bei mehreren Uhrzeiten in
   einer Bestellung wird jeder Termin einzeln verschoben.
+  Die Auswahl öffnet sich am ersten buchbaren Tag (Arbeitszeiten und früheste Buchung), nicht am heutigen Tag.
 - **Termin stornieren** fragt nach einer Bestätigung, die die Frist, deine Storno- und Änderungsrichtlinie und den Hinweis zeigt, dass
   **die Stornierung die Zahlung nicht automatisch erstattet**. Die Uhrzeit wird für andere Kunden wieder frei.
 

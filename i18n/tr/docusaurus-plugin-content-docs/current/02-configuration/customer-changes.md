@@ -42,6 +42,7 @@ edebilirsin.* der ve **Saati değiştir** ile **Randevuyu iptal et** düğmeleri
 - **Saati değiştir**, ödeme sayfasındaki gibi gün şeridini ve boş saatleri açar. Yeni saat önce kilitlenir, eskisi sonra bırakılır;
   müşteri hiçbir zaman saatsiz kalmaz. Bu arada başkası tarafından alınmış bir saat reddedilir ve müşteri yeniden seçer. Bir
   siparişte birkaç saat varsa her randevu ayrı taşınır.
+  Seçici bugüne değil, ilk randevu alınabilir güne (çalışma saatlerin ve en erken randevu süren) açılır.
 - **Randevuyu iptal et**, son tarihi, iptal ve değişiklik politikanı ve **iptalin ödemeyi kendiliğinden iade etmediği** notunu
   gösteren bir onay ister. Saat başka müşteriler için yeniden açılır.
 

@@ -17,6 +17,8 @@ un seul créneau par commande) :
 - les **créneaux libres** du jour sélectionné ;
 - **Votre sélection**, avec le prix et un bouton pour retirer chaque créneau.
 
+Les horaires s’affichent dans le format d’heure de votre site, réglé dans **Réglages → Général** (par exemple *2:00 pm* ou *14:00*).
+
 ![Le sélecteur de créneaux lors de la validation de commande, aucun créneau choisi](/img/docs/checkout/picker-empty-en.webp)
 
 Les clients peuvent choisir un ou plusieurs créneaux, y compris sur **des jours différents**, jusqu’au maximum défini pour le produit. Avec une tarification par créneau, la quantité

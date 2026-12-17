@@ -38,6 +38,7 @@ Só um agendamento **confirmado** de um pedido que não esteja cancelado, reembo
 
 - **Alterar horário** abre a faixa de dias e os horários livres, como no checkout. O novo horário é bloqueado primeiro e o antigo liberado depois, para que o cliente nunca fique
   sem horário. Um horário tomado nesse meio-tempo é recusado e o cliente escolhe de novo. Com vários horários no pedido, cada agendamento é movido separadamente.
+  O seletor abre no primeiro dia disponível para agendamento (horário de trabalho e antecedência mínima), não no dia de hoje.
 - **Cancelar agendamento** pede uma confirmação que mostra o prazo, a sua política de cancelamento e alteração e um aviso de que **cancelar não reembolsa o pagamento automaticamente**. O horário
   volta a ficar livre para outros clientes.
 

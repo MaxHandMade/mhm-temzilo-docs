@@ -17,6 +17,8 @@ una sola hora por pedido):
 - las **horas libres** del día seleccionado;
 - **Tu selección**, con el precio y un botón para quitar cada hora.
 
+Las horas se muestran en el formato de hora de tu sitio, que se ajusta en **Ajustes → Generales** (por ejemplo *2:00 pm* o *14:00*).
+
 ![El selector de horas al finalizar la compra, sin nada elegido todavía](/img/docs/checkout/picker-empty-en.webp)
 
 Los clientes pueden elegir una o varias horas, también en **días distintos**, hasta el máximo del producto. Con precio por franja horaria, la cantidad

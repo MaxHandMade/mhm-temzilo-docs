@@ -17,6 +17,8 @@ um horário por pedido):
 - os **horários livres** do dia selecionado;
 - **Sua seleção**, com o preço e um botão para remover cada horário.
 
+Os horários aparecem no formato de hora do seu site, definido em **Configurações → Geral** (por exemplo *2:00 pm* ou *14:00*).
+
 ![O seletor de horários na finalização da compra, ainda sem nada escolhido](/img/docs/checkout/picker-empty-en.webp)
 
 Os clientes podem escolher um ou mais horários, inclusive em **dias diferentes**, até o máximo do produto. Com preço por horário, a quantidade no carrinho

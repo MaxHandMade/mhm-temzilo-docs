@@ -17,6 +17,8 @@ una sola fascia oraria per ordine):
 - le **fasce orarie libere** del giorno selezionato;
 - **La tua selezione**, con il prezzo e un pulsante per rimuovere ciascuna fascia oraria.
 
+Gli orari sono mostrati nel formato orario del tuo sito, impostato in **Impostazioni → Generali** (per esempio *2:00 pm* o *14:00*).
+
 ![La selezione della fascia oraria nella pagina di pagamento, ancora nessuna scelta](/img/docs/checkout/picker-empty-en.webp)
 
 I clienti possono scegliere una o più fasce orarie, anche in **giorni diversi**, fino al massimo previsto dal prodotto. Con il prezzo per fascia oraria la quantità

@@ -38,6 +38,7 @@ Seul un rendez-vous **confirmé** d’une commande non annulée, non remboursée
 
 - **Modifier le créneau** ouvre la bande des jours et les horaires libres, comme au paiement. Le nouvel horaire est d’abord verrouillé, puis l’ancien est libéré : le client ne se retrouve jamais sans
   horaire. Un horaire pris entre-temps est refusé et le client choisit à nouveau. Avec plusieurs horaires dans une commande, chaque rendez-vous est déplacé séparément.
+  Le sélecteur s’ouvre sur le premier jour réservable (horaires de travail et délai minimal de réservation), et non sur aujourd’hui.
 - **Annuler le rendez-vous** demande une confirmation qui affiche l’échéance, votre politique d’annulation et de modification, et une note précisant que **l’annulation ne rembourse pas automatiquement le paiement**.
   L’horaire redevient libre pour les autres clients.
 

@@ -38,6 +38,7 @@ Solo se puede cambiar una cita **confirmada** de un pedido que no esté cancelad
 
 - **Cambiar hora** abre la tira de días y las horas libres, igual que al pagar. La nueva hora se bloquea primero y la anterior se libera después, así que el cliente nunca se queda
   sin hora. Si alguien se ha quedado entretanto con esa hora, se rechaza y el cliente elige de nuevo. Con varias horas en un pedido, cada cita se mueve por separado.
+  El selector se abre en el primer día reservable (horario de trabajo y antelación mínima), no en el día de hoy.
 - **Cancelar cita** pide una confirmación que muestra el plazo, tu política de cancelación y cambios, y una nota de que **cancelar no reembolsa el pago automáticamente**. La hora
   vuelve a estar libre para otros clientes.
 

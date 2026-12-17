@@ -38,6 +38,7 @@ Si può modificare solo un appuntamento **confermato** di un ordine non annullat
 
 - **Cambia orario** apre la striscia dei giorni e gli orari liberi, come al pagamento. Il nuovo orario viene prima bloccato e il vecchio liberato dopo, così il cliente non resta mai
   senza orario. Un orario occupato nel frattempo viene rifiutato e il cliente sceglie di nuovo. Con più orari in un ordine, ogni appuntamento si sposta separatamente.
+  La selezione si apre sul primo giorno prenotabile (orari di lavoro e preavviso minimo), non su oggi.
 - **Annulla appuntamento** chiede una conferma che mostra la scadenza, la tua politica di annullamento e modifica e una nota che avverte che **l'annullamento non rimborsa automaticamente il pagamento**.
   L'orario torna libero per gli altri clienti.
 

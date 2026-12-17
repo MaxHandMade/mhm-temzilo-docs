@@ -41,6 +41,7 @@ Only a **confirmed** appointment of an order that is not cancelled, refunded or 
 - **Change time** opens the day strip and the free times, the same as at checkout. The new time is locked first and the old one is
   released afterwards, so the customer is never left without a time. A time that was taken in the meantime is refused and the
   customer chooses again. With several times in one order, each appointment is moved on its own.
+  The picker opens on the first bookable day (working hours and earliest booking), not on today.
 - **Cancel appointment** asks for a confirmation that shows the deadline, your cancellation and change policy and a note that
   **cancelling does not refund the payment automatically**. The time opens again for other customers.
 

@@ -17,6 +17,8 @@ one time per order):
 - the **free times** of the selected day;
 - **Your selection**, with the price and a button to remove each time.
 
+Times are shown in your site's time format, set in **Settings → General** (for example *2:00 pm* or *14:00*).
+
 ![The time picker at checkout, nothing chosen yet](/img/docs/checkout/picker-empty-en.webp)
 
 Customers can choose one or more times, also on **different days**, up to the product's maximum. With per-slot pricing the cart

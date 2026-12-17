@@ -17,6 +17,8 @@ na jeden termin na zamówienie):
 - **wolne terminy** wybranego dnia;
 - **Twój wybór** z ceną i przyciskiem usuwania każdego terminu.
 
+Godziny są wyświetlane w formacie czasu Twojej witryny, ustawianym w **Ustawienia → Ogólne** (na przykład *2:00 pm* lub *14:00*).
+
 ![Wybór terminu na stronie zamówienia, jeszcze nic nie wybrano](/img/docs/checkout/picker-empty-en.webp)
 
 Klienci mogą wybrać jeden lub więcej terminów, także w **różnych dniach**, do maksymalnej liczby określonej dla produktu. Przy cenie za termin ilość w koszyku

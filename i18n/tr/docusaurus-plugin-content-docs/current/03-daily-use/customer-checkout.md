@@ -17,6 +17,8 @@ Sepette randevulu bir ürün varsa ödeme sayfası **Saatlerini seç** bölümü
 - seçilen günün **boş saatleri**;
 - fiyatla birlikte **Seçtiklerin** ve her saati kaldırmak için bir düğme.
 
+Saatler sitenin saat biçiminde görünür; biçimi **Ayarlar → Genel**'den değiştirirsin (örneğin *14:00* ya da *2:00 pm*).
+
 ![Ödeme sayfasındaki saat seçici, henüz seçim yok](/img/docs/checkout/picker-empty-tr.webp)
 
 Müşteri ürünün izin verdiği en fazla sayıya kadar bir ya da birkaç saat, **farklı günlerde** de seçebilir. Saat başına fiyatlamada
