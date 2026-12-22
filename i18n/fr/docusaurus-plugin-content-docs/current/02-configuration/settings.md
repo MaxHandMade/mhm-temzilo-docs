@@ -27,7 +27,7 @@ Permettez aux clients de déplacer ou d’annuler leurs propres rendez-vous, ave
 
 ## Abonnement au calendrier
 
-Consultez vos rendez-vous confirmés dans Google Agenda, Calendrier Apple ou Outlook grâce à une adresse secrète. Désactivé par défaut. Voir
+Consultez vos rendez-vous confirmés dans Google Agenda, Thunderbird ou une autre application de calendrier grâce à une adresse secrète. Désactivé par défaut. Voir
 [Abonnement au calendrier](./calendar-subscription.md).
 
 ## Données personnelles

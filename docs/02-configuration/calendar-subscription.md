@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4.5
 title: Calendar subscription
-description: "See your confirmed appointments in Google Calendar, Apple Calendar or Outlook through a secret address."
+description: "See your confirmed appointments in Google Calendar, Thunderbird or another calendar app through a secret address."
 ---
 
 # Calendar subscription
@@ -26,18 +26,16 @@ Google only lets you do this in a browser on a computer. The calendar then also 
 2. Paste the address.
 3. Click **Add calendar**.
 
-### Apple Calendar
+### Thunderbird
 
-- **iPhone and iPad:** open Calendar, tap **Calendars → Add Calendar → Add Subscription Calendar** and paste the address.
-- **Mac:** in Calendar choose **File → New Calendar Subscription** and paste the address.
+1. Open the calendar and create a new calendar with the add button next to the calendar list.
+2. Choose **On the Network**.
+3. Leave the username empty and paste the address into **Location**.
+4. Press **Find Calendars**, tick the calendar and press **Subscribe**.
 
-Choose **iCloud** as the account to see it on all your Apple devices.
+### Other calendar apps
 
-### Outlook.com and Outlook on the web
-
-1. Open the calendar and choose **Add calendar**.
-2. Choose **Subscribe from web** and paste the address.
-3. Select **Import**.
+Look for a way to subscribe to a calendar by its address. Apps call it "subscribe", "from URL", "iCal" or "ICS".
 
 ## What the calendar shows
 
@@ -47,7 +45,7 @@ Choose **iCloud** as the account to see it on all your Apple devices.
 
 ## When changes appear
 
-The calendar app decides how often it reads the address. This usually takes a few hours; Outlook can take more than a day. Do not rely on it for a booking made at the last minute: the **New booking** email reaches you right away.
+The calendar app decides how often it reads the address. This usually takes a few hours; some apps take more than a day. Do not rely on it for a booking made at the last minute: the **New booking** email reaches you right away.
 
 ## Keep the address secret
 

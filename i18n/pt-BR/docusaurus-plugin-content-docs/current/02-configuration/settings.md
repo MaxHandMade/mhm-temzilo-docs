@@ -27,7 +27,7 @@ Permita que os clientes movam ou cancelem os próprios agendamentos, com horas-l
 
 ## Assinatura do calendário
 
-Veja seus agendamentos confirmados no Google Agenda, no Calendário da Apple ou no Outlook por meio de um endereço secreto. Desativada por padrão. Consulte
+Veja seus agendamentos confirmados no Google Agenda, no Thunderbird ou em outro aplicativo de calendário por meio de um endereço secreto. Desativada por padrão. Consulte
 [Assinatura do calendário](./calendar-subscription.md).
 
 ## Dados pessoais

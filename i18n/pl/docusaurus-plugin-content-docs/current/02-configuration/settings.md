@@ -27,7 +27,7 @@ Pozwól klientom przesuwać lub anulować własne wizyty, z granicznymi godzinam
 
 ## Subskrypcja kalendarza
 
-Zobacz potwierdzone wizyty w Kalendarzu Google, Kalendarzu Apple lub Outlooku dzięki tajnemu adresowi. Domyślnie wyłączone. Zobacz
+Zobacz potwierdzone wizyty w Kalendarzu Google, Thunderbirdzie lub innej aplikacji kalendarza dzięki tajnemu adresowi. Domyślnie wyłączone. Zobacz
 [Subskrypcja kalendarza](./calendar-subscription.md).
 
 ## Dane osobowe

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4.5
 title: Agenda-abonnement
-description: "Bekijk je bevestigde afspraken in Google Agenda, Apple Agenda of Outlook via een geheim adres."
+description: "Bekijk je bevestigde afspraken in Google Agenda, Thunderbird of een andere agenda-app via een geheim adres."
 ---
 
 # Agenda-abonnement
@@ -26,18 +26,16 @@ Bij Google kan dit alleen in een browser op een computer. Daarna verschijnt de a
 2. Plak het adres.
 3. Klik op **Agenda toevoegen**.
 
-### Apple Agenda
+### Thunderbird
 
-- **iPhone en iPad:** open Agenda, tik op **Agenda's → Voeg agenda toe → Voeg agenda-abonnement toe** en plak het adres.
-- **Mac:** kies in Agenda **Archief → Nieuw agenda-abonnement** en plak het adres.
+1. Open de agenda en maak een nieuwe agenda met de knop Toevoegen naast de agendalijst.
+2. Kies **Op het netwerk**.
+3. Laat de gebruikersnaam leeg en plak het adres in **Locatie**.
+4. Klik op **Agenda’s zoeken**, vink de agenda aan en klik op **Abonneren**.
 
-Kies **iCloud** als account om de agenda op al je Apple-apparaten te zien.
+### Andere agenda-apps
 
-### Outlook.com en Outlook op het web
-
-1. Open de agenda en kies **Agenda toevoegen**.
-2. Kies **Abonneren via internet** en plak het adres.
-3. Selecteer **Importeren**.
+Zoek naar een manier om je via het adres op een agenda te abonneren. Apps noemen dit "abonneren", "via URL", "iCal" of "ICS".
 
 ## Wat de agenda toont
 
@@ -47,7 +45,7 @@ Kies **iCloud** als account om de agenda op al je Apple-apparaten te zien.
 
 ## Wanneer wijzigingen verschijnen
 
-De agenda-app bepaalt hoe vaak het adres wordt gelezen. Meestal duurt het een paar uur; bij Outlook soms meer dan een dag. Vertrouw er niet op bij een boeking op het laatste moment: de e-mail over een nieuwe boeking krijg je meteen.
+De agenda-app bepaalt hoe vaak het adres wordt gelezen. Meestal duurt het een paar uur; bij sommige apps meer dan een dag. Vertrouw er niet op bij een boeking op het laatste moment: de e-mail over een nieuwe boeking krijg je meteen.
 
 ## Houd het adres geheim
 

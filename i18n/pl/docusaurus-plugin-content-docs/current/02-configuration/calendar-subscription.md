@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4.5
 title: Subskrypcja kalendarza
-description: "Zobacz potwierdzone wizyty w Kalendarzu Google, Kalendarzu Apple lub Outlooku dzięki tajnemu adresowi."
+description: "Zobacz potwierdzone wizyty w Kalendarzu Google, Thunderbirdzie lub innej aplikacji kalendarza dzięki tajnemu adresowi."
 ---
 
 # Subskrypcja kalendarza
@@ -26,18 +26,16 @@ Google pozwala na to tylko w przeglądarce na komputerze. Potem kalendarz pojawi
 2. Wklej adres.
 3. Kliknij **Dodaj kalendarz**.
 
-### Kalendarz Apple
+### Thunderbird
 
-- **iPhone i iPad:** otwórz Kalendarz, stuknij **Kalendarze → Dodaj kalendarz → Dodaj subskrybowany kalendarz** i wklej adres.
-- **Mac:** w Kalendarzu wybierz **Plik → Nowa subskrypcja kalendarza** i wklej adres.
+1. Otwórz kalendarz i utwórz nowy kalendarz przyciskiem dodawania obok listy kalendarzy.
+2. Wybierz **Kalendarz zdalny**.
+3. Zostaw nazwę użytkownika pustą i wklej adres w polu **Położenie**.
+4. Kliknij **Znajdź kalendarze**, zaznacz kalendarz i kliknij **Subskrybuj**.
 
-Wybierz **iCloud** jako konto, aby widzieć kalendarz na wszystkich urządzeniach Apple.
+### Inne aplikacje kalendarza
 
-### Outlook.com i Outlook w przeglądarce
-
-1. Otwórz kalendarz i wybierz **Dodaj kalendarz**.
-2. Wybierz **Subskrybuj z sieci Web** i wklej adres.
-3. Wybierz **Importuj**.
+Poszukaj opcji subskrybowania kalendarza przez jego adres. Aplikacje nazywają ją „subskrybuj”, „z adresu URL”, „iCal” lub „ICS”.
 
 ## Co pokazuje kalendarz
 
@@ -47,7 +45,7 @@ Wybierz **iCloud** jako konto, aby widzieć kalendarz na wszystkich urządzeniac
 
 ## Kiedy pojawiają się zmiany
 
-To aplikacja kalendarza decyduje, jak często odczytuje adres. Zwykle trwa to kilka godzin; w Outlooku czasem ponad dobę. Nie polegaj na tym przy rezerwacji w ostatniej chwili: e-mail o nowej rezerwacji dociera od razu.
+To aplikacja kalendarza decyduje, jak często odczytuje adres. Zwykle trwa to kilka godzin; w niektórych aplikacjach ponad dobę. Nie polegaj na tym przy rezerwacji w ostatniej chwili: e-mail o nowej rezerwacji dociera od razu.
 
 ## Zachowaj adres w tajemnicy
 

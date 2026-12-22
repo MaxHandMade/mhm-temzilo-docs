@@ -27,7 +27,7 @@ Let customers move or cancel their own appointments, with cut-off hours and a nu
 
 ## Calendar subscription
 
-See your confirmed appointments in Google Calendar, Apple Calendar or Outlook through a secret address. Off by default. See
+See your confirmed appointments in Google Calendar, Thunderbird or another calendar app through a secret address. Off by default. See
 [Calendar subscription](./calendar-subscription.md).
 
 ## Personal data

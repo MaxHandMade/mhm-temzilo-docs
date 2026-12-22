@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4.5
 title: Kalender-Abo
-description: "Bestätigte Termine über eine geheime Adresse in Google Kalender, Apple Kalender oder Outlook sehen."
+description: "Bestätigte Termine über eine geheime Adresse in Google Kalender, Thunderbird oder einer anderen Kalender-App sehen."
 ---
 
 # Kalender-Abo
@@ -26,18 +26,16 @@ Google erlaubt das nur im Browser auf einem Computer. Danach erscheint der Kalen
 2. Füge die Adresse ein.
 3. Klicke auf **Kalender hinzufügen**.
 
-### Apple Kalender
+### Thunderbird
 
-- **iPhone und iPad:** Öffne Kalender, tippe auf **Kalender → Kalender hinzufügen → Kalenderabo hinzufügen** und füge die Adresse ein.
-- **Mac:** Wähle in Kalender **Ablage → Neues Kalenderabonnement** und füge die Adresse ein.
+1. Öffne den Kalender und lege über die Schaltfläche neben der Kalenderliste einen neuen Kalender an.
+2. Wähle **Im Netzwerk**.
+3. Lass den Benutzernamen leer und füge die Adresse in das Feld **Adresse** ein.
+4. Klicke auf **Kalender suchen**, markiere den Kalender und klicke auf **Abonnieren**.
 
-Wähle **iCloud** als Account, um den Kalender auf allen Apple-Geräten zu sehen.
+### Andere Kalender-Apps
 
-### Outlook.com und Outlook im Web
-
-1. Öffne den Kalender und wähle **Kalender hinzufügen**.
-2. Wähle **Aus dem Internet abonnieren** und füge die Adresse ein.
-3. Wähle **Importieren**.
+Suche nach einer Möglichkeit, einen Kalender über seine Adresse zu abonnieren. Apps nennen das „Abonnieren“, „Per URL“, „iCal“ oder „ICS“.
 
 ## Was der Kalender zeigt
 
@@ -47,7 +45,7 @@ Wähle **iCloud** als Account, um den Kalender auf allen Apple-Geräten zu sehen
 
 ## Wann Änderungen erscheinen
 
-Die Kalender-App entscheidet, wie oft sie die Adresse liest. Meist dauert es einige Stunden, bei Outlook manchmal mehr als einen Tag. Verlass dich bei kurzfristigen Buchungen nicht darauf: Die E-Mail über eine neue Buchung erreicht dich sofort.
+Die Kalender-App entscheidet, wie oft sie die Adresse liest. Meist dauert es einige Stunden, bei manchen Apps mehr als einen Tag. Verlass dich bei kurzfristigen Buchungen nicht darauf: Die E-Mail über eine neue Buchung erreicht dich sofort.
 
 ## Adresse geheim halten
 

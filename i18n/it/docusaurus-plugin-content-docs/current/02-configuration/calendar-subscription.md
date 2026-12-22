@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4.5
 title: Abbonamento al calendario
-description: "Vedi gli appuntamenti confermati in Google Calendar, Apple Calendario o Outlook tramite un indirizzo segreto."
+description: "Vedi gli appuntamenti confermati in Google Calendar, Thunderbird o un'altra app di calendario tramite un indirizzo segreto."
 ---
 
 # Abbonamento al calendario
@@ -26,18 +26,16 @@ Google lo consente solo dal browser di un computer. Il calendario compare poi an
 2. Incolla l'indirizzo.
 3. Fai clic su **Aggiungi calendario**.
 
-### Apple Calendario
+### Thunderbird
 
-- **iPhone e iPad:** apri Calendario, tocca **Calendari → Aggiungi calendario → Aggiungi calendario in abbonamento** e incolla l'indirizzo.
-- **Mac:** in Calendario scegli **File → Nuova iscrizione calendario** e incolla l'indirizzo.
+1. Apri il calendario e creane uno nuovo con il pulsante di aggiunta accanto all'elenco dei calendari.
+2. Scegli **Sulla rete**.
+3. Lascia vuoto il nome utente e incolla l'indirizzo in **Indirizzo**.
+4. Premi **Trova calendari**, seleziona il calendario e premi **Iscriviti**.
 
-Scegli **iCloud** come account per vederlo su tutti i tuoi dispositivi Apple.
+### Altre app di calendario
 
-### Outlook.com e Outlook sul web
-
-1. Apri il calendario e scegli **Aggiungi calendario**.
-2. Scegli **Sottoscrivi dal Web** e incolla l'indirizzo.
-3. Seleziona **Importa**.
+Cerca l'opzione per abbonarti a un calendario tramite il suo indirizzo. Le app la chiamano "abbonati", "da URL", "iCal" o "ICS".
 
 ## Che cosa mostra il calendario
 
@@ -47,7 +45,7 @@ Scegli **iCloud** come account per vederlo su tutti i tuoi dispositivi Apple.
 
 ## Quando compaiono le modifiche
 
-È l'app calendario a decidere ogni quanto leggere l'indirizzo. Di solito servono alcune ore; Outlook può impiegare più di un giorno. Non farci affidamento per una prenotazione dell'ultimo minuto: l'email di nuova prenotazione ti arriva subito.
+È l'app calendario a decidere ogni quanto leggere l'indirizzo. Di solito servono alcune ore; alcune app impiegano più di un giorno. Non farci affidamento per una prenotazione dell'ultimo minuto: l'email di nuova prenotazione ti arriva subito.
 
 ## Tieni segreto l'indirizzo
 

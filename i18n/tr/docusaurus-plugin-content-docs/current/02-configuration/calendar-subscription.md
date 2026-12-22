@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4.5
 title: Takvim aboneliği
-description: "Onaylı randevularını gizli bir adresle Google Takvim, Apple Takvim ya da Outlook'ta gör."
+description: "Onaylı randevularını gizli bir adresle Google Takvim, Thunderbird ya da başka bir takvim uygulamasında gör."
 ---
 
 # Takvim aboneliği
@@ -26,18 +26,16 @@ Google bunu yalnız bilgisayardaki tarayıcıda yaptırır. Takvim sonra telefon
 2. Adresi yapıştır.
 3. **Takvim ekle**'ye tıkla.
 
-### Apple Takvim
+### Thunderbird
 
-- **iPhone ve iPad:** Takvim'i aç, **Takvimler → Takvim Ekle → Abonelik Takvimi Ekle**'ye dokun ve adresi yapıştır.
-- **Mac:** Takvim'de **Dosya → Yeni Takvim Aboneliği**'ni seç ve adresi yapıştır.
+1. Takvimi aç, takvim listesinin yanındaki ekleme düğmesiyle yeni takvim oluştur.
+2. **Ağ üzerinde**'yi seç.
+3. Kullanıcı adını boş bırak, adresi **Konum** kutusuna yapıştır.
+4. **Takvimleri bul**'a bas, takvimi işaretle ve **Abone ol**'a bas.
 
-Bütün Apple cihazlarında görmek için hesap olarak **iCloud**'u seç.
+### Diğer takvim uygulamaları
 
-### Outlook.com ve web üzerinde Outlook
-
-1. Takvimi aç ve **Takvim ekle**'yi seç.
-2. **Web'den abone ol**'u seç ve adresi yapıştır.
-3. **İçeri aktar**'ı seç.
+Takvime adresiyle abone olma seçeneğini ara. Uygulamalar buna "abone ol", "URL ile", "iCal" ya da "ICS" der.
 
 ## Takvimde ne görünür?
 
@@ -47,7 +45,7 @@ Bütün Apple cihazlarında görmek için hesap olarak **iCloud**'u seç.
 
 ## Değişiklikler ne zaman görünür?
 
-Adresi ne sıklıkla okuyacağına takvim uygulaması karar verir. Genelde birkaç saat sürer; Outlook'ta bir günü aşabilir. Son dakikada alınan randevu için buna güvenme: **Yeni randevu** e-postası sana hemen ulaşır.
+Adresi ne sıklıkla okuyacağına takvim uygulaması karar verir. Genelde birkaç saat sürer; bazı uygulamalarda bir günü aşabilir. Son dakikada alınan randevu için buna güvenme: **Yeni randevu** e-postası sana hemen ulaşır.
 
 ## Adresi gizli tut
 

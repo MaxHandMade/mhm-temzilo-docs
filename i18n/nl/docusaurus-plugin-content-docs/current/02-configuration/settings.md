@@ -27,7 +27,7 @@ Laat klanten hun eigen afspraken verplaatsen of annuleren, met grensuren en een 
 
 ## Agenda-abonnement
 
-Bekijk je bevestigde afspraken in Google Agenda, Apple Agenda of Outlook via een geheim adres. Standaard uit. Zie
+Bekijk je bevestigde afspraken in Google Agenda, Thunderbird of een andere agenda-app via een geheim adres. Standaard uit. Zie
 [Agenda-abonnement](./calendar-subscription.md).
 
 ## Persoonsgegevens

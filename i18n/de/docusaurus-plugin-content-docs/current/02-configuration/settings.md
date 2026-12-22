@@ -27,7 +27,7 @@ Erlaube Kunden, ihre Termine selbst zu verschieben oder zu stornieren, mit Frist
 
 ## Kalender-Abo
 
-Sieh deine bestätigten Termine über eine geheime Adresse in Google Kalender, Apple Kalender oder Outlook. Standardmäßig aus. Siehe
+Sieh deine bestätigten Termine über eine geheime Adresse in Google Kalender, Thunderbird oder einer anderen Kalender-App. Standardmäßig aus. Siehe
 [Kalender-Abo](./calendar-subscription.md).
 
 ## Persönliche Daten

@@ -27,7 +27,7 @@ Varsayılan olarak kapalıdır. Bkz. [Müşteri değişiklikleri](./customer-cha
 
 ## Takvim aboneliği
 
-Onaylı randevularını gizli bir adresle Google Takvim, Apple Takvim ya da Outlook'ta gör. Varsayılan olarak kapalıdır. Bkz.
+Onaylı randevularını gizli bir adresle Google Takvim, Thunderbird ya da başka bir takvim uygulamasında gör. Varsayılan olarak kapalıdır. Bkz.
 [Takvim aboneliği](./calendar-subscription.md).
 
 ## Kişisel veriler

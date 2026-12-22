@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4.5
 title: Suscripción al calendario
-description: "Consulta tus citas confirmadas en Google Calendar, Apple Calendar u Outlook mediante una dirección secreta."
+description: "Consulta tus citas confirmadas en Google Calendar, Thunderbird u otra aplicación de calendario mediante una dirección secreta."
 ---
 
 # Suscripción al calendario
@@ -26,18 +26,16 @@ Google solo permite hacerlo en el navegador de un ordenador. Después el calenda
 2. Pega la dirección.
 3. Haz clic en **Añadir calendario**.
 
-### Apple Calendar
+### Thunderbird
 
-- **iPhone y iPad:** abre Calendario, toca **Calendarios → Añadir calendario → Añadir calendario de suscripción** y pega la dirección.
-- **Mac:** en Calendario elige **Archivo → Nueva suscripción a calendario** y pega la dirección.
+1. Abre el calendario y crea uno nuevo con el botón de añadir junto a la lista de calendarios.
+2. Elige **En la red**.
+3. Deja vacío el nombre de usuario y pega la dirección en **Dirección**.
+4. Pulsa **Buscar calendarios**, marca el calendario y pulsa **Suscribirse**.
 
-Elige **iCloud** como cuenta para verlo en todos tus dispositivos Apple.
+### Otras aplicaciones de calendario
 
-### Outlook.com y Outlook en la web
-
-1. Abre el calendario y elige **Agregar calendario**.
-2. Elige **Suscribirse desde la web** y pega la dirección.
-3. Selecciona **Importar**.
+Busca la opción de suscribirte a un calendario por su dirección. Las aplicaciones la llaman «suscribirse», «desde URL», «iCal» o «ICS».
 
 ## Qué muestra el calendario
 
@@ -47,7 +45,7 @@ Elige **iCloud** como cuenta para verlo en todos tus dispositivos Apple.
 
 ## Cuándo aparecen los cambios
 
-La aplicación de calendario decide cada cuánto lee la dirección. Suele tardar unas horas; Outlook puede tardar más de un día. No te fíes de ella para una reserva de última hora: el correo de nueva reserva te llega al momento.
+La aplicación de calendario decide cada cuánto lee la dirección. Suele tardar unas horas; algunas aplicaciones tardan más de un día. No te fíes de ella para una reserva de última hora: el correo de nueva reserva te llega al momento.
 
 ## Mantén la dirección en secreto
 

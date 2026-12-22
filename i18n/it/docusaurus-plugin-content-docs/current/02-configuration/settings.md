@@ -27,7 +27,7 @@ Consenti ai clienti di spostare o annullare i propri appuntamenti, con ore limit
 
 ## Abbonamento al calendario
 
-Vedi gli appuntamenti confermati in Google Calendar, Apple Calendario o Outlook tramite un indirizzo segreto. Disattivato per impostazione predefinita. Vedi
+Vedi gli appuntamenti confermati in Google Calendar, Thunderbird o un'altra app di calendario tramite un indirizzo segreto. Disattivato per impostazione predefinita. Vedi
 [Abbonamento al calendario](./calendar-subscription.md).
 
 ## Dati personali

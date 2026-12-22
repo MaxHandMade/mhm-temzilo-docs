@@ -27,7 +27,7 @@ Permite que los clientes muevan o cancelen sus propias citas, con horas límite 
 
 ## Suscripción al calendario
 
-Consulta tus citas confirmadas en Google Calendar, Apple Calendar u Outlook mediante una dirección secreta. Desactivada por defecto. Consulta
+Consulta tus citas confirmadas en Google Calendar, Thunderbird u otra aplicación de calendario mediante una dirección secreta. Desactivada por defecto. Consulta
 [Suscripción al calendario](./calendar-subscription.md).
 
 ## Datos personales

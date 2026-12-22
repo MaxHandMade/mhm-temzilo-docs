@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4.5
 title: Assinatura do calendário
-description: "Veja seus agendamentos confirmados no Google Agenda, no Calendário da Apple ou no Outlook por meio de um endereço secreto."
+description: "Veja seus agendamentos confirmados no Google Agenda, no Thunderbird ou em outro aplicativo de calendário por meio de um endereço secreto."
 ---
 
 # Assinatura do calendário
@@ -26,18 +26,16 @@ O Google só permite fazer isso no navegador de um computador. Depois, a agenda 
 2. Cole o endereço.
 3. Clique em **Adicionar agenda**.
 
-### Calendário da Apple
+### Thunderbird
 
-- **iPhone e iPad:** abra o Calendário, toque em **Calendários → Adicionar Calendário → Adicionar Calendário por Assinatura** e cole o endereço.
-- **Mac:** no Calendário, escolha **Arquivo → Nova Assinatura de Calendário** e cole o endereço.
+1. Abra a agenda e crie uma nova com o botão de adicionar ao lado da lista de agendas.
+2. Escolha **Na rede**.
+3. Deixe o nome de usuário vazio e cole o endereço em **Local**.
+4. Clique em **Procurar agendas**, marque a agenda e clique em **Inscrever**.
 
-Escolha **iCloud** como conta para vê-lo em todos os seus aparelhos Apple.
+### Outros aplicativos de calendário
 
-### Outlook.com e Outlook na Web
-
-1. Abra o calendário e escolha **Adicionar calendário**.
-2. Escolha **Assinar da Web** e cole o endereço.
-3. Selecione **Importar**.
+Procure a opção de assinar um calendário pelo endereço. Os aplicativos a chamam de "assinar", "do URL", "iCal" ou "ICS".
 
 ## O que o calendário mostra
 
@@ -47,7 +45,7 @@ Escolha **iCloud** como conta para vê-lo em todos os seus aparelhos Apple.
 
 ## Quando as alterações aparecem
 
-O aplicativo de calendário decide com que frequência lê o endereço. Costuma levar algumas horas; o Outlook pode levar mais de um dia. Não conte com isso para um agendamento de última hora: o e-mail de novo agendamento chega na hora.
+O aplicativo de calendário decide com que frequência lê o endereço. Costuma levar algumas horas; alguns aplicativos levam mais de um dia. Não conte com isso para um agendamento de última hora: o e-mail de novo agendamento chega na hora.
 
 ## Mantenha o endereço em segredo
 

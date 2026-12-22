@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4.5
 title: Abonnement au calendrier
-description: "Consultez vos rendez-vous confirmés dans Google Agenda, Calendrier Apple ou Outlook grâce à une adresse secrète."
+description: "Consultez vos rendez-vous confirmés dans Google Agenda, Thunderbird ou une autre application de calendrier grâce à une adresse secrète."
 ---
 
 # Abonnement au calendrier
@@ -26,18 +26,16 @@ Google ne le permet que dans le navigateur d’un ordinateur. Le calendrier appa
 2. Collez l’adresse.
 3. Cliquez sur **Ajouter un agenda**.
 
-### Calendrier Apple
+### Thunderbird
 
-- **iPhone et iPad :** ouvrez Calendrier, touchez **Calendriers → Ajouter un calendrier → Ajouter un calendrier avec abonnement** et collez l’adresse.
-- **Mac :** dans Calendrier, choisissez **Fichier → Nouvel abonnement à un calendrier** et collez l’adresse.
+1. Ouvrez l’agenda et créez un nouvel agenda avec le bouton d’ajout à côté de la liste des agendas.
+2. Choisissez **Sur le réseau**.
+3. Laissez le nom d’utilisateur vide et collez l’adresse dans **Adresse**.
+4. Cliquez sur **Rechercher des agendas**, cochez l’agenda et cliquez sur **S’abonner**.
 
-Choisissez **iCloud** comme compte pour le voir sur tous vos appareils Apple.
+### Autres applications de calendrier
 
-### Outlook.com et Outlook sur le web
-
-1. Ouvrez le calendrier et choisissez **Ajouter un calendrier**.
-2. Choisissez **S’abonner à partir du web** et collez l’adresse.
-3. Sélectionnez **Importer**.
+Cherchez l’option qui permet de s’abonner à un calendrier par son adresse. Les applications l’appellent « s’abonner », « à partir de l’URL », « iCal » ou « ICS ».
 
 ## Ce que montre le calendrier
 
@@ -47,7 +45,7 @@ Choisissez **iCloud** comme compte pour le voir sur tous vos appareils Apple.
 
 ## Quand les changements apparaissent
 
-L’application de calendrier décide de la fréquence de lecture de l’adresse. Cela prend en général quelques heures ; avec Outlook, parfois plus d’un jour. Ne comptez pas dessus pour une réservation de dernière minute : l’e-mail de nouvelle réservation vous parvient aussitôt.
+L’application de calendrier décide de la fréquence de lecture de l’adresse. Cela prend en général quelques heures ; avec certaines applications, plus d’un jour. Ne comptez pas dessus pour une réservation de dernière minute : l’e-mail de nouvelle réservation vous parvient aussitôt.
 
 ## Garder l’adresse secrète
 
