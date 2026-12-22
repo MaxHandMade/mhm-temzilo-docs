@@ -46,7 +46,7 @@ Desde aquí puedes:
 
 - **Cambiar hora**: elige un nuevo día y una nueva hora. Primero se bloquea la nueva franja horaria y después se libera la antigua, para que nadie pueda ocuparla
   entretanto. Marca **Enviar la nueva hora al cliente por correo electrónico** para enviar el correo electrónico *Hora de la reserva cambiada*, y **Contar como cambio**
-  cuando sea el cliente quien lo haya pedido.
+  cuando sea el cliente quien lo haya pedido: gasta uno de sus cambios en línea.
 - **Marcar como completada** o **Marcar como «no se presentó»** después de la cita.
 - **Cancelar cita…**: la franja horaria vuelve a quedar libre (una cita en *Conflicto* nunca ha ocupado ninguna franja horaria, así que no se libera nada).
 - En un pedido por transferencia bancaria pendiente de pago, **ampliar el plazo de pago**.

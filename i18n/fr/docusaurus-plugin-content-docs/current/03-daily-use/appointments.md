@@ -46,7 +46,7 @@ Depuis cet écran, vous pouvez :
 
 - **Modifier le créneau** — choisissez un nouveau jour et un nouveau créneau. Le nouveau créneau est d'abord verrouillé, puis l'ancien est libéré, afin que personne ne puisse le prendre
   entre-temps. Cochez **Envoyer le nouveau créneau au client par e-mail** pour envoyer l'e-mail *Créneau de réservation modifié*, et **Compter comme une modification**
-  lorsque c'est le client qui l'a demandé.
+  lorsque c'est le client qui l'a demandé : cela utilise une de ses modifications en ligne.
 - **Marquer comme terminé** ou **Marquer comme absent** après le rendez-vous.
 - **Annuler le rendez-vous…** — le créneau est libéré (un rendez-vous en *Conflit* n'a jamais bloqué de créneau, donc rien n'est libéré).
 - Pour une commande par virement bancaire en attente de paiement, **prolonger le délai de paiement**.

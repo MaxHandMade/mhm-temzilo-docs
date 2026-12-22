@@ -46,7 +46,7 @@ Vanaf hier kun je:
 
 - **Tijd wijzigen** — kies een nieuwe dag en tijd. Het nieuwe tijdslot wordt eerst vastgezet en daarna wordt het oude vrijgegeven, zodat niemand het
   tussendoor kan pakken. Vink **Nieuwe tijd naar de klant e-mailen** aan om de e-mail *Boekingstijd gewijzigd* te versturen, en **Als wijziging meetellen**
-  wanneer de klant erom heeft gevraagd.
+  wanneer de klant erom heeft gevraagd: dat verbruikt een van de online wijzigingen van de klant.
 - **Als voltooid markeren** of **Als niet verschenen markeren** na de afspraak.
 - **Afspraak annuleren…** — het tijdslot komt weer vrij (een *Conflict*-afspraak heeft nooit een tijdslot vastgehouden, dus er komt niets vrij).
 - Voor een bestelling met bankoverschrijving die op betaling wacht, **het betaalvenster verlengen**.

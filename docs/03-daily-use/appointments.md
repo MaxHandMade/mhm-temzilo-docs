@@ -46,7 +46,7 @@ From here you can:
 
 - **Change time** — pick a new day and time. The new time is locked first, then the old one is released, so nobody can take it in
   between. Tick **Email the new time to the customer** to send the *Booking time changed* email, and **Count this as a change**
-  when the customer asked for it.
+  when the customer asked for it: it uses up one of the customer's online changes.
 - **Customer answers** to your [booking questions](../02-configuration/booking-questions.md), when the service has any.
 - **Mark completed** or **Mark no-show** after the appointment.
 - **Cancel appointment…** — the time opens again (a *Conflict* appointment never held a time, so nothing opens).

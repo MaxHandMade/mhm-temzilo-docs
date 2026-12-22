@@ -46,7 +46,7 @@ A partir daqui, você pode:
 
 - **Alterar horário** — escolher um novo dia e horário. O novo horário é travado primeiro e só então o antigo é liberado, para que ninguém possa ocupá-lo
   nesse intervalo. Marque **Enviar o novo horário por e-mail ao cliente** para enviar o e-mail *Horário da reserva alterado* e **Contar como alteração**
-  quando o cliente tiver solicitado a mudança.
+  quando o cliente tiver solicitado a mudança: isso usa uma das alterações online do cliente.
 - **Marcar como concluído** ou **Marcar como não compareceu** após o agendamento.
 - **Cancelar agendamento…** — o horário é liberado novamente (um agendamento em *Conflito* nunca bloqueou um horário, então nada é liberado).
 - Para um pedido por transferência bancária que está aguardando pagamento, **estender o prazo de pagamento**.

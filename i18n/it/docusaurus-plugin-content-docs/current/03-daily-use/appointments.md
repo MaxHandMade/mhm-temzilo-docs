@@ -46,7 +46,7 @@ Da qui puoi:
 
 - **Cambia orario** — scegliere un nuovo giorno e orario. Prima viene bloccata la nuova fascia oraria, poi viene liberata quella vecchia, così nessuno può occuparla
   nel frattempo. Seleziona **Invia il nuovo orario al cliente via email** per inviare l'email *Orario della prenotazione modificato* e **Conta come modifica**
-  quando è stato il cliente a richiederla.
+  quando è stato il cliente a richiederla: consuma una delle sue modifiche online.
 - **Segna come completato** o **Segna come non presentato** dopo l'appuntamento.
 - **Annulla appuntamento…** — la fascia oraria torna disponibile (un appuntamento in *Conflitto* non ha mai bloccato una fascia oraria, quindi non si libera nulla).
 - Per un ordine con bonifico bancario in attesa di pagamento, **prolungare il periodo di pagamento**.

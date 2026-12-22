@@ -46,7 +46,7 @@ Z tego miejsca możesz:
 
 - **Zmień termin** — wybrać nowy dzień i godzinę. Najpierw blokowany jest nowy termin, a dopiero potem zwalniany stary, więc nikt nie może go zająć
   w międzyczasie. Zaznacz **Wyślij klientowi email z nowym terminem**, aby wysłać email *Zmieniono termin rezerwacji*, oraz **Licz to jako zmianę**,
-  jeśli to klient o nią poprosił.
+  jeśli to klient o nią poprosił: zużywa to jedną z jego zmian online.
 - **Oznacz jako zakończoną** lub **Oznacz „nie stawił się”** po wizycie.
 - **Anuluj wizytę…** — termin zostaje ponownie zwolniony (wizyta ze statusem *Konflikt* nigdy nie blokowała terminu, więc nic nie zostaje zwolnione).
 - W przypadku zamówienia opłacanego przelewem bankowym, które oczekuje na płatność, **wydłużyć czas na płatność**.

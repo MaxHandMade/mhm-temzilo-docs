@@ -46,7 +46,7 @@ Hier kannst du:
 
 - **Uhrzeit ändern** – einen neuen Tag und eine neue Uhrzeit wählen. Zuerst wird die neue Uhrzeit gesperrt, dann die alte freigegeben, sodass sie niemand
   zwischendurch belegen kann. Aktiviere **Neue Uhrzeit per E-Mail an den Kunden senden**, um die E-Mail *Buchungszeit geändert* zu senden, und **Als Änderung zählen**,
-  wenn der Kunde die Änderung gewünscht hat.
+  wenn der Kunde die Änderung gewünscht hat: Das verbraucht eine seiner Online-Änderungen.
 - **Als abgeschlossen markieren** oder **Als nicht erschienen markieren** nach dem Termin.
 - **Termin stornieren …** – die Uhrzeit wird wieder frei (ein Termin mit *Konflikt* hatte nie eine Uhrzeit vorgemerkt, daher wird nichts frei).
 - Bei einer Bestellung per Banküberweisung, deren Zahlung aussteht, **das Zahlungsfenster verlängern**.

@@ -43,7 +43,7 @@ Buradan şunları yapabilirsin:
 
 - **Saati değiştir** — yeni bir gün ve saat seç. Önce yeni saat kilitlenir, sonra eskisi bırakılır; arada kimse alamaz. *Randevu
   saati değişti* e-postasını göndermek için **Müşteriye yeni saati e-postayla bildir**'i, değişikliği müşteri istediyse **Değişiklik
-  hakkından düş (müşteri istedi)**'yi işaretle.
+  hakkından düş (müşteri istedi)**'yi işaretle: müşterinin çevrim içi değişiklik hakkından bir tane düşer.
 - Hizmetin [randevu soruları](../02-configuration/booking-questions.md) varsa **Müşteri yanıtları**nı görmek.
 - Randevudan sonra **Tamamlandı işaretle** ya da **Gelmedi işaretle**.
 - **Randevuyu iptal et…** — saat yeniden açılır (*Çakışma* durumundaki bir randevu hiç saat tutmadığı için açılan bir şey olmaz).
