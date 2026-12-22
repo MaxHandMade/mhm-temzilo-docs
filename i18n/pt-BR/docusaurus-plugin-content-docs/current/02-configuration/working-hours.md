@@ -34,7 +34,7 @@ Cada entrada pode ter uma breve anotação para você mesmo. As entradas são li
 | Duração do agendamento | 30 minutos | Duração padrão de um agendamento. Um produto pode definir a própria duração na sua aba Temzilo. Um múltiplo de 15 minutos, no máximo 480 (8 horas). |
 | Reserva mais cedo | 24 horas de antecedência | Com quanta antecedência mínima um cliente pode agendar. Com 24, um cliente não pode agendar um horário que comece nas próximas 24 horas. |
 | Reserva mais tardia | 14 dias de antecedência | Com quanta antecedência máxima os clientes podem agendar (de 1 a 62 dias). |
-| Intervalo entre agendamentos | 0 minutos | Tempo livre mantido após cada agendamento. |
+| Intervalo entre agendamentos | 0 minutos | Tempo livre mantido após cada agendamento. Em horários seguidos de um pedido, só uma vez, depois do último. |
 | Prazo de pagamento para transferências bancárias | 24 horas | O horário fica em bloqueio provisório por esse tempo para um pedido pago por transferência bancária. Quando o prazo acaba, o pedido é cancelado e o horário fica disponível novamente. |
 | Tempo de bloqueio para pagamentos com cartão | 45 minutos | O horário fica em bloqueio provisório por esse tempo enquanto um pagamento com cartão é concluído (no mínimo 15). Se o pagamento não chegar, o horário fica disponível novamente; o pedido em si não é cancelado. Com o PayTR, o Temzilo usa automaticamente o maior valor entre este e o limite de tempo do próprio PayTR + 15 minutos; com outros provedores de cartão, defina você mesmo um valor maior que o limite de tempo do provedor. |
 | E-mail de lembrete | Ativado, 24 horas antes | Envia ao cliente um lembrete antes do agendamento. |

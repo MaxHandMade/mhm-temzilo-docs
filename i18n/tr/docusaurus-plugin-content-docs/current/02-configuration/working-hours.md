@@ -34,7 +34,7 @@ Her kayda kendin için kısa bir not ekleyebilirsin. Kayıtlar bir **Sil** bağl
 | Randevu süresi | 30 dakika | Bir randevunun varsayılan süresi. Bir ürün kendi süresini Temzilo sekmesinde belirleyebilir. 15 dakikanın katı, en fazla 480 (8 saat). |
 | En erken | 24 saat sonrası | Müşterinin en erken ne zamana randevu alabileceği. 24 iken müşteri önümüzdeki 24 saat içinde başlayan bir saati alamaz. |
 | En geç | 14 gün ileri | Müşterinin ne kadar ileriye randevu alabileceği (1 ile 62 gün arası). |
-| Randevular arası ara | 0 dakika | Her randevudan sonra boş bırakılan süre. |
+| Randevular arası ara | 0 dakika | Her randevudan sonra boş bırakılan süre. Bir siparişteki arka arkaya saatlerde yalnız sonuncudan sonra bırakılır. |
 | Havale için ödeme süresi | 24 saat | Havale siparişinde saat bu kadar tutulur. Süre dolunca sipariş iptal edilir ve saat yeniden açılır. |
 | Kart ödemesinde saati tutma süresi | 45 dakika | Kart ödemesi tamamlanırken saat bu kadar tutulur (en az 15). Ödeme gelmezse saat yeniden açılır; siparişin kendisi iptal edilmez. PayTR'de Temzilo bu değer ile PayTR'nin kendi süre sınırı + 15 dakikadan büyük olanı kendiliğinden kullanır; başka kart sağlayıcılarında bu süreyi sağlayıcının süre sınırından uzun tut. |
 | Hatırlatma e-postası | Açık, 24 saat önce | Müşteriye randevudan önce hatırlatma gönderir. |

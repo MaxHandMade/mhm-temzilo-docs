@@ -34,7 +34,7 @@ Chaque entrée peut comporter une courte note pour vous-même. Les entrées sont
 | Durée du rendez-vous | 30 minutes | Durée par défaut d’un rendez-vous. Un produit peut définir sa propre durée dans son onglet Temzilo. Un multiple de 15 minutes, au maximum 480 (8 heures). |
 | Réservation au plus tôt | 24 heures à l’avance | Délai minimum avant lequel un client peut réserver. Avec 24, un client ne peut pas réserver un créneau qui commence dans les 24 prochaines heures. |
 | Réservation au plus tard | 14 jours à l’avance | Jusqu’à quand à l’avance les clients peuvent réserver (de 1 à 62 jours). |
-| Pause entre les rendez-vous | 0 minute | Temps libre conservé après chaque rendez-vous. |
+| Pause entre les rendez-vous | 0 minute | Temps libre conservé après chaque rendez-vous. Pour les créneaux consécutifs d'une commande, une seule fois, après le dernier. |
 | Délai de paiement pour les virements bancaires | 24 heures | Durée du blocage provisoire du créneau pour une commande payée par virement bancaire. À l’expiration de ce délai, la commande est annulée et le créneau redevient disponible. |
 | Durée du blocage provisoire pour les paiements par carte | 45 minutes | Durée du blocage provisoire du créneau pendant la finalisation d’un paiement par carte (au moins 15). Si le paiement n’arrive pas, le créneau redevient disponible ; la commande elle-même n’est pas annulée. Avec PayTR, Temzilo utilise automatiquement la plus longue des deux durées entre cette valeur et le délai propre à PayTR + 15 minutes ; avec les autres prestataires de paiement par carte, définissez vous-même une valeur supérieure au délai du prestataire. |
 | E-mail de rappel | Activé, 24 heures avant | Envoie un rappel au client avant le rendez-vous. |

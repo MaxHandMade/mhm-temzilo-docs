@@ -34,7 +34,7 @@ Jeder Eintrag kann eine kurze Notiz für dich selbst enthalten. Einträge werden
 | Termindauer | 30 Minuten | Standarddauer eines Termins. Ein Produkt kann auf seinem Temzilo-Tab eine eigene Dauer festlegen. Ein Vielfaches von 15 Minuten, höchstens 480 (8 Stunden). |
 | Früheste Buchung | 24 Stunden im Voraus | Wie kurzfristig ein Kunde buchen kann. Bei 24 kann ein Kunde keine Zeit buchen, die in den nächsten 24 Stunden beginnt. |
 | Späteste Buchung | 14 Tage im Voraus | Wie weit im Voraus Kunden buchen können (1 bis 62 Tage). |
-| Pufferzeit zwischen Terminen | 0 Minuten | Freie Zeit, die nach jedem Termin eingeplant wird. |
+| Pufferzeit zwischen Terminen | 0 Minuten | Freie Zeit, die nach jedem Termin eingeplant wird. Bei aufeinanderfolgenden Zeiten einer Bestellung nur einmal, nach der letzten. |
 | Zahlungsfrist für Banküberweisungen | 24 Stunden | So lange bleibt die Zeit für eine Bestellung per Banküberweisung vorgemerkt. Läuft sie ab, wird die Bestellung storniert und die Zeit wird wieder frei. |
 | Vormerkungsdauer für Kartenzahlungen | 45 Minuten | So lange bleibt die Zeit vorgemerkt, während eine Kartenzahlung abgeschlossen wird (mindestens 15). Geht die Zahlung nicht ein, wird die Zeit wieder frei; die Bestellung selbst wird nicht storniert. Bei PayTR verwendet Temzilo automatisch den größeren Wert aus dieser Einstellung und dem Zeitlimit von PayTR + 15 Minuten; bei anderen Kartenanbietern stellst du den Wert selbst länger als das Zeitlimit des Anbieters ein. |
 | Erinnerungs-E-Mail | An, 24 Stunden vorher | Sendet dem Kunden vor dem Termin eine Erinnerung. |

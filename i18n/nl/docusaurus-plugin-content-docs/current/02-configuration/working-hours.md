@@ -34,7 +34,7 @@ Elke invoer kan een korte notitie voor jezelf bevatten. Invoeren worden weergege
 | Duur van de afspraak | 30 minuten | Standaardduur van één afspraak. Een product kan op zijn eigen Temzilo-tab een eigen duur instellen. Een veelvoud van 15 minuten, maximaal 480 (8 uur). |
 | Vroegste boeking | 24 uur vooruit | Hoe snel een klant kan boeken. Met 24 kan een klant geen tijdslot boeken dat binnen de komende 24 uur begint. |
 | Laatste boeking | 14 dagen vooruit | Hoe ver vooruit klanten kunnen boeken (1 tot 62 dagen). |
-| Buffertijd tussen afspraken | 0 minuten | Vrije tijd die na elke afspraak wordt vrijgehouden. |
+| Buffertijd tussen afspraken | 0 minuten | Vrije tijd die na elke afspraak wordt vrijgehouden. Bij aansluitende tijden in één bestelling maar één keer, na de laatste. |
 | Betaaltermijn voor bankoverschrijvingen | 24 uur | Het tijdslot blijft zo lang tijdelijk geblokkeerd voor een bestelling met bankoverschrijving. Als deze tijd verstrijkt, wordt de bestelling geannuleerd en komt het tijdslot weer vrij. |
 | Blokkeringstijd voor kaartbetalingen | 45 minuten | Het tijdslot blijft zo lang tijdelijk geblokkeerd terwijl een kaartbetaling wordt afgerond (minimaal 15). Als de betaling niet binnenkomt, komt het tijdslot weer vrij; de bestelling zelf wordt niet geannuleerd. Met PayTR gebruikt Temzilo automatisch de langste van deze waarde en de eigen tijdslimiet van PayTR + 15 minuten; bij andere kaartaanbieders stel je deze zelf langer in dan de tijdslimiet van de aanbieder. |
 | Herinneringsmail | Aan, 24 uur van tevoren | Stuurt de klant een herinnering vóór de afspraak. |
