@@ -2,11 +2,36 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://MaxHandMade.github.io/mhm-temzilo-docs/pt-BR/release-notes</id>
     <title>MHM Temzilo Documentation Blog</title>
-    <updated>2026-12-17T00:00:00.000Z</updated>
+    <updated>2026-12-22T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://MaxHandMade.github.io/mhm-temzilo-docs/pt-BR/release-notes"/>
     <subtitle>MHM Temzilo Documentation Blog</subtitle>
     <icon>https://MaxHandMade.github.io/mhm-temzilo-docs/pt-BR/img/favicon.png</icon>
+    <entry>
+        <title type="html"><![CDATA[MHM Temzilo 1.4.0]]></title>
+        <id>https://MaxHandMade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-4-0</id>
+        <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-4-0"/>
+        <updated>2026-12-22T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Depois de um cancelamento a loja vê se há dinheiro a devolver e quanto; também foram corrigidos os botões de alterar e cancelar que sumiam.]]></summary>
+        <content type="html"><![CDATA[<p>O MHM Temzilo 1.4.0 diz à loja o que fazer com o dinheiro depois de um cancelamento. O banco de dados não muda.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="novidades">Novidades<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-4-0#novidades" class="hash-link" aria-label="Link direto para Novidades" title="Link direto para Novidades" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Preciso reembolsar?</strong> Depois de um cancelamento, a nota do pedido e o e-mail sobre um cancelamento feito pelo cliente dizem se o cliente pagou, ia pagar no local ou não pagou nada. Em um agendamento pago, eles informam a parte dele no pedido quando é possível calcular, então você sabe o valor quando um pedido tem vários agendamentos.</li>
+<li class=""><strong>Um lembrete até estar feito.</strong> A página de um agendamento pago e cancelado leva ao pedido até você reembolsar. O Temzilo nunca cria um reembolso.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="corrigido">Corrigido<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-4-0#corrigido" class="hash-link" aria-label="Link direto para Corrigido" title="Link direto para Corrigido" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Botões de alterar e cancelar.</strong> Um texto de política ou nome de produto com uma entidade HTML (por exemplo <code>&amp;quot;</code>) não esconde mais os botões do cliente.</li>
+<li class=""><strong>Limite de solicitações.</strong> Em sites sem cache de objetos, todas as solicitações que chegam ao mesmo tempo são contadas.</li>
+<li class=""><strong>Assistente de configuração.</strong> A prévia mostra os horários no formato do seu site.</li>
+<li class=""><strong>Vários horários em sequência.</strong> Quando o cliente escolhe horários rapidamente, a quantidade no carrinho segue a última escolha.</li>
+<li class=""><strong>Depois de uma alteração.</strong> A seção de alterar e cancelar mostra o novo horário e o novo prazo sem recarregar a página.</li>
+<li class=""><strong>Contar como alteração.</strong> Uma mudança feita pela loja com esta caixa marcada agora usa uma das alterações online do cliente. Desmarque quando a loja precisar da mudança.</li>
+<li class=""><strong>Nada pago, nenhum texto de reembolso.</strong> Em um agendamento gratuito ou pago no local, o cliente que cancela não lê mais nada sobre reembolso.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="vindo-da-131">Vindo da 1.3.1<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-4-0#vindo-da-131" class="hash-link" aria-label="Link direto para Vindo da 1.3.1" title="Link direto para Vindo da 1.3.1" translate="no">​</a></h2>
+<p>Atualize como de costume: suas configurações, produtos e agendamentos continuam como estão.</p>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[MHM Temzilo 1.3.1]]></title>
         <id>https://MaxHandMade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-3-1</id>

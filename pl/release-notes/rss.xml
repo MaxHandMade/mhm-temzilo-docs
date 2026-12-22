@@ -4,10 +4,35 @@
         <title>MHM Temzilo Documentation Blog</title>
         <link>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes</link>
         <description>MHM Temzilo Documentation Blog</description>
-        <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>pl</language>
+        <item>
+            <title><![CDATA[MHM Temzilo 1.4.0]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-4-0</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-4-0</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Po anulowaniu sklep widzi, czy trzeba zwrócić pieniądze i ile; naprawiono też znikające przyciski zmiany i anulowania.]]></description>
+            <content:encoded><![CDATA[<p>MHM Temzilo 1.4.0 mówi sklepowi, co zrobić z pieniędzmi po anulowaniu. Baza danych się nie zmienia.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="nowości">Nowości<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-4-0#nowo%C5%9Bci" class="hash-link" aria-label="Bezpośredni link do Nowości" title="Bezpośredni link do Nowości" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Czy muszę zwrócić pieniądze?</strong> Po anulowaniu notatka zamówienia oraz e-mail o anulowaniu przez klienta mówią, czy klient zapłacił, miał zapłacić na miejscu, czy nic nie zapłacił. Przy opłaconej wizycie podają jej udział w zamówieniu, jeśli da się go obliczyć, więc znasz kwotę, gdy zamówienie zawiera kilka wizyt.</li>
+<li class=""><strong>Przypomnienie, dopóki nie załatwisz sprawy.</strong> Strona anulowanej, opłaconej wizyty prowadzi do zamówienia, dopóki nie dokonasz zwrotu. Temzilo nigdy sam nie tworzy zwrotu.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="poprawione">Poprawione<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-4-0#poprawione" class="hash-link" aria-label="Bezpośredni link do Poprawione" title="Bezpośredni link do Poprawione" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Przyciski zmiany i anulowania.</strong> Tekst zasad lub nazwa produktu z encją HTML (na przykład <code>&amp;quot;</code>) nie ukrywa już przycisków klienta.</li>
+<li class=""><strong>Limit żądań.</strong> W witrynach bez pamięci podręcznej obiektów liczone są wszystkie żądania, które przychodzą w tej samej chwili.</li>
+<li class=""><strong>Kreator konfiguracji.</strong> Podgląd pokazuje godziny w formacie Twojej witryny.</li>
+<li class=""><strong>Kilka terminów naraz.</strong> Gdy klient szybko wybiera terminy, ilość w koszyku odpowiada ostatniemu wyborowi.</li>
+<li class=""><strong>Po zmianie terminu.</strong> Sekcja zmiany i anulowania pokazuje nowy termin i nowy limit czasu bez odświeżania strony.</li>
+<li class=""><strong>Licz to jako zmianę.</strong> Zmiana wykonana przez sklep z zaznaczonym tym polem zużywa teraz jedną ze zmian online klienta. Odznacz je, gdy zmiany potrzebuje sklep.</li>
+<li class=""><strong>Brak płatności, brak tekstu o zwrocie.</strong> Przy wizycie bezpłatnej lub płatnej na miejscu klient, który anuluje, nie czyta już o zwrocie.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="z-wersji-131">Z wersji 1.3.1<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-4-0#z-wersji-131" class="hash-link" aria-label="Bezpośredni link do Z wersji 1.3.1" title="Bezpośredni link do Z wersji 1.3.1" translate="no">​</a></h2>
+<p>Zaktualizuj jak zwykle: ustawienia, produkty i wizyty pozostają bez zmian.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[MHM Temzilo 1.3.1]]></title>
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-3-1</link>

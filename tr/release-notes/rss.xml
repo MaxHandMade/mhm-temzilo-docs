@@ -4,10 +4,35 @@
         <title>MHM Temzilo Documentation Blog</title>
         <link>https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes</link>
         <description>MHM Temzilo Documentation Blog</description>
-        <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>tr</language>
+        <item>
+            <title><![CDATA[MHM Temzilo 1.4.0]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-4-0</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-4-0</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[İptalden sonra mağaza geri ödenecek para olup olmadığını ve tutarını görür; ayrıca kaybolan değiştir ve iptal düğmeleri düzeltildi.]]></description>
+            <content:encoded><![CDATA[<p>MHM Temzilo 1.4.0, bir iptalden sonra parayla ilgili ne yapman gerektiğini söyler. Veritabanında değişiklik yok.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="yenilikler">Yenilikler<a href="https://maxhandmade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-4-0#yenilikler" class="hash-link" aria-label="Yenilikler doğrudan bağlantı" title="Yenilikler doğrudan bağlantı" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>İade etmem gerekiyor mu?</strong> İptalden sonra sipariş notu ve müşterinin kendi iptalinde gelen e-posta, müşterinin ödeme yapıp yapmadığını, işletmede mi ödeyeceğini ya da hiç ödeme alınmadığını yazar. Ödenmiş randevuda, hesaplanabiliyorsa sipariş içindeki payı da söyler; bir siparişte birkaç randevu varsa tutarı bilirsin.</li>
+<li class=""><strong>İş bitene kadar hatırlatma.</strong> İptal edilmiş, ödenmiş randevunun sayfası sen iade edene kadar siparişe bağlantı verir. Temzilo kendisi iade oluşturmaz.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="düzeltilenler">Düzeltilenler<a href="https://maxhandmade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-4-0#d%C3%BCzeltilenler" class="hash-link" aria-label="Düzeltilenler doğrudan bağlantı" title="Düzeltilenler doğrudan bağlantı" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Değiştir ve iptal düğmeleri.</strong> İçinde HTML varlığı (örneğin <code>&amp;quot;</code>) geçen politika metni ya da ürün adı artık müşterinin düğmelerini gizlemez.</li>
+<li class=""><strong>İstek sınırı.</strong> Nesne önbelleği olmayan sitelerde aynı anda gelen isteklerin hepsi sayılır.</li>
+<li class=""><strong>Kurulum sihirbazı.</strong> Önizleme saatleri sitenin saat biçiminde gösterir.</li>
+<li class=""><strong>Art arda seçilen saatler.</strong> Müşteri saatleri hızlı seçtiğinde sepetteki adet son seçime uyar.</li>
+<li class=""><strong>Taşımadan sonra.</strong> Değiştir ve iptal bölümü yeni saati ve son anı sayfa yenilenmeden gösterir.</li>
+<li class=""><strong>Değişiklik hakkından düş.</strong> Mağazanın bu kutu işaretliyken yaptığı taşıma artık müşterinin çevrim içi hakkından bir tane düşürür. Değişikliği mağaza istiyorsa işareti kaldır.</li>
+<li class=""><strong>Ödeme yoksa iade sözü de yok.</strong> Ücretsiz ya da işletmede ödenecek randevuyu iptal eden müşteriye artık iadeden söz edilmez.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="131den-geçerken">1.3.1'den geçerken<a href="https://maxhandmade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-4-0#131den-ge%C3%A7erken" class="hash-link" aria-label="1.3.1'den geçerken doğrudan bağlantı" title="1.3.1'den geçerken doğrudan bağlantı" translate="no">​</a></h2>
+<p>Her zamanki gibi güncelle: ayarların, ürünlerin ve randevuların olduğu gibi kalır.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[MHM Temzilo 1.3.1]]></title>
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-3-1</link>

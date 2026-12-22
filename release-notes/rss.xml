@@ -4,10 +4,35 @@
         <title>MHM Temzilo Documentation Blog</title>
         <link>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes</link>
         <description>MHM Temzilo Documentation Blog</description>
-        <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
+        <item>
+            <title><![CDATA[MHM Temzilo 1.4.0]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-4-0</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-4-0</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[After a cancellation the shop sees whether money has to go back and how much, plus fixes for missing change and cancel buttons.]]></description>
+            <content:encoded><![CDATA[<p>MHM Temzilo 1.4.0 tells the shop what to do about the money after a cancellation. There is no database change.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="new">New<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-4-0#new" class="hash-link" aria-label="Direct link to New" title="Direct link to New" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Do I have to refund?</strong> After a cancellation, the order note and the email about a customer's own cancellation say whether the customer paid, was going to pay on site or paid nothing. For a paid appointment they name its share of the order when it can be worked out, so you know the amount when one order holds several appointments.</li>
+<li class=""><strong>A reminder until it is done.</strong> The page of a cancelled, paid appointment links to the order until you refund it. Temzilo never creates a refund itself.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="fixed">Fixed<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-4-0#fixed" class="hash-link" aria-label="Direct link to Fixed" title="Direct link to Fixed" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Change and cancel buttons.</strong> A policy text or a product name with an HTML entity (for example <code>&amp;quot;</code>) no longer hides the customer's buttons.</li>
+<li class=""><strong>Rate limit.</strong> On sites without an object cache, requests that arrive at the same moment are all counted.</li>
+<li class=""><strong>Setup wizard.</strong> The preview shows times in your site's time format.</li>
+<li class=""><strong>Several times at once.</strong> When a customer picks times quickly, the cart quantity follows the last choice.</li>
+<li class=""><strong>After a move.</strong> The change and cancel section shows the new time and deadline without a reload.</li>
+<li class=""><strong>Count this as a change.</strong> A move made by the shop with this box ticked now uses up one of the customer's online changes. Untick it when the shop needs the change.</li>
+<li class=""><strong>Nothing paid, no refund text.</strong> For a free or pay-on-site appointment, the customer who cancels is no longer told about a refund.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="coming-from-131">Coming from 1.3.1<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-4-0#coming-from-131" class="hash-link" aria-label="Direct link to Coming from 1.3.1" title="Direct link to Coming from 1.3.1" translate="no">​</a></h2>
+<p>Update as usual: your settings, products and appointments stay as they are.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[MHM Temzilo 1.3.1]]></title>
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-3-1</link>

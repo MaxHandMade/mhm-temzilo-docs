@@ -2,11 +2,36 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes</id>
     <title>MHM Temzilo Documentation Blog</title>
-    <updated>2026-12-17T00:00:00.000Z</updated>
+    <updated>2026-12-22T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes"/>
     <subtitle>MHM Temzilo Documentation Blog</subtitle>
     <icon>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/img/favicon.png</icon>
+    <entry>
+        <title type="html"><![CDATA[MHM Temzilo 1.4.0]]></title>
+        <id>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-4-0</id>
+        <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-4-0"/>
+        <updated>2026-12-22T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Après une annulation, la boutique voit s'il faut rembourser et combien ; les boutons modifier et annuler qui manquaient sont aussi corrigés.]]></summary>
+        <content type="html"><![CDATA[<p>MHM Temzilo 1.4.0 indique à la boutique quoi faire de l'argent après une annulation. La base de données ne change pas.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="nouveautés">Nouveautés<a href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-4-0#nouveaut%C3%A9s" class="hash-link" aria-label="Lien direct vers Nouveautés" title="Lien direct vers Nouveautés" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Dois-je rembourser ?</strong> Après une annulation, la note de commande et l'e-mail sur une annulation faite par le client indiquent si le client a payé, devait payer sur place ou n'a rien payé. Pour un rendez-vous payé, ils indiquent sa part dans la commande lorsqu'elle peut être calculée : vous connaissez le montant quand une commande contient plusieurs rendez-vous.</li>
+<li class=""><strong>Un rappel jusqu'à ce que ce soit fait.</strong> La page d'un rendez-vous payé et annulé renvoie vers la commande jusqu'au remboursement. Temzilo ne crée jamais de remboursement.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="corrigé">Corrigé<a href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-4-0#corrig%C3%A9" class="hash-link" aria-label="Lien direct vers Corrigé" title="Lien direct vers Corrigé" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Boutons modifier et annuler.</strong> Un texte de politique ou un nom de produit contenant une entité HTML (par exemple <code>&amp;quot;</code>) ne masque plus les boutons du client.</li>
+<li class=""><strong>Limite de requêtes.</strong> Sur les sites sans cache d'objets, les requêtes qui arrivent au même moment sont toutes comptées.</li>
+<li class=""><strong>Assistant de configuration.</strong> L'aperçu affiche les heures au format de votre site.</li>
+<li class=""><strong>Plusieurs créneaux à la suite.</strong> Quand un client choisit des créneaux rapidement, la quantité du panier suit le dernier choix.</li>
+<li class=""><strong>Après une modification.</strong> La section pour modifier et annuler affiche le nouveau créneau et le nouveau délai sans recharger la page.</li>
+<li class=""><strong>Compter comme une modification.</strong> Un changement fait par la boutique avec cette case cochée utilise désormais une des modifications en ligne du client. Décochez-la quand c'est la boutique qui a besoin du changement.</li>
+<li class=""><strong>Rien de payé, pas de texte de remboursement.</strong> Pour un rendez-vous gratuit ou à payer sur place, le client qui annule ne voit plus de message sur un remboursement.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="depuis-131">Depuis 1.3.1<a href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-4-0#depuis-131" class="hash-link" aria-label="Lien direct vers Depuis 1.3.1" title="Lien direct vers Depuis 1.3.1" translate="no">​</a></h2>
+<p>Mettez à jour comme d'habitude : vos réglages, produits et rendez-vous restent tels quels.</p>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[MHM Temzilo 1.3.1]]></title>
         <id>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-3-1</id>
