@@ -52,8 +52,9 @@ Z tego miejsca możesz:
 - W przypadku zamówienia opłacanego przelewem bankowym, które oczekuje na płatność, **wydłużyć czas na płatność**.
 - **Odpowiedzi klienta** na Twoje [pytania do rezerwacji](../02-configuration/booking-questions.md), jeśli usługa je ma.
 
-Gdy klient przesunie lub anuluje własną wizytę (zobacz [Zmiany klienta](../02-configuration/customer-changes.md)), historia mówi *przez klienta* i dostajesz e-mail. Anulowanie przez klienta nie zmienia zamówienia WooCommerce:
-w razie potrzeby zwróć je w WooCommerce.
+Gdy klient przesunie lub anuluje własną wizytę (zobacz [Zmiany klienta](../02-configuration/customer-changes.md)), historia mówi *przez klienta* i dostajesz e-mail. Anulowanie przez klienta nie zmienia zamówienia WooCommerce.
+
+Po anulowaniu notatka zamówienia mówi, co z płatnością: klient zapłacił, miał zapłacić na miejscu albo nic nie zapłacił. Jeśli anulował klient, to samo jest w e-mailu do sklepu. Przy opłaconej wizycie podają też jej udział w zamówieniu (po rabatach, z podatkiem), jeśli da się go obliczyć, a strona wizyty pokazuje ten tekst z linkiem **Otwórz zamówienie**, dopóki nie dokonasz zwrotu. Temzilo nigdy nie przesyła pieniędzy: użyj przycisku zwrotu w zamówieniu WooCommerce. Zwrot całego zamówienia anuluje wszystkie jego wizyty.
 
 ## Ręczne dodawanie wizyty
 

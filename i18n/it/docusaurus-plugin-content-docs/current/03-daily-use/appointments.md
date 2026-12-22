@@ -52,8 +52,9 @@ Da qui puoi:
 - Per un ordine con bonifico bancario in attesa di pagamento, **prolungare il periodo di pagamento**.
 - **Risposte del cliente** alle tue [domande sulla prenotazione](../02-configuration/booking-questions.md), se il servizio ne ha.
 
-Quando un cliente sposta o annulla il proprio appuntamento (vedi [Modifiche del cliente](../02-configuration/customer-changes.md)), la cronologia dice *dal cliente* e ricevi un'e-mail. L'annullamento del cliente non cambia l'ordine WooCommerce:
-rimborsalo in WooCommerce se serve.
+Quando un cliente sposta o annulla il proprio appuntamento (vedi [Modifiche del cliente](../02-configuration/customer-changes.md)), la cronologia dice *dal cliente* e ricevi un'e-mail. L'annullamento del cliente non cambia l'ordine WooCommerce.
+
+Dopo un annullamento, la nota dell'ordine dice a che punto è il pagamento: il cliente ha pagato, avrebbe pagato sul posto o non ha pagato nulla. Se ha annullato il cliente, l'e-mail al negozio dice la stessa cosa. Per un appuntamento pagato indicano anche la sua quota nell'ordine (dopo gli sconti, tasse incluse) quando si può calcolare, e la pagina dell'appuntamento mostra il testo con il link **Apri l'ordine** finché non rimborsi. Temzilo non muove mai denaro: usa il pulsante di rimborso dell'ordine WooCommerce. Rimborsare l'intero ordine annulla tutti i suoi appuntamenti.
 
 ## Aggiungere un appuntamento manualmente
 

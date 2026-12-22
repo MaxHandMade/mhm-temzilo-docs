@@ -50,8 +50,9 @@ Buradan şunları yapabilirsin:
 - Ödeme bekleyen bir havale siparişinde **ödeme süresini uzat**.
 
 Bir müşteri kendi randevusunu taşıdığında ya da iptal ettiğinde (bkz. [Müşteri değişiklikleri](../02-configuration/customer-changes.md))
-geçmişte *müşteri tarafından* yazar ve sana e-posta gelir. Müşterinin iptali WooCommerce siparişini değiştirmez: gerekirse iadeyi
-WooCommerce'te yap.
+geçmişte *müşteri tarafından* yazar ve sana e-posta gelir. Müşterinin iptali WooCommerce siparişini değiştirmez.
+
+İptalden sonra sipariş notu ödemenin durumunu söyler: müşteri ödeme yapmıştı, işletmede ödeyecekti ya da hiç ödeme alınmadı. İptali müşteri yaptıysa mağazaya gelen e-posta da aynısını yazar. Ödenmiş randevuda, hesaplanabiliyorsa randevunun sipariş içindeki payı da yazılır (indirim sonrası, vergi dahil); randevunun sayfası sen iade edene kadar bu metni **Siparişi aç** bağlantısıyla gösterir. Temzilo para hareketi yapmaz: iadeyi WooCommerce siparişindeki iade düğmesiyle yaparsın. Siparişin tamamını iade etmek o siparişin bütün randevularını iptal eder.
 
 ## Elle randevu eklemek
 

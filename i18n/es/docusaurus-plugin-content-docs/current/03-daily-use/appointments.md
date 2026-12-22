@@ -52,8 +52,9 @@ Desde aquí puedes:
 - En un pedido por transferencia bancaria pendiente de pago, **ampliar el plazo de pago**.
 - **Respuestas del cliente** a tus [preguntas de la reserva](../02-configuration/booking-questions.md), si el servicio las tiene.
 
-Cuando un cliente mueve o cancela su propia cita (consulta [Cambios del cliente](../02-configuration/customer-changes.md)), el historial dice *por el cliente* y recibes un correo. Que el cliente cancele no cambia el pedido de WooCommerce:
-reembólsalo en WooCommerce si hace falta.
+Cuando un cliente mueve o cancela su propia cita (consulta [Cambios del cliente](../02-configuration/customer-changes.md)), el historial dice *por el cliente* y recibes un correo. Que el cliente cancele no cambia el pedido de WooCommerce.
+
+Después de una cancelación, la nota del pedido indica cómo está el pago: el cliente pagó, iba a pagar en el local o no pagó nada. Si canceló el cliente, el correo a la tienda dice lo mismo. En una cita pagada también indican la parte del pedido que le corresponde (con descuentos e impuestos incluidos) cuando se puede calcular, y la página de la cita muestra el texto con el enlace **Abrir el pedido** hasta que la reembolses. Temzilo nunca mueve dinero: usa el botón de reembolso del pedido de WooCommerce. Reembolsar el pedido completo cancela todas sus citas.
 
 ## Añadir una cita a mano
 

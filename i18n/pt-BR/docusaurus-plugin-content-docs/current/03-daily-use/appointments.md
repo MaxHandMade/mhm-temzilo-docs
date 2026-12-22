@@ -52,8 +52,9 @@ A partir daqui, você pode:
 - Para um pedido por transferência bancária que está aguardando pagamento, **estender o prazo de pagamento**.
 - **Respostas do cliente** às suas [perguntas do agendamento](../02-configuration/booking-questions.md), quando o serviço as tem.
 
-Quando um cliente move ou cancela o próprio agendamento (veja [Alterações do cliente](../02-configuration/customer-changes.md)), o histórico diz *pelo cliente* e você recebe um e-mail. O cancelamento do cliente não altera o pedido do WooCommerce:
-reembolse-o no WooCommerce, se necessário.
+Quando um cliente move ou cancela o próprio agendamento (veja [Alterações do cliente](../02-configuration/customer-changes.md)), o histórico diz *pelo cliente* e você recebe um e-mail. O cancelamento do cliente não altera o pedido do WooCommerce.
+
+Depois de um cancelamento, a nota do pedido diz como está o pagamento: o cliente pagou, ia pagar no local ou não pagou nada. Se foi o cliente que cancelou, o e-mail para a loja diz o mesmo. Em um agendamento pago, eles também informam a parte dele no pedido (com descontos e impostos incluídos) quando é possível calcular, e a página do agendamento mostra o texto com o link **Abrir o pedido** até você reembolsar. O Temzilo nunca movimenta dinheiro: use o botão de reembolso do pedido do WooCommerce. Reembolsar o pedido inteiro cancela todos os agendamentos dele.
 
 ## Adicionando um agendamento manualmente
 

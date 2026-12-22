@@ -53,11 +53,9 @@ Hier kannst du:
 - **Antworten des Kunden** auf deine [Buchungsfragen](../02-configuration/booking-questions.md), wenn die Dienstleistung welche hat.
 
 Verschiebt oder storniert ein Kunde seinen eigenen Termin (siehe [Änderungen durch Kunden](../02-configuration/customer-changes.md)), steht im Verlauf *durch den Kunden*, und
-du erhältst eine E-Mail. Die Stornierung durch den Kunden ändert die WooCommerce-Bestellung nicht: Erstatte sie bei Bedarf in WooCommerce.
-- **Antworten des Kunden** auf deine [Buchungsfragen](../02-configuration/booking-questions.md), wenn die Dienstleistung welche hat.
+du erhältst eine E-Mail. Die Stornierung durch den Kunden ändert die WooCommerce-Bestellung nicht.
 
-Verschiebt oder storniert ein Kunde seinen eigenen Termin (siehe [Änderungen durch Kunden](../02-configuration/customer-changes.md)), steht im Verlauf *durch den Kunden*, und
-du erhältst eine E-Mail. Die Stornierung durch den Kunden ändert die WooCommerce-Bestellung nicht: Erstatte sie bei Bedarf in WooCommerce.
+Nach einer Stornierung sagt die Bestellnotiz, wie es um die Zahlung steht: Der Kunde hat bezahlt, wollte vor Ort bezahlen oder hat nichts bezahlt. Hat der Kunde storniert, steht dasselbe in der E-Mail an den Shop. Bei einem bezahlten Termin nennen sie auch seinen Anteil an der Bestellung (nach Rabatten, inklusive Steuern), sofern er sich berechnen lässt, und die Terminseite zeigt den Text mit dem Link **Bestellung öffnen**, bis du erstattest. Temzilo bewegt nie Geld: Nutze die Erstattung in der WooCommerce-Bestellung. Wer die ganze Bestellung erstattet, storniert alle ihre Termine.
 
 ## Einen Termin manuell hinzufügen
 

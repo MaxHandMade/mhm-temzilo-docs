@@ -52,8 +52,9 @@ Depuis cet écran, vous pouvez :
 - Pour une commande par virement bancaire en attente de paiement, **prolonger le délai de paiement**.
 - **Réponses du client** à vos [questions de réservation](../02-configuration/booking-questions.md), si le service en a.
 
-Lorsqu’un client déplace ou annule son propre rendez-vous (voir [Modifications par le client](../02-configuration/customer-changes.md)), l’historique indique *par le client* et vous recevez un e-mail. L’annulation par le client ne modifie pas la commande WooCommerce :
-remboursez-la dans WooCommerce si nécessaire.
+Lorsqu’un client déplace ou annule son propre rendez-vous (voir [Modifications par le client](../02-configuration/customer-changes.md)), l’historique indique *par le client* et vous recevez un e-mail. L’annulation par le client ne modifie pas la commande WooCommerce.
+
+Après une annulation, la note de commande indique où en est le paiement : le client a payé, devait payer sur place ou n’a rien payé. Si le client a annulé, l’e-mail à la boutique dit la même chose. Pour un rendez-vous payé, ils indiquent aussi sa part dans la commande (après remises, taxes comprises) lorsqu’elle peut être calculée, et la page du rendez-vous affiche ce texte avec le lien **Ouvrir la commande** jusqu’au remboursement. Temzilo ne déplace jamais d’argent : utilisez le bouton de remboursement de la commande WooCommerce. Rembourser toute la commande annule tous ses rendez-vous.
 
 ## Ajouter un rendez-vous manuellement
 

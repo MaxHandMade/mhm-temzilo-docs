@@ -53,8 +53,9 @@ From here you can:
 - For a bank-transfer order that is awaiting payment, **extend the payment window**.
 
 When a customer moves or cancels their own appointment (see [Customer changes](../02-configuration/customer-changes.md)), the history
-says *by the customer* and you receive an email. A customer cancelling does not change the WooCommerce order: refund it in
-WooCommerce if needed.
+says *by the customer* and you receive an email. A customer cancelling does not change the WooCommerce order.
+
+After a cancellation, the order note says where the payment stands: the customer paid, was going to pay on site, or paid nothing. When the customer cancelled, the email to the shop says the same. For a paid appointment they also name its share of the order (after discounts, tax included) when it can be worked out, and the appointment's page shows the text with an **Open the order** link until you refund it. Temzilo never moves money: use the refund button in the WooCommerce order. Refunding the whole order cancels all of its appointments.
 
 ## Adding an appointment by hand
 

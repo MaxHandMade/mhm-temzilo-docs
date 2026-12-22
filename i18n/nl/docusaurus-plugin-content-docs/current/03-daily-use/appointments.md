@@ -52,8 +52,9 @@ Vanaf hier kun je:
 - Voor een bestelling met bankoverschrijving die op betaling wacht, **het betaalvenster verlengen**.
 - **Antwoorden van de klant** op je [boekingsvragen](../02-configuration/booking-questions.md), als de dienst die heeft.
 
-Als een klant zijn eigen afspraak verplaatst of annuleert (zie [Wijzigingen door klanten](../02-configuration/customer-changes.md)), staat in de geschiedenis *door de klant* en ontvang je een e-mail. Dat een klant annuleert, wijzigt de WooCommerce-bestelling niet:
-betaal haar zo nodig terug in WooCommerce.
+Als een klant zijn eigen afspraak verplaatst of annuleert (zie [Wijzigingen door klanten](../02-configuration/customer-changes.md)), staat in de geschiedenis *door de klant* en ontvang je een e-mail. Dat een klant annuleert, wijzigt de WooCommerce-bestelling niet.
+
+Na een annulering staat in de bestelnotitie hoe het met de betaling zit: de klant heeft betaald, zou ter plaatse betalen of heeft niets betaald. Heeft de klant geannuleerd, dan staat hetzelfde in de e-mail aan de winkel. Bij een betaalde afspraak noemen ze ook het aandeel in de bestelling (na kortingen, inclusief btw) als dat te berekenen is, en de pagina van de afspraak toont de tekst met de link **Bestelling openen** totdat je terugbetaalt. Temzilo verplaatst nooit geld: gebruik de terugbetaalknop in de WooCommerce-bestelling. De hele bestelling terugbetalen annuleert alle afspraken ervan.
 
 ## Handmatig een afspraak toevoegen
 
