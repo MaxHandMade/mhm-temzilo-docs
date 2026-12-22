@@ -25,6 +25,11 @@ stronie zamówienia. Pozostaw to pole puste, aby nic nie wyświetlać. Produkt m
 Pozwól klientom przesuwać lub anulować własne wizyty, z granicznymi godzinami i liczbą zmian. Domyślnie wyłączone. Zobacz
 [Zmiany klienta](./customer-changes.md).
 
+## Subskrypcja kalendarza
+
+Zobacz potwierdzone wizyty w Kalendarzu Google, Kalendarzu Apple lub Outlooku dzięki tajnemu adresowi. Domyślnie wyłączone. Zobacz
+[Subskrypcja kalendarza](./calendar-subscription.md).
+
 ## Dane osobowe
 
 - **Przechowuj dane osobowe przez** (domyślnie 24 miesiące, od 1 do 120) — po tym czasie imię i nazwisko, adres e-mail i numer telefonu z minionych wizyt są
@@ -37,6 +42,8 @@ historię.
 
 Dane osobowe obejmują także odpowiedzi na [pytania do rezerwacji](./booking-questions.md#privacy), które są eksportowane i usuwane razem z wizytami oraz podlegają temu samemu okresowi przechowywania.
 Sprawdź obowiązki dotyczące przechowywania danych w swoim kraju, zanim go wybierzesz.
+
+Jeśli usuniesz dane klienta, którego wizyta jeszcze się nie odbyła, narzędzie wskaże tę wizytę. Pozostaje ona zarezerwowana, a klient nie dostaje już wiadomości e-mail na jej temat; anuluj ją, jeśli ma się nie odbyć.
 
 ## E-maile {#emails}
 

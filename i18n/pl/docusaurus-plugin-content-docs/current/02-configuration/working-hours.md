@@ -37,7 +37,7 @@ Każdy wpis może zawierać krótką notatkę dla ciebie. Wpisy są wyświetlane
 | Przerwa między wizytami | 0 minut | Wolny czas zachowywany po każdej wizycie. Przy kolejnych godzinach w jednym zamówieniu tylko raz, po ostatniej. |
 | Czas na płatność przelewem bankowym | 24 godziny | Przez tyle czasu termin jest objęty tymczasową blokadą dla zamówienia opłacanego przelewem bankowym. Po jego upływie zamówienie zostaje anulowane, a termin ponownie staje się dostępny. |
 | Czas blokady dla płatności kartą | 45 minut | Przez tyle czasu termin jest objęty tymczasową blokadą, gdy trwa płatność kartą (co najmniej 15). Jeśli płatność nie wpłynie, termin ponownie staje się dostępny; samo zamówienie nie zostaje anulowane. W przypadku PayTR Temzilo automatycznie używa dłuższej z dwóch wartości: tej lub własnego limitu czasu PayTR + 15 minut; w przypadku innych operatorów płatności kartą ustaw ją samodzielnie na dłuższą niż limit czasu operatora. |
-| E-mail z przypomnieniem | Włączone, 24 godziny przed | Wysyła klientowi przypomnienie przed wizytą. |
+| E-mail z przypomnieniem | Włączone, 24 godziny przed | Wysyła klientowi przypomnienie przed wizytą. Nowe ustawienie dotyczy także wizyt, które są już zarezerwowane. |
 
 Produkty mogą nadpisać ustawienia **Najwcześniejsza rezerwacja** i **Najpóźniejsza rezerwacja** na własnej karcie Temzilo — zobacz
 [Produkt z rezerwacją](./bookable-product.md).

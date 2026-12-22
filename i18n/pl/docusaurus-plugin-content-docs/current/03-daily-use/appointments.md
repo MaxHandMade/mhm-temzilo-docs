@@ -74,3 +74,5 @@ Odpowiedzi na pytania do rezerwacji znajdują się w pliku CSV, w kolumnie **Odp
 Czasami płatność wpływa po wygaśnięciu tymczasowej blokady. Jeśli termin jest nadal wolny, Temzilo ponownie go rezerwuje. Jeśli w międzyczasie zajął
 go ktoś inny, wizyta zostaje oznaczona jako konflikt, a sklep otrzymuje email **Konflikt rezerwacji**: zwróć środki za zamówienie lub ustaw
 ręcznie nowy termin.
+
+Tak samo dzieje się, gdy w całości zwrócone zamówienie staje się ponownie aktywne: jego termin nie jest rezerwowany ponownie automatycznie. Jeśli klient zapłacił ponownie, ustaw termin; w przeciwnym razie anuluj wizytę. Po częściowym zwrocie Temzilo pyta Cię tylko wtedy, gdy nie wiadomo, które terminy zachowuje klient.

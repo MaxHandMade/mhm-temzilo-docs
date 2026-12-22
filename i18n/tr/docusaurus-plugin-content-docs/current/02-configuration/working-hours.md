@@ -37,7 +37,7 @@ Her kayda kendin için kısa bir not ekleyebilirsin. Kayıtlar bir **Sil** bağl
 | Randevular arası ara | 0 dakika | Her randevudan sonra boş bırakılan süre. Bir siparişteki arka arkaya saatlerde yalnız sonuncudan sonra bırakılır. |
 | Havale için ödeme süresi | 24 saat | Havale siparişinde saat bu kadar tutulur. Süre dolunca sipariş iptal edilir ve saat yeniden açılır. |
 | Kart ödemesinde saati tutma süresi | 45 dakika | Kart ödemesi tamamlanırken saat bu kadar tutulur (en az 15). Ödeme gelmezse saat yeniden açılır; siparişin kendisi iptal edilmez. PayTR'de Temzilo bu değer ile PayTR'nin kendi süre sınırı + 15 dakikadan büyük olanı kendiliğinden kullanır; başka kart sağlayıcılarında bu süreyi sağlayıcının süre sınırından uzun tut. |
-| Hatırlatma e-postası | Açık, 24 saat önce | Müşteriye randevudan önce hatırlatma gönderir. |
+| Hatırlatma e-postası | Açık, 24 saat önce | Müşteriye randevudan önce hatırlatma gönderir. Yeni ayar, daha önce alınmış randevular için de geçerlidir. |
 
 Ürünler **En erken** ve **En geç** kurallarını kendi Temzilo sekmelerinde değiştirebilir — bkz.
 [Randevulu ürün](./bookable-product.md).

@@ -25,6 +25,11 @@ bestelpagina. Laat het leeg om niets te tonen. Een product kan het vervangen doo
 Laat klanten hun eigen afspraken verplaatsen of annuleren, met grensuren en een aantal wijzigingen. Standaard uit. Zie
 [Wijzigingen door klanten](./customer-changes.md).
 
+## Agenda-abonnement
+
+Bekijk je bevestigde afspraken in Google Agenda, Apple Agenda of Outlook via een geheim adres. Standaard uit. Zie
+[Agenda-abonnement](./calendar-subscription.md).
+
 ## Persoonsgegevens
 
 - **Persoonsgegevens bewaren gedurende** (standaard 24 maanden, 1 tot 120) — daarna worden de naam, het e-mailadres en het telefoonnummer van eerdere afspraken
@@ -37,6 +42,8 @@ geschiedenis.
 
 Persoonsgegevens omvatten ook de antwoorden op [boekingsvragen](./booking-questions.md#privacy); die worden samen met de afspraken geëxporteerd en gewist en volgen dezelfde bewaartermijn.
 Controleer de bewaarplichten in jouw land voordat je de termijn kiest.
+
+Wis je de gegevens van een klant met een afspraak die nog moet plaatsvinden, dan noemt de tool die afspraak. De afspraak blijft geboekt en de klant krijgt er geen e-mails meer over; annuleer de afspraak als deze niet moet doorgaan.
 
 ## E-mails {#emails}
 

@@ -77,3 +77,5 @@ Die Antworten auf Buchungsfragen stehen in der CSV-Datei in der Spalte **Antwort
 Manchmal geht eine Zahlung erst ein, nachdem ihre Vormerkung abgelaufen ist. Ist die Uhrzeit noch frei, bucht Temzilo sie erneut. Hat inzwischen jemand anderes
 sie belegt, wird der Termin als Konflikt markiert und der Shop erhält die E-Mail **Buchungskonflikt**: Erstatte die Bestellung oder lege
 manuell eine neue Uhrzeit fest.
+
+Dasselbe geschieht, wenn eine vollständig erstattete Bestellung wieder aktiv wird: Ihre Zeit wird nicht von selbst erneut gebucht. Hat der Kunde erneut bezahlt, lege eine Zeit fest; andernfalls storniere den Termin. Nach einer Teilerstattung fragt dich Temzilo nur, wenn nicht klar ist, welche Zeiten der Kunde behält.

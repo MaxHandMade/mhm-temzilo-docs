@@ -37,7 +37,7 @@ Ogni voce può contenere una breve nota per te. Le voci sono elencate con un lin
 | Pausa tra gli appuntamenti | 0 minuti | Tempo libero mantenuto dopo ogni appuntamento. Per gli orari consecutivi di un ordine, una sola volta, dopo l'ultimo. |
 | Tempo di pagamento per i bonifici bancari | 24 ore | La fascia oraria resta bloccata per questo tempo per un ordine con bonifico bancario. Allo scadere, l'ordine viene annullato e la fascia oraria torna disponibile. |
 | Durata del blocco provvisorio per i pagamenti con carta | 45 minuti | La fascia oraria resta bloccata per questo tempo mentre si completa un pagamento con carta (almeno 15). Se il pagamento non arriva, la fascia oraria torna disponibile; l'ordine in sé non viene annullato. Con PayTR, Temzilo usa automaticamente il valore più lungo tra questo e il limite di tempo di PayTR + 15 minuti; con altri fornitori di pagamento con carta, impostalo tu su un valore più lungo del limite di tempo del fornitore. |
-| E-mail di promemoria | Attivo, 24 ore prima | Invia al cliente un promemoria prima dell'appuntamento. |
+| E-mail di promemoria | Attivo, 24 ore prima | Invia al cliente un promemoria prima dell'appuntamento. Una nuova impostazione vale anche per gli appuntamenti già prenotati. |
 
 I prodotti possono sovrascrivere **Prima prenotazione possibile** e **Ultima prenotazione possibile** nella propria scheda Temzilo: vedi
 [Prodotto prenotabile](./bookable-product.md).

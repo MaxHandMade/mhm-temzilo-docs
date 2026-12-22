@@ -25,6 +25,11 @@ Boş bırakırsan hiçbir şey gösterilmez. Bir ürün bunu kendi metniyle değ
 Müşterilerin kendi randevularını taşımasına ya da iptal etmesine izin ver; kesim saatlerini ve değişiklik sayısını sen belirlersin.
 Varsayılan olarak kapalıdır. Bkz. [Müşteri değişiklikleri](./customer-changes.md).
 
+## Takvim aboneliği
+
+Onaylı randevularını gizli bir adresle Google Takvim, Apple Takvim ya da Outlook'ta gör. Varsayılan olarak kapalıdır. Bkz.
+[Takvim aboneliği](./calendar-subscription.md).
+
 ## Kişisel veriler
 
 - **Kişisel bilgileri saklama süresi** (varsayılan 24 ay, 1 ile 120 arası) — bu süreden sonra geçmiş randevuların adı, e-postası ve
@@ -35,6 +40,8 @@ Varsayılan olarak kapalıdır. Bkz. [Müşteri değişiklikleri](./customer-cha
 WordPress'in kendi **kişisel veri dışa aktarma ve silme** araçları (Araçlar → Kişisel verileri dışa aktar / Kişisel verileri sil)
 randevuları ve geçmişlerini, ayrıca [randevu sorularının](./booking-questions.md#privacy) yanıtlarını da kapsar. Yanıtlar da aynı
 saklama süresine tabidir. Süreyi seçmeden önce ülkendeki saklama yükümlülüklerini kontrol et.
+
+Randevusu henüz gelmemiş bir müşterinin verisini silersen araç o randevuyu sana söyler. Randevu durur, müşteriye artık e-posta gitmez; gerçekleşmeyecekse iptal et.
 
 ## E-postalar {#emails}
 

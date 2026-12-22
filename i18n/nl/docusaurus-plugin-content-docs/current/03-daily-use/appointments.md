@@ -74,3 +74,5 @@ De antwoorden op boekingsvragen staan in het CSV-bestand in de kolom **Antwoorde
 Soms komt een betaling binnen nadat de tijdelijke blokkering is verlopen. Als het tijdslot nog vrij is, boekt Temzilo het opnieuw. Als iemand anders het
 intussen heeft genomen, wordt de afspraak gemarkeerd als conflict en ontvangt de winkel de e-mail **Boekingsconflict**: betaal de bestelling terug of stel
 handmatig een nieuwe tijd in.
+
+Hetzelfde gebeurt als een volledig terugbetaalde bestelling weer actief wordt: de tijd wordt niet vanzelf opnieuw geboekt. Heeft de klant opnieuw betaald, stel dan een tijd in; annuleer anders de afspraak. Na een gedeeltelijke terugbetaling vraagt Temzilo het je alleen als niet duidelijk is welke tijden de klant houdt.

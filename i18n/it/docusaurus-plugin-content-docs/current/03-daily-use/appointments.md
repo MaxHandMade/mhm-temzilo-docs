@@ -74,3 +74,5 @@ Le risposte alle domande sulla prenotazione compaiono nel file CSV, nella colonn
 A volte un pagamento arriva dopo la scadenza del relativo blocco provvisorio. Se la fascia oraria è ancora libera, Temzilo la prenota di nuovo. Se nel frattempo qualcun altro
 l'ha occupata, l'appuntamento viene contrassegnato come conflitto e il negozio riceve l'email **Conflitto di prenotazione**: rimborsa l'ordine oppure imposta
 manualmente un nuovo orario.
+
+Lo stesso accade quando un ordine rimborsato per intero torna attivo: il suo orario non viene prenotato di nuovo da solo. Se il cliente ha pagato di nuovo, imposta un orario; altrimenti annulla l'appuntamento. Dopo un rimborso parziale, Temzilo ti chiede di decidere solo quando non è chiaro quali orari mantiene il cliente.

@@ -73,3 +73,5 @@ made safe against spreadsheet formulas.
 Sometimes a payment arrives after its hold has run out. If the time is still free, Temzilo books it again. If someone else has taken
 it meanwhile, the appointment is marked as a conflict and the shop receives the **Booking conflict** email: refund the order or set
 a new time by hand.
+
+The same happens when a fully refunded order becomes active again: its time is not booked again by itself. If the customer has paid again, set a time; otherwise cancel the appointment. After a partial refund, Temzilo asks you only when it is not clear which times the customer keeps.

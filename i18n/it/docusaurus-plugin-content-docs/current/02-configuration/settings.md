@@ -25,6 +25,11 @@ pagina dell'ordine. Lascialo vuoto per non mostrare nulla. Un prodotto può sost
 Consenti ai clienti di spostare o annullare i propri appuntamenti, con ore limite e un numero di modifiche. Disattivata per impostazione predefinita. Vedi
 [Modifiche del cliente](./customer-changes.md).
 
+## Abbonamento al calendario
+
+Vedi gli appuntamenti confermati in Google Calendar, Apple Calendario o Outlook tramite un indirizzo segreto. Disattivato per impostazione predefinita. Vedi
+[Abbonamento al calendario](./calendar-subscription.md).
+
 ## Dati personali
 
 - **Conserva i dati personali per** (predefinito 24 mesi, da 1 a 120): trascorso questo periodo, il nome, l'e-mail e il telefono degli appuntamenti passati vengono
@@ -37,6 +42,8 @@ cronologia.
 
 I dati personali comprendono anche le risposte alle [domande sulla prenotazione](./booking-questions.md#privacy), che vengono esportate e cancellate insieme agli appuntamenti e seguono lo stesso periodo di conservazione.
 Verifica gli obblighi di conservazione del tuo paese prima di sceglierlo.
+
+Se cancelli i dati di un cliente il cui appuntamento deve ancora svolgersi, lo strumento ti indica l'appuntamento. Resta prenotato e il cliente non riceve altre email al riguardo; annullalo se non deve avere luogo.
 
 ## E-mail {#emails}
 

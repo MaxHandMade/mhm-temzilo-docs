@@ -74,3 +74,5 @@ Les réponses aux questions de réservation figurent dans le fichier CSV, dans l
 Il arrive qu'un paiement arrive après l'expiration de son blocage provisoire. Si le créneau est toujours libre, Temzilo le réserve à nouveau. Si quelqu'un d'autre l'a pris
 entre-temps, le rendez-vous est marqué en conflit et la boutique reçoit l'e-mail **Conflit de réservation** : remboursez la commande ou définissez
 manuellement un nouveau créneau.
+
+Il en va de même lorsqu’une commande entièrement remboursée redevient active : son créneau n’est pas réservé à nouveau de lui-même. Si le client a payé à nouveau, définissez un créneau ; sinon, annulez le rendez-vous. Après un remboursement partiel, Temzilo ne vous interroge que lorsqu’on ne sait pas quels créneaux le client conserve.

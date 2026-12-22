@@ -25,6 +25,11 @@ order page. Leave it empty to show nothing. A product can replace it with its ow
 Let customers move or cancel their own appointments, with cut-off hours and a number of changes. Off by default. See
 [Customer changes](./customer-changes.md).
 
+## Calendar subscription
+
+See your confirmed appointments in Google Calendar, Apple Calendar or Outlook through a secret address. Off by default. See
+[Calendar subscription](./calendar-subscription.md).
+
 ## Personal data
 
 - **Keep personal details for** (default 24 months, 1 to 120) — after this, the name, email and phone of past appointments are
@@ -35,6 +40,8 @@ Let customers move or cancel their own appointments, with cut-off hours and a nu
 WordPress's own **personal data export and erasure** tools (Tools → Export / Erase Personal Data) include appointments and their
 history, and the answers to [booking questions](./booking-questions.md#privacy). The answers follow the same retention
 period. Check your country's retention obligations before you choose it.
+
+When you erase a customer whose appointment is still ahead, the tool names the appointment. It stays booked and the customer gets no more emails about it; cancel it if it should not take place.
 
 ## Emails {#emails}
 

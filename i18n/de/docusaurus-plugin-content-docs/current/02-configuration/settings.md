@@ -25,10 +25,10 @@ Bestellseite angezeigt. Lass das Feld leer, wenn nichts angezeigt werden soll. E
 Erlaube Kunden, ihre Termine selbst zu verschieben oder zu stornieren, mit Fristen in Stunden und einer Anzahl erlaubter Änderungen. Standardmäßig aus. Siehe
 [Änderungen durch Kunden](./customer-changes.md).
 
-## Änderungen durch Kunden
+## Kalender-Abo
 
-Erlaube Kunden, ihre Termine selbst zu verschieben oder zu stornieren, mit Fristen in Stunden und einer Anzahl erlaubter Änderungen. Standardmäßig aus. Siehe
-[Änderungen durch Kunden](./customer-changes.md).
+Sieh deine bestätigten Termine über eine geheime Adresse in Google Kalender, Apple Kalender oder Outlook. Standardmäßig aus. Siehe
+[Kalender-Abo](./calendar-subscription.md).
 
 ## Persönliche Daten
 
@@ -43,8 +43,7 @@ Verlauf.
 Zu den personenbezogenen Daten gehören auch die Antworten auf [Buchungsfragen](./booking-questions.md#privacy); sie werden mit den Terminen exportiert und gelöscht und folgen derselben
 Aufbewahrungsfrist. Prüfe die Aufbewahrungspflichten in deinem Land, bevor du die Frist wählst.
 
-Zu den personenbezogenen Daten gehören auch die Antworten auf [Buchungsfragen](./booking-questions.md#privacy); sie werden mit den Terminen exportiert und gelöscht und folgen derselben
-Aufbewahrungsfrist. Prüfe die Aufbewahrungspflichten in deinem Land, bevor du die Frist wählst.
+Löschst du die Daten eines Kunden, dessen Termin noch bevorsteht, nennt dir das Werkzeug den Termin. Er bleibt gebucht und der Kunde bekommt dazu keine E-Mails mehr; storniere ihn, wenn er nicht stattfinden soll.
 
 ## E-Mails {#emails}
 

@@ -37,7 +37,7 @@ Chaque entrée peut comporter une courte note pour vous-même. Les entrées sont
 | Pause entre les rendez-vous | 0 minute | Temps libre conservé après chaque rendez-vous. Pour les créneaux consécutifs d'une commande, une seule fois, après le dernier. |
 | Délai de paiement pour les virements bancaires | 24 heures | Durée du blocage provisoire du créneau pour une commande payée par virement bancaire. À l’expiration de ce délai, la commande est annulée et le créneau redevient disponible. |
 | Durée du blocage provisoire pour les paiements par carte | 45 minutes | Durée du blocage provisoire du créneau pendant la finalisation d’un paiement par carte (au moins 15). Si le paiement n’arrive pas, le créneau redevient disponible ; la commande elle-même n’est pas annulée. Avec PayTR, Temzilo utilise automatiquement la plus longue des deux durées entre cette valeur et le délai propre à PayTR + 15 minutes ; avec les autres prestataires de paiement par carte, définissez vous-même une valeur supérieure au délai du prestataire. |
-| E-mail de rappel | Activé, 24 heures avant | Envoie un rappel au client avant le rendez-vous. |
+| E-mail de rappel | Activé, 24 heures avant | Envoie un rappel au client avant le rendez-vous. Un nouveau réglage s’applique aussi aux rendez-vous déjà réservés. |
 
 Les produits peuvent remplacer **Réservation au plus tôt** et **Réservation au plus tard** dans leur propre onglet Temzilo — voir
 [Produit réservable](./bookable-product.md).

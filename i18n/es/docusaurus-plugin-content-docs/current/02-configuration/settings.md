@@ -25,6 +25,11 @@ página del pedido. Déjalo vacío para no mostrar nada. Un producto puede susti
 Permite que los clientes muevan o cancelen sus propias citas, con horas límite y un número de cambios. Desactivado por defecto. Consulta
 [Cambios del cliente](./customer-changes.md).
 
+## Suscripción al calendario
+
+Consulta tus citas confirmadas en Google Calendar, Apple Calendar u Outlook mediante una dirección secreta. Desactivada por defecto. Consulta
+[Suscripción al calendario](./calendar-subscription.md).
+
 ## Datos personales
 
 - **Conservar los datos personales durante** (por defecto 24 meses, de 1 a 120): pasado este plazo, el nombre, el correo electrónico y el teléfono de las citas pasadas se
@@ -37,6 +42,8 @@ historial.
 
 Los datos personales incluyen también las respuestas a las [preguntas de la reserva](./booking-questions.md#privacy), que se exportan y se borran junto con las citas y siguen el mismo periodo de conservación.
 Comprueba las obligaciones de conservación de tu país antes de elegirlo.
+
+Si borras los datos de un cliente cuya cita aún no ha llegado, la herramienta te indica la cita. Sigue reservada y el cliente ya no recibe correos sobre ella; cancélala si no debe celebrarse.
 
 ## Correos electrónicos {#emails}
 

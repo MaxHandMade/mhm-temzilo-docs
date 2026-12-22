@@ -74,3 +74,5 @@ As respostas das perguntas do agendamento aparecem no arquivo CSV, na coluna **R
 Às vezes, um pagamento chega depois que o bloqueio provisório expirou. Se o horário ainda estiver livre, o Temzilo o reserva novamente. Se outra pessoa o tiver ocupado
 nesse meio-tempo, o agendamento é marcado como conflito e a loja recebe o e-mail **Conflito de reserva**: reembolse o pedido ou defina
 um novo horário manualmente.
+
+O mesmo acontece quando um pedido totalmente reembolsado volta a ficar ativo: o horário não é reservado novamente por conta própria. Se o cliente pagou novamente, defina um horário; caso contrário, cancele o agendamento. Depois de um reembolso parcial, o Temzilo só pergunta quando não está claro quais horários o cliente mantém.

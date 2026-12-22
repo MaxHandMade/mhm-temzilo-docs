@@ -25,6 +25,11 @@ página do pedido. Deixe em branco para não exibir nada. Um produto pode substi
 Permita que os clientes movam ou cancelem os próprios agendamentos, com horas-limite e um número de alterações. Desativado por padrão. Veja
 [Alterações do cliente](./customer-changes.md).
 
+## Assinatura do calendário
+
+Veja seus agendamentos confirmados no Google Agenda, no Calendário da Apple ou no Outlook por meio de um endereço secreto. Desativada por padrão. Consulte
+[Assinatura do calendário](./calendar-subscription.md).
+
 ## Dados pessoais
 
 - **Manter dados pessoais por** (padrão de 24 meses, de 1 a 120) — após esse período, o nome, o e-mail e o telefone dos agendamentos anteriores são
@@ -37,6 +42,8 @@ histórico deles.
 
 Os dados pessoais incluem também as respostas das [perguntas do agendamento](./booking-questions.md#privacy), que são exportadas e apagadas junto com os agendamentos e seguem o mesmo prazo de retenção.
 Verifique as obrigações de retenção do seu país antes de escolhê-lo.
+
+Se você apagar os dados de um cliente cujo agendamento ainda vai acontecer, a ferramenta indica o agendamento. Ele continua reservado e o cliente não recebe mais e-mails sobre ele; cancele-o se ele não for acontecer.
 
 ## E-mails {#emails}
 

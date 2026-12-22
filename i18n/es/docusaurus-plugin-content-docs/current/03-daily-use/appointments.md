@@ -74,3 +74,5 @@ Las respuestas a las preguntas de la reserva aparecen en el archivo CSV, en la c
 A veces un pago llega después de que su bloqueo provisional haya caducado. Si la franja horaria sigue libre, Temzilo la vuelve a reservar. Si otra persona la ha ocupado
 entretanto, la cita se marca como conflicto y la tienda recibe el correo electrónico **Conflicto de reserva**: reembolsa el pedido o asigna
 una nueva hora a mano.
+
+Lo mismo ocurre cuando un pedido reembolsado por completo vuelve a estar activo: su hora no se reserva de nuevo por sí sola. Si el cliente ha pagado de nuevo, asigna una hora; de lo contrario, cancela la cita. Tras un reembolso parcial, Temzilo solo te pregunta cuando no está claro qué horas conserva el cliente.

@@ -25,6 +25,11 @@ page de la commande. Laissez-le vide pour ne rien afficher. Un produit peut le r
 Permettez aux clients de déplacer ou d’annuler leurs propres rendez-vous, avec des heures limites et un nombre de modifications. Désactivé par défaut. Voir
 [Modifications par le client](./customer-changes.md).
 
+## Abonnement au calendrier
+
+Consultez vos rendez-vous confirmés dans Google Agenda, Calendrier Apple ou Outlook grâce à une adresse secrète. Désactivé par défaut. Voir
+[Abonnement au calendrier](./calendar-subscription.md).
+
 ## Données personnelles
 
 - **Conserver les données personnelles pendant** (24 mois par défaut, de 1 à 120) — passé ce délai, le nom, l’adresse e-mail et le téléphone des rendez-vous passés sont
@@ -37,6 +42,8 @@ historique.
 
 Les données personnelles incluent aussi les réponses aux [questions de réservation](./booking-questions.md#privacy), exportées et effacées avec les rendez-vous, et soumises à la même durée de conservation.
 Vérifiez les obligations de conservation de votre pays avant de la choisir.
+
+Si vous effacez les données d’un client dont le rendez-vous est encore à venir, l’outil vous indique ce rendez-vous. Il reste réservé et le client ne reçoit plus d’e-mails à ce sujet ; annulez-le s’il ne doit pas avoir lieu.
 
 ## E-mails {#emails}
 

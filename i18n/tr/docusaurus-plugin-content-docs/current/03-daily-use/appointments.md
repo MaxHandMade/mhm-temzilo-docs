@@ -68,3 +68,5 @@ formüllerine karşı güvenli hâle getirilir.
 
 Bazen bir ödeme, tutma süresi bittikten sonra gelir. Saat hâlâ boşsa Temzilo onu yeniden ayırır. Bu arada başkası almışsa randevu
 çakışma olarak işaretlenir ve mağazaya **Randevu çakışması** e-postası gider: siparişi iade et ya da elle yeni bir saat ver.
+
+Tamamı iade edilmiş bir sipariş yeniden etkinleşince de aynısı olur: saat kendiliğinden yeniden alınmaz. Müşteri yeniden ödediyse saat ver; ödemediyse randevuyu iptal et. Kısmi iadeden sonra Temzilo yalnız müşterinin hangi saatleri koruduğu belli değilse sana sorar.
