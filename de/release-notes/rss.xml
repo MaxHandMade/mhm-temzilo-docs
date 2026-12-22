@@ -4,10 +4,34 @@
         <title>MHM Temzilo Documentation Blog</title>
         <link>https://MaxHandMade.github.io/mhm-temzilo-docs/de/release-notes</link>
         <description>MHM Temzilo Documentation Blog</description>
-        <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>de</language>
+        <item>
+            <title><![CDATA[MHM Temzilo 1.5.0]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/de/release-notes/mhm-temzilo-1-5-0</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/de/release-notes/mhm-temzilo-1-5-0</guid>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Sieh deine Termine in deiner eigenen Kalender-App; dazu Korrekturen für verschobene Zeiten, Erinnerungen und erstattete Bestellungen.]]></description>
+            <content:encoded><![CDATA[<p>MHM Temzilo 1.5.0 bringt deine Termine in deine eigene Kalender-App. Es gibt keine Datenbankänderung.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="neu">Neu<a href="https://maxhandmade.github.io/mhm-temzilo-docs/de/release-notes/mhm-temzilo-1-5-0#neu" class="hash-link" aria-label="Direkter Link zur Neu" title="Direkter Link zur Neu" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Kalender-Abo.</strong> Schalte es unter <strong>Temzilo → Einstellungen</strong> ein und füge die geheime Adresse in Google Kalender, Thunderbird oder einer anderen Kalender-App hinzu. Bestätigte Termine erscheinen dort, stornierte werden entfernt. Standardmäßig ausgeschaltet. Siehe <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/de/docs/configuration/calendar-subscription">Kalender-Abo</a>.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="behoben">Behoben<a href="https://maxhandmade.github.io/mhm-temzilo-docs/de/release-notes/mhm-temzilo-1-5-0#behoben" class="hash-link" aria-label="Direkter Link zur Behoben" title="Direkter Link zur Behoben" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Zeit zurückverschieben.</strong> Bei einer Pause zwischen Terminen kann eine verschobene Zeit wieder neben die anderen Zeiten derselben Bestellung gelegt werden, auch davor oder dazwischen.</li>
+<li class=""><strong>Pause nach einem abgeschlossenen Termin.</strong> Sie bleibt bestehen, wenn die nächste Zeit derselben Bestellung storniert oder verschoben wird.</li>
+<li class=""><strong>Erinnerungen.</strong> Wenn du Erinnerungen einschaltest oder den Zeitpunkt änderst, gilt das jetzt auch für bereits gebuchte Termine.</li>
+<li class=""><strong>Erstattete Bestellungen.</strong> Wird eine erstattete Bestellung wieder aktiv, werden ihre Zeiten nicht mehr ohne Hinweis erneut gebucht. Du bekommst eine Bestellnotiz und eine E-Mail und entscheidest.</li>
+<li class=""><strong>Konflikte.</strong> Beim Stornieren oder Löschen einer Bestellung werden auch ihre als Konflikt markierten Termine geschlossen.</li>
+<li class=""><strong>Personenbezogene Daten.</strong> Das Löschwerkzeug nennt bevorstehende Termine, die gebucht bleiben. Eine in der Bestellung korrigierte Adresse gibt ihrem früheren Besitzer keinen Zugriff mehr auf den Termin.</li>
+<li class=""><strong>Blockierte Zeiten.</strong> Eine Zeit, die nach einer unterbrochenen Datenbankverbindung blockiert blieb, wird von selbst wieder frei.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="umstieg-von-141">Umstieg von 1.4.1<a href="https://maxhandmade.github.io/mhm-temzilo-docs/de/release-notes/mhm-temzilo-1-5-0#umstieg-von-141" class="hash-link" aria-label="Direkter Link zur Umstieg von 1.4.1" title="Direkter Link zur Umstieg von 1.4.1" translate="no">​</a></h2>
+<p>Aktualisiere wie gewohnt: Einstellungen, Produkte und Termine bleiben, wie sie sind.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[MHM Temzilo 1.4.0]]></title>
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/de/release-notes/mhm-temzilo-1-4-0</link>

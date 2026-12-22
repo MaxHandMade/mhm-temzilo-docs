@@ -2,11 +2,35 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://MaxHandMade.github.io/mhm-temzilo-docs/es/release-notes</id>
     <title>MHM Temzilo Documentation Blog</title>
-    <updated>2026-12-22T00:00:00.000Z</updated>
+    <updated>2026-12-23T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://MaxHandMade.github.io/mhm-temzilo-docs/es/release-notes"/>
     <subtitle>MHM Temzilo Documentation Blog</subtitle>
     <icon>https://MaxHandMade.github.io/mhm-temzilo-docs/es/img/favicon.png</icon>
+    <entry>
+        <title type="html"><![CDATA[MHM Temzilo 1.5.0]]></title>
+        <id>https://MaxHandMade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-5-0</id>
+        <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-5-0"/>
+        <updated>2026-12-23T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Consulta tus citas en tu propia aplicación de calendario, y correcciones para horas movidas, recordatorios y pedidos reembolsados.]]></summary>
+        <content type="html"><![CDATA[<p>MHM Temzilo 1.5.0 lleva tus citas a tu propia aplicación de calendario. No hay cambios en la base de datos.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="novedades">Novedades<a href="https://maxhandmade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-5-0#novedades" class="hash-link" aria-label="Enlace directo al Novedades" title="Enlace directo al Novedades" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Suscripción al calendario.</strong> Actívala en <strong>Temzilo → Ajustes</strong> y añade la dirección secreta a Google Calendar, Thunderbird u otra aplicación de calendario. Las citas confirmadas aparecen allí y las canceladas se eliminan. Desactivada por defecto. Consulta <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/es/docs/configuration/calendar-subscription">Suscripción al calendario</a>.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="correcciones">Correcciones<a href="https://maxhandmade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-5-0#correcciones" class="hash-link" aria-label="Enlace directo al Correcciones" title="Enlace directo al Correcciones" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Devolver una hora a su sitio.</strong> Con un descanso entre citas, una hora que se había movido puede volver junto a las demás del mismo pedido, también delante o en medio.</li>
+<li class=""><strong>Descanso tras una cita terminada.</strong> Se mantiene cuando la siguiente hora del mismo pedido se cancela o se mueve.</li>
+<li class=""><strong>Recordatorios.</strong> Activar los recordatorios o cambiar su hora ahora también se aplica a las citas ya reservadas.</li>
+<li class=""><strong>Pedidos reembolsados.</strong> Cuando un pedido reembolsado vuelve a estar activo, sus horas ya no se reservan de nuevo sin avisarte. Recibes una nota en el pedido y un correo, y decides tú.</li>
+<li class=""><strong>Conflictos.</strong> Cancelar o borrar un pedido también cierra sus citas marcadas como conflicto.</li>
+<li class=""><strong>Datos personales.</strong> La herramienta de borrado indica las próximas citas que siguen reservadas. Una dirección corregida en el pedido ya no da a su antiguo dueño acceso a la cita.</li>
+<li class=""><strong>Horas bloqueadas.</strong> Una hora que quedó bloqueada tras una conexión interrumpida con la base de datos se libera sola.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="si-vienes-de-141">Si vienes de 1.4.1<a href="https://maxhandmade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-5-0#si-vienes-de-141" class="hash-link" aria-label="Enlace directo al Si vienes de 1.4.1" title="Enlace directo al Si vienes de 1.4.1" translate="no">​</a></h2>
+<p>Actualiza como siempre: tus ajustes, productos y citas se mantienen como están.</p>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[MHM Temzilo 1.4.0]]></title>
         <id>https://MaxHandMade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-4-0</id>

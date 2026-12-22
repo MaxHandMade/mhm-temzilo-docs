@@ -4,10 +4,34 @@
         <title>MHM Temzilo Documentation Blog</title>
         <link>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes</link>
         <description>MHM Temzilo Documentation Blog</description>
-        <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>pl</language>
+        <item>
+            <title><![CDATA[MHM Temzilo 1.5.0]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-5-0</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-5-0</guid>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Zobacz wizyty we własnej aplikacji kalendarza oraz poprawki dotyczące przeniesionych terminów, przypomnień i zwróconych zamówień.]]></description>
+            <content:encoded><![CDATA[<p>MHM Temzilo 1.5.0 przenosi wizyty do Twojej aplikacji kalendarza. Baza danych się nie zmienia.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="nowości">Nowości<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-5-0#nowo%C5%9Bci" class="hash-link" aria-label="Bezpośredni link do Nowości" title="Bezpośredni link do Nowości" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Subskrypcja kalendarza.</strong> Włącz ją w <strong>Temzilo → Ustawienia</strong> i dodaj tajny adres do Kalendarza Google, Thunderbirda lub innej aplikacji kalendarza. Potwierdzone wizyty pojawią się tam, a anulowane zostaną usunięte. Domyślnie wyłączona. Zobacz <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/pl/docs/configuration/calendar-subscription">Subskrypcja kalendarza</a>.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="naprawiono">Naprawiono<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-5-0#naprawiono" class="hash-link" aria-label="Bezpośredni link do Naprawiono" title="Bezpośredni link do Naprawiono" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Przywracanie terminu na miejsce.</strong> Przy ustawionej przerwie między wizytami przeniesiony termin może wrócić obok pozostałych terminów tego samego zamówienia, także przed nie lub między nie.</li>
+<li class=""><strong>Przerwa po zakończonej wizycie.</strong> Pozostaje, gdy następny termin tego samego zamówienia zostanie anulowany lub przeniesiony.</li>
+<li class=""><strong>Przypomnienia.</strong> Włączenie przypomnień lub zmiana ich czasu dotyczy teraz także już zarezerwowanych wizyt.</li>
+<li class=""><strong>Zwrócone zamówienia.</strong> Gdy zwrócone zamówienie staje się ponownie aktywne, jego terminy nie są już rezerwowane bez Twojej wiedzy. Dostajesz notatkę do zamówienia i e-mail, a decyzja należy do Ciebie.</li>
+<li class=""><strong>Konflikty.</strong> Anulowanie lub usunięcie zamówienia zamyka także jego wizyty oznaczone jako konflikt.</li>
+<li class=""><strong>Dane osobowe.</strong> Narzędzie do usuwania wskazuje nadchodzące wizyty, które pozostają zarezerwowane. Adres poprawiony w zamówieniu nie daje już dawnemu właścicielowi dostępu do wizyty.</li>
+<li class=""><strong>Zablokowane terminy.</strong> Termin, który pozostał zablokowany po przerwanym połączeniu z bazą danych, zwalnia się sam.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="aktualizacja-z-141">Aktualizacja z 1.4.1<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-5-0#aktualizacja-z-141" class="hash-link" aria-label="Bezpośredni link do Aktualizacja z 1.4.1" title="Bezpośredni link do Aktualizacja z 1.4.1" translate="no">​</a></h2>
+<p>Zaktualizuj jak zwykle: ustawienia, produkty i wizyty pozostają bez zmian.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[MHM Temzilo 1.4.0]]></title>
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-4-0</link>

@@ -4,10 +4,34 @@
         <title>MHM Temzilo Documentation Blog</title>
         <link>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes</link>
         <description>MHM Temzilo Documentation Blog</description>
-        <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>fr</language>
+        <item>
+            <title><![CDATA[MHM Temzilo 1.5.0]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-5-0</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-5-0</guid>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Consultez vos rendez-vous dans votre propre application de calendrier, et des corrections pour les créneaux déplacés, les rappels et les commandes remboursées.]]></description>
+            <content:encoded><![CDATA[<p>MHM Temzilo 1.5.0 amène vos rendez-vous dans votre propre application de calendrier. La base de données ne change pas.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="nouveau">Nouveau<a href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-5-0#nouveau" class="hash-link" aria-label="Lien direct vers Nouveau" title="Lien direct vers Nouveau" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Abonnement au calendrier.</strong> Activez-le dans <strong>Temzilo → Réglages</strong> et ajoutez l’adresse secrète à Google Agenda, Thunderbird ou une autre application de calendrier. Les rendez-vous confirmés y apparaissent, les rendez-vous annulés en sont retirés. Désactivé par défaut. Voir <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/docs/configuration/calendar-subscription">Abonnement au calendrier</a>.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="corrigé">Corrigé<a href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-5-0#corrig%C3%A9" class="hash-link" aria-label="Lien direct vers Corrigé" title="Lien direct vers Corrigé" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Remettre un créneau à sa place.</strong> Avec une pause entre les rendez-vous, un créneau déplacé peut revenir à côté des autres créneaux de la même commande, y compris avant ou entre eux.</li>
+<li class=""><strong>Pause après un rendez-vous terminé.</strong> Elle reste en place lorsque le créneau suivant de la même commande est annulé ou déplacé.</li>
+<li class=""><strong>Rappels.</strong> Activer les rappels ou changer leur délai s’applique désormais aussi aux rendez-vous déjà réservés.</li>
+<li class=""><strong>Commandes remboursées.</strong> Lorsqu’une commande remboursée redevient active, ses créneaux ne sont plus réservés à nouveau sans vous prévenir. Vous recevez une note de commande et un e-mail, et vous décidez.</li>
+<li class=""><strong>Conflits.</strong> Annuler ou supprimer une commande ferme aussi ses rendez-vous marqués en conflit.</li>
+<li class=""><strong>Données personnelles.</strong> L’outil d’effacement indique les rendez-vous à venir qui restent réservés. Une adresse corrigée dans la commande ne donne plus à son ancien propriétaire l’accès au rendez-vous.</li>
+<li class=""><strong>Créneaux bloqués.</strong> Un créneau resté bloqué après une connexion interrompue à la base de données se libère de lui-même.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="depuis-la-version-141">Depuis la version 1.4.1<a href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-5-0#depuis-la-version-141" class="hash-link" aria-label="Lien direct vers Depuis la version 1.4.1" title="Lien direct vers Depuis la version 1.4.1" translate="no">​</a></h2>
+<p>Mettez à jour comme d’habitude : vos réglages, produits et rendez-vous restent tels quels.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[MHM Temzilo 1.4.0]]></title>
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-4-0</link>

@@ -4,10 +4,34 @@
         <title>MHM Temzilo Documentation Blog</title>
         <link>https://MaxHandMade.github.io/mhm-temzilo-docs/it/release-notes</link>
         <description>MHM Temzilo Documentation Blog</description>
-        <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>it</language>
+        <item>
+            <title><![CDATA[MHM Temzilo 1.5.0]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/it/release-notes/mhm-temzilo-1-5-0</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/it/release-notes/mhm-temzilo-1-5-0</guid>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Vedi gli appuntamenti nella tua app calendario, e correzioni per orari spostati, promemoria e ordini rimborsati.]]></description>
+            <content:encoded><![CDATA[<p>MHM Temzilo 1.5.0 porta gli appuntamenti nella tua app calendario. Il database non cambia.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="novità">Novità<a href="https://maxhandmade.github.io/mhm-temzilo-docs/it/release-notes/mhm-temzilo-1-5-0#novit%C3%A0" class="hash-link" aria-label="Link diretto a Novità" title="Link diretto a Novità" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Abbonamento al calendario.</strong> Attivalo in <strong>Temzilo → Impostazioni</strong> e aggiungi l'indirizzo segreto a Google Calendar, Thunderbird o un'altra app di calendario. Gli appuntamenti confermati compaiono lì, quelli annullati vengono rimossi. Disattivato per impostazione predefinita. Vedi <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/it/docs/configuration/calendar-subscription">Abbonamento al calendario</a>.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="corretto">Corretto<a href="https://maxhandmade.github.io/mhm-temzilo-docs/it/release-notes/mhm-temzilo-1-5-0#corretto" class="hash-link" aria-label="Link diretto a Corretto" title="Link diretto a Corretto" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Riportare un orario al suo posto.</strong> Con una pausa tra gli appuntamenti, un orario spostato può tornare accanto agli altri dello stesso ordine, anche prima o in mezzo.</li>
+<li class=""><strong>Pausa dopo un appuntamento concluso.</strong> Resta quando l'orario successivo dello stesso ordine viene annullato o spostato.</li>
+<li class=""><strong>Promemoria.</strong> Attivare i promemoria o cambiarne l'orario ora vale anche per gli appuntamenti già prenotati.</li>
+<li class=""><strong>Ordini rimborsati.</strong> Quando un ordine rimborsato torna attivo, i suoi orari non vengono più prenotati di nuovo senza avvisarti. Ricevi una nota sull'ordine e un'email, e decidi tu.</li>
+<li class=""><strong>Conflitti.</strong> Annullare o eliminare un ordine chiude anche i suoi appuntamenti contrassegnati come conflitto.</li>
+<li class=""><strong>Dati personali.</strong> Lo strumento di cancellazione indica i prossimi appuntamenti che restano prenotati. Un indirizzo corretto nell'ordine non dà più al vecchio proprietario accesso all'appuntamento.</li>
+<li class=""><strong>Orari bloccati.</strong> Un orario rimasto bloccato dopo un'interruzione della connessione al database si libera da solo.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="se-arrivi-dalla-141">Se arrivi dalla 1.4.1<a href="https://maxhandmade.github.io/mhm-temzilo-docs/it/release-notes/mhm-temzilo-1-5-0#se-arrivi-dalla-141" class="hash-link" aria-label="Link diretto a Se arrivi dalla 1.4.1" title="Link diretto a Se arrivi dalla 1.4.1" translate="no">​</a></h2>
+<p>Aggiorna come al solito: impostazioni, prodotti e appuntamenti restano come sono.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[MHM Temzilo 1.4.0]]></title>
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/it/release-notes/mhm-temzilo-1-4-0</link>

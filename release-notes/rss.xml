@@ -4,10 +4,34 @@
         <title>MHM Temzilo Documentation Blog</title>
         <link>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes</link>
         <description>MHM Temzilo Documentation Blog</description>
-        <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
+        <item>
+            <title><![CDATA[MHM Temzilo 1.5.0]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-5-0</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-5-0</guid>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[See your appointments in your own calendar app, and fixes for moved times, reminders and refunded orders.]]></description>
+            <content:encoded><![CDATA[<p>MHM Temzilo 1.5.0 brings your appointments to your own calendar app. There is no database change.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="new">New<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-5-0#new" class="hash-link" aria-label="Direct link to New" title="Direct link to New" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Calendar subscription.</strong> Turn it on in <strong>Temzilo → Settings</strong> and add the secret address to Google Calendar, Thunderbird or another calendar app. Confirmed appointments appear there, cancelled ones are removed. It is off by default. See <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/docs/configuration/calendar-subscription">Calendar subscription</a>.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="fixed">Fixed<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-5-0#fixed" class="hash-link" aria-label="Direct link to Fixed" title="Direct link to Fixed" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Moving a time back.</strong> With a break between appointments, a time that was moved away can be moved back next to the other times of the same order, also in front of them or between them.</li>
+<li class=""><strong>Break after a finished appointment.</strong> It stays when the next time of the same order is cancelled or moved.</li>
+<li class=""><strong>Reminders.</strong> Turning reminders on or changing the reminder time now also applies to appointments that are already booked.</li>
+<li class=""><strong>Refunded orders.</strong> When a refunded order becomes active again, its times are no longer booked again without telling you. You get an order note and an email, and decide.</li>
+<li class=""><strong>Conflicts.</strong> Cancelling or deleting an order also closes its appointments that are marked as conflict.</li>
+<li class=""><strong>Personal data.</strong> The erasure tool names the upcoming appointments that stay booked. An address that was corrected in the order no longer gives its old owner access to the appointment.</li>
+<li class=""><strong>Blocked times.</strong> A time that stayed blocked after an interrupted database connection becomes free by itself.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="coming-from-141">Coming from 1.4.1<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-5-0#coming-from-141" class="hash-link" aria-label="Direct link to Coming from 1.4.1" title="Direct link to Coming from 1.4.1" translate="no">​</a></h2>
+<p>Update as usual: your settings, products and appointments stay as they are.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[MHM Temzilo 1.4.0]]></title>
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-4-0</link>

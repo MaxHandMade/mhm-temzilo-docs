@@ -2,11 +2,35 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://MaxHandMade.github.io/mhm-temzilo-docs/nl/release-notes</id>
     <title>MHM Temzilo Documentation Blog</title>
-    <updated>2026-12-22T00:00:00.000Z</updated>
+    <updated>2026-12-23T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://MaxHandMade.github.io/mhm-temzilo-docs/nl/release-notes"/>
     <subtitle>MHM Temzilo Documentation Blog</subtitle>
     <icon>https://MaxHandMade.github.io/mhm-temzilo-docs/nl/img/favicon.png</icon>
+    <entry>
+        <title type="html"><![CDATA[MHM Temzilo 1.5.0]]></title>
+        <id>https://MaxHandMade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-5-0</id>
+        <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-5-0"/>
+        <updated>2026-12-23T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Bekijk je afspraken in je eigen agenda-app, plus oplossingen voor verplaatste tijden, herinneringen en terugbetaalde bestellingen.]]></summary>
+        <content type="html"><![CDATA[<p>MHM Temzilo 1.5.0 brengt je afspraken naar je eigen agenda-app. De database verandert niet.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="nieuw">Nieuw<a href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-5-0#nieuw" class="hash-link" aria-label="Direct link naar Nieuw" title="Direct link naar Nieuw" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Agenda-abonnement.</strong> Schakel het in via <strong>Temzilo → Instellingen</strong> en voeg het geheime adres toe aan Google Agenda, Thunderbird of een andere agenda-app. Bevestigde afspraken verschijnen daar, geannuleerde worden verwijderd. Standaard uit. Zie <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/docs/configuration/calendar-subscription">Agenda-abonnement</a>.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="opgelost">Opgelost<a href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-5-0#opgelost" class="hash-link" aria-label="Direct link naar Opgelost" title="Direct link naar Opgelost" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Een tijd terugzetten.</strong> Met een pauze tussen afspraken kan een verplaatste tijd weer naast de andere tijden van dezelfde bestelling komen, ook ervoor of ertussen.</li>
+<li class=""><strong>Pauze na een afgeronde afspraak.</strong> Die blijft staan als de volgende tijd van dezelfde bestelling wordt geannuleerd of verplaatst.</li>
+<li class=""><strong>Herinneringen.</strong> Herinneringen inschakelen of het tijdstip wijzigen geldt nu ook voor afspraken die al zijn geboekt.</li>
+<li class=""><strong>Terugbetaalde bestellingen.</strong> Als een terugbetaalde bestelling weer actief wordt, worden de tijden niet meer opnieuw geboekt zonder het je te laten weten. Je krijgt een bestelnotitie en een e-mail, en beslist zelf.</li>
+<li class=""><strong>Conflicten.</strong> Een bestelling annuleren of verwijderen sluit ook de afspraken die als conflict zijn gemarkeerd.</li>
+<li class=""><strong>Persoonsgegevens.</strong> De wistool noemt de komende afspraken die geboekt blijven. Een adres dat in de bestelling is gecorrigeerd, geeft de vroegere eigenaar geen toegang meer tot de afspraak.</li>
+<li class=""><strong>Geblokkeerde tijden.</strong> Een tijd die na een onderbroken databaseverbinding geblokkeerd bleef, komt vanzelf weer vrij.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="vanaf-141">Vanaf 1.4.1<a href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-5-0#vanaf-141" class="hash-link" aria-label="Direct link naar Vanaf 1.4.1" title="Direct link naar Vanaf 1.4.1" translate="no">​</a></h2>
+<p>Werk bij zoals altijd: je instellingen, producten en afspraken blijven zoals ze zijn.</p>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[MHM Temzilo 1.4.0]]></title>
         <id>https://MaxHandMade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-4-0</id>
