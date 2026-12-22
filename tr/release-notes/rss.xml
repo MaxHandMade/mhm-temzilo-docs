@@ -34,6 +34,27 @@
 <p>Her zamanki gibi güncelle: ayarların, ürünlerin ve randevuların olduğu gibi kalır.</p>]]></content:encoded>
         </item>
         <item>
+            <title><![CDATA[MHM Temzilo 1.4.1]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-4-1</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-4-1</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Randevular arası ara varken arka arkaya saatler alınabiliyor; iptal edilip sonradan ödenen sipariş randevusunu geri alıyor ya da mağazayı uyarıyor.]]></description>
+            <content:encoded><![CDATA[<p>MHM Temzilo 1.4.1 bir düzeltme sürümü. Veritabanında değişiklik yok.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="düzeltilenler">Düzeltilenler<a href="https://maxhandmade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-4-1#d%C3%BCzeltilenler" class="hash-link" aria-label="Düzeltilenler doğrudan bağlantı" title="Düzeltilenler doğrudan bağlantı" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Ara ve arka arkaya saatler.</strong> Ara, bir siparişteki arka arkaya saatlerin yalnız sonuncusundan sonra bırakılır. Daha önce ara ayarlıyken art arda iki saat birlikte alınamıyordu.</li>
+<li class=""><strong>İptal edilip sonradan ödenen sipariş.</strong> Saat hâlâ boşsa randevu geri alınır ve siparişe not düşer. Saat dolduysa mağazaya <strong>Randevu çakışması</strong> e-postası gider. Senin ya da müşterinin iptal ettiği randevu geri alınmaz, ama onun için para geldiği sana bildirilir.</li>
+<li class=""><strong>Düzeltilen müşteri bilgileri.</strong> Siparişte e-postayı, adı ya da telefonu düzelttiğinde e-postalar, takvim dosyaları, randevu ekranı ve CSV dosyası yeni bilgiyi kullanır. Gizlilik araçları randevuyu yeni adresten de bulur.</li>
+<li class=""><strong>Kurulum sihirbazı ve indirimli fiyat.</strong> Sihirbaz normal fiyatı gösterir ve kaydeder; indirimli fiyat olduğu gibi kalır.</li>
+<li class=""><strong>Ortak ağdan gelen havaleler.</strong> Havale bekleyen 10 siparişe kadar aynı IP adresinden saat tutulabilir; bu sayı 2'ydi.</li>
+<li class=""><strong>Sipariş ödeme sayfası.</strong> Koşullar kabul edilmeden yapılan deneme artık saati tutmaz.</li>
+<li class=""><strong>Randevuya kapatılan ürünler.</strong> Mevcut randevuları ürünün kendi değiştirme ve iptal kurallarını korur.</li>
+<li class=""><strong>CSV dosyası.</strong> Bütün randevuları içerir; eskiden 10.000 satırda duruyordu.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="140dan-geçerken">1.4.0'dan geçerken<a href="https://maxhandmade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-4-1#140dan-ge%C3%A7erken" class="hash-link" aria-label="1.4.0'dan geçerken doğrudan bağlantı" title="1.4.0'dan geçerken doğrudan bağlantı" translate="no">​</a></h2>
+<p>Her zamanki gibi güncelle: ayarların, ürünlerin ve randevuların olduğu gibi kalır.</p>]]></content:encoded>
+        </item>
+        <item>
             <title><![CDATA[MHM Temzilo 1.3.1]]></title>
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-3-1</link>
             <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-3-1</guid>

@@ -34,6 +34,27 @@
 <p>Atualize como de costume: suas configurações, produtos e agendamentos continuam como estão.</p>]]></content:encoded>
         </item>
         <item>
+            <title><![CDATA[MHM Temzilo 1.4.1]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-4-1</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-4-1</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Horários seguidos funcionam mesmo com intervalo entre agendamentos, e um pedido cancelado e pago depois recupera o agendamento ou avisa a loja.]]></description>
+            <content:encoded><![CDATA[<p>O MHM Temzilo 1.4.1 é uma versão de correções. O banco de dados não muda.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="corrigido">Corrigido<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-4-1#corrigido" class="hash-link" aria-label="Link direto para Corrigido" title="Link direto para Corrigido" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Intervalo e horários seguidos.</strong> O intervalo é mantido uma única vez, depois do último dos horários seguidos de um pedido. Até agora, com um intervalo definido, não era possível reservar dois horários seguidos juntos.</li>
+<li class=""><strong>Pedido cancelado e pago depois.</strong> Se o horário ainda estiver livre, o agendamento é reservado de novo e o pedido recebe uma nota. Se estiver ocupado, a loja recebe o e-mail de conflito de reserva. Um agendamento cancelado por você ou pelo cliente não é reservado de novo, mas você é avisado de que chegou dinheiro por ele.</li>
+<li class=""><strong>Dados do cliente corrigidos.</strong> Quando você corrige o e-mail, o nome ou o telefone no pedido, os e-mails, os arquivos de calendário, a tela de agendamentos e o arquivo CSV usam os dados novos. As ferramentas de privacidade também encontram o agendamento pelo novo endereço.</li>
+<li class=""><strong>Assistente de configuração e preços promocionais.</strong> O assistente mostra e salva o preço normal; o preço promocional continua como está.</li>
+<li class=""><strong>Transferências de uma rede compartilhada.</strong> Até 10 pedidos aguardando transferência podem segurar horários a partir do mesmo endereço IP; antes eram 2.</li>
+<li class=""><strong>Página de pagamento do pedido.</strong> Uma tentativa sem aceitar os termos não segura mais o horário.</li>
+<li class=""><strong>Produtos que não aceitam mais agendamento.</strong> Os agendamentos existentes mantêm as regras de alteração e cancelamento do produto.</li>
+<li class=""><strong>Arquivo CSV.</strong> Inclui todos os agendamentos; antes parava em 10.000 linhas.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="vindo-da-140">Vindo da 1.4.0<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-4-1#vindo-da-140" class="hash-link" aria-label="Link direto para Vindo da 1.4.0" title="Link direto para Vindo da 1.4.0" translate="no">​</a></h2>
+<p>Atualize como de costume: suas configurações, produtos e agendamentos continuam como estão.</p>]]></content:encoded>
+        </item>
+        <item>
             <title><![CDATA[MHM Temzilo 1.3.1]]></title>
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-3-1</link>
             <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-3-1</guid>

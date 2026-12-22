@@ -33,6 +33,27 @@
 <p>Actualiza como siempre: tus ajustes, productos y citas se mantienen.</p>]]></content>
     </entry>
     <entry>
+        <title type="html"><![CDATA[MHM Temzilo 1.4.1]]></title>
+        <id>https://MaxHandMade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-4-1</id>
+        <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-4-1"/>
+        <updated>2026-12-22T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Las horas seguidas funcionan aunque haya margen entre citas, y un pedido cancelado que se paga después recupera su cita o avisa a la tienda.]]></summary>
+        <content type="html"><![CDATA[<p>MHM Temzilo 1.4.1 es una versión de correcciones. La base de datos no cambia.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="corregido">Corregido<a href="https://maxhandmade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-4-1#corregido" class="hash-link" aria-label="Enlace directo al Corregido" title="Enlace directo al Corregido" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Margen y horas seguidas.</strong> El margen se reserva una sola vez, después de la última de las horas seguidas de un pedido. Hasta ahora, con un margen configurado no se podían reservar dos horas seguidas.</li>
+<li class=""><strong>Pedido cancelado y pagado después.</strong> Si la hora sigue libre, la cita se reserva de nuevo y el pedido recibe una nota. Si está ocupada, la tienda recibe el correo de conflicto de reserva. Una cita que cancelasteis tú o el cliente no se reserva de nuevo, pero se te avisa de que ha llegado dinero por ella.</li>
+<li class=""><strong>Datos del cliente corregidos.</strong> Si corriges el correo, el nombre o el teléfono en el pedido, los correos, los archivos de calendario, la pantalla de citas y el archivo CSV usan los datos nuevos. Las herramientas de privacidad también encuentran la cita por la dirección nueva.</li>
+<li class=""><strong>Asistente de configuración y precios rebajados.</strong> El asistente muestra y guarda el precio normal; el precio rebajado se queda como está.</li>
+<li class=""><strong>Transferencias desde una red compartida.</strong> Hasta 10 pedidos a la espera de transferencia pueden retener horas desde la misma dirección IP; antes eran 2.</li>
+<li class=""><strong>Página de pago del pedido.</strong> Un intento sin aceptar las condiciones ya no retiene la hora.</li>
+<li class=""><strong>Productos que ya no admiten reservas.</strong> Sus citas existentes conservan las reglas de cambio y cancelación del producto.</li>
+<li class=""><strong>Archivo CSV.</strong> Incluye todas las citas; antes se detenía en 10 000 filas.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="desde-140">Desde 1.4.0<a href="https://maxhandmade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-4-1#desde-140" class="hash-link" aria-label="Enlace directo al Desde 1.4.0" title="Enlace directo al Desde 1.4.0" translate="no">​</a></h2>
+<p>Actualiza como siempre: tus ajustes, productos y citas se mantienen.</p>]]></content>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[MHM Temzilo 1.3.1]]></title>
         <id>https://MaxHandMade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-3-1</id>
         <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-3-1"/>

@@ -34,6 +34,27 @@
 <p>Update as usual: your settings, products and appointments stay as they are.</p>]]></content:encoded>
         </item>
         <item>
+            <title><![CDATA[MHM Temzilo 1.4.1]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-4-1</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-4-1</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Back-to-back times work with a break between appointments, and a cancelled order that is paid later gets its appointment back or a warning.]]></description>
+            <content:encoded><![CDATA[<p>MHM Temzilo 1.4.1 is a fix release. There is no database change.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="fixed">Fixed<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-4-1#fixed" class="hash-link" aria-label="Direct link to Fixed" title="Direct link to Fixed" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Break and back-to-back times.</strong> The break is kept once, after the last of the back-to-back times in one order. Until now, two times in a row could not be booked together when a break was set.</li>
+<li class=""><strong>Cancelled order, paid later.</strong> If the time is still free, the appointment is booked again and the order gets a note. If the time is taken, the shop gets the <strong>Booking conflict</strong> email. An appointment that you or the customer cancelled is not booked again, but you are told that money arrived for it.</li>
+<li class=""><strong>Corrected customer details.</strong> When you correct the email address, name or phone in the order, emails, calendar files, the appointments screen and the CSV file use the new details. The privacy tools also find the appointment by the new address.</li>
+<li class=""><strong>Setup wizard and sale prices.</strong> The wizard shows and saves the regular price; the sale price stays as it is.</li>
+<li class=""><strong>Bank transfers from a shared network.</strong> Up to 10 orders waiting for a transfer can hold times from one IP address; it was 2.</li>
+<li class=""><strong>Order payment page.</strong> An attempt without accepting the terms no longer holds the time.</li>
+<li class=""><strong>Products no longer offered for booking.</strong> Their existing appointments keep the product's own change and cancel rules.</li>
+<li class=""><strong>CSV file.</strong> It includes every appointment; it used to stop at 10,000 rows.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="coming-from-140">Coming from 1.4.0<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-4-1#coming-from-140" class="hash-link" aria-label="Direct link to Coming from 1.4.0" title="Direct link to Coming from 1.4.0" translate="no">​</a></h2>
+<p>Update as usual: your settings, products and appointments stay as they are.</p>]]></content:encoded>
+        </item>
+        <item>
             <title><![CDATA[MHM Temzilo 1.3.1]]></title>
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-3-1</link>
             <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-3-1</guid>
