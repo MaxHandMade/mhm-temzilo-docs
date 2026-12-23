@@ -4,10 +4,27 @@
         <title>MHM Temzilo Documentation Blog</title>
         <link>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes</link>
         <description>MHM Temzilo Documentation Blog</description>
-        <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 12:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
+        <item>
+            <title><![CDATA[MHM Temzilo 1.5.1]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-5-1</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-5-1</guid>
+            <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[Fixes for the calendar subscription and for refunded orders that become active again.]]></description>
+            <content:encoded><![CDATA[<p>MHM Temzilo 1.5.1 is a small fix release for the calendar subscription and refunded orders. There is no database change.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="fixed">Fixed<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-5-1#fixed" class="hash-link" aria-label="Direct link to Fixed" title="Direct link to Fixed" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>A new address every time.</strong> Turning the calendar subscription on always creates a new secret address. The address from before you turned it off does not work again.</li>
+<li class=""><strong>Refunded orders.</strong> The appointment of a fully refunded order that becomes active again is shown as <strong>Refunded</strong> instead of <strong>Paid</strong>. When you set a new time for it, it takes the payment status of the order again.</li>
+<li class=""><strong>Saving the address.</strong> When the calendar address cannot be saved, the settings page says so. The page no longer keeps showing an old address while a new one is being created.</li>
+<li class=""><strong>Screen readers.</strong> They announce that the calendar address was copied.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="coming-from-150">Coming from 1.5.0<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-5-1#coming-from-150" class="hash-link" aria-label="Direct link to Coming from 1.5.0" title="Direct link to Coming from 1.5.0" translate="no">​</a></h2>
+<p>Update as usual. If you already use the calendar subscription, your address stays the same and you do not need to add it again.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[MHM Temzilo 1.5.0]]></title>
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-5-0</link>

@@ -4,10 +4,27 @@
         <title>MHM Temzilo Documentation Blog</title>
         <link>https://MaxHandMade.github.io/mhm-temzilo-docs/pt-BR/release-notes</link>
         <description>MHM Temzilo Documentation Blog</description>
-        <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 12:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>pt-BR</language>
+        <item>
+            <title><![CDATA[MHM Temzilo 1.5.1]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-5-1</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-5-1</guid>
+            <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[Correções para a assinatura do calendário e para pedidos reembolsados que voltam a ficar ativos.]]></description>
+            <content:encoded><![CDATA[<p>O MHM Temzilo 1.5.1 é uma pequena versão de correções para a assinatura do calendário e os pedidos reembolsados. Não há mudança no banco de dados.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="corrigido">Corrigido<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-5-1#corrigido" class="hash-link" aria-label="Link direto para Corrigido" title="Link direto para Corrigido" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Um novo endereço a cada vez.</strong> Ativar a assinatura do calendário sempre cria um novo endereço secreto. O endereço de antes da desativação não volta a funcionar.</li>
+<li class=""><strong>Pedidos reembolsados.</strong> Quando um pedido totalmente reembolsado volta a ficar ativo, o agendamento dele aparece como <strong>Reembolsado</strong> em vez de <strong>Pago</strong>. Quando você define um novo horário, ele volta a seguir o status de pagamento do pedido.</li>
+<li class=""><strong>Salvar o endereço.</strong> Se o endereço do calendário não puder ser salvo, a página de configurações avisa. A página não continua mais mostrando um endereço antigo enquanto um novo é criado.</li>
+<li class=""><strong>Leitores de tela.</strong> Eles anunciam que o endereço do calendário foi copiado.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="vindo-da-150">Vindo da 1.5.0<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-5-1#vindo-da-150" class="hash-link" aria-label="Link direto para Vindo da 1.5.0" title="Link direto para Vindo da 1.5.0" translate="no">​</a></h2>
+<p>Atualize como sempre. Se você já usa a assinatura do calendário, seu endereço continua o mesmo e não é preciso adicioná-lo de novo.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[MHM Temzilo 1.5.0]]></title>
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-5-0</link>

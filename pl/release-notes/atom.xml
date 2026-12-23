@@ -2,11 +2,28 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes</id>
     <title>MHM Temzilo Documentation Blog</title>
-    <updated>2026-12-23T00:00:00.000Z</updated>
+    <updated>2026-12-23T12:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes"/>
     <subtitle>MHM Temzilo Documentation Blog</subtitle>
     <icon>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/img/favicon.png</icon>
+    <entry>
+        <title type="html"><![CDATA[MHM Temzilo 1.5.1]]></title>
+        <id>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-5-1</id>
+        <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-5-1"/>
+        <updated>2026-12-23T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Poprawki subskrypcji kalendarza i zwróconych zamówień, które stają się ponownie aktywne.]]></summary>
+        <content type="html"><![CDATA[<p>MHM Temzilo 1.5.1 to niewielkie wydanie z poprawkami subskrypcji kalendarza i zwróconych zamówień. Baza danych się nie zmienia.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="naprawiono">Naprawiono<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-5-1#naprawiono" class="hash-link" aria-label="Bezpośredni link do Naprawiono" title="Bezpośredni link do Naprawiono" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Za każdym razem nowy adres.</strong> Włączenie subskrypcji kalendarza zawsze tworzy nowy tajny adres. Adres sprzed wyłączenia nie zacznie znowu działać.</li>
+<li class=""><strong>Zwrócone zamówienia.</strong> Gdy w całości zwrócone zamówienie staje się ponownie aktywne, jego wizyta jest oznaczona jako <strong>Zwrócono</strong>, a nie <strong>Zapłacono</strong>. Gdy ustawisz dla niej nowy termin, ponownie przejmie status płatności zamówienia.</li>
+<li class=""><strong>Zapisywanie adresu.</strong> Jeśli nie można zapisać adresu kalendarza, strona ustawień o tym informuje. Podczas tworzenia nowego adresu strona nie pokazuje już starego.</li>
+<li class=""><strong>Czytniki ekranu.</strong> Informują, że adres kalendarza został skopiowany.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="aktualizacja-z-150">Aktualizacja z 1.5.0<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-5-1#aktualizacja-z-150" class="hash-link" aria-label="Bezpośredni link do Aktualizacja z 1.5.0" title="Bezpośredni link do Aktualizacja z 1.5.0" translate="no">​</a></h2>
+<p>Zaktualizuj jak zwykle. Jeśli korzystasz już z subskrypcji kalendarza, Twój adres pozostaje bez zmian i nie trzeba go dodawać ponownie.</p>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[MHM Temzilo 1.5.0]]></title>
         <id>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-5-0</id>

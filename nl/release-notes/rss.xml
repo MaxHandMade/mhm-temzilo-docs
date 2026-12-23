@@ -4,10 +4,27 @@
         <title>MHM Temzilo Documentation Blog</title>
         <link>https://MaxHandMade.github.io/mhm-temzilo-docs/nl/release-notes</link>
         <description>MHM Temzilo Documentation Blog</description>
-        <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 12:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>nl</language>
+        <item>
+            <title><![CDATA[MHM Temzilo 1.5.1]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-5-1</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-5-1</guid>
+            <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[Oplossingen voor het agenda-abonnement en voor terugbetaalde bestellingen die weer actief worden.]]></description>
+            <content:encoded><![CDATA[<p>MHM Temzilo 1.5.1 is een kleine versie met oplossingen voor het agenda-abonnement en terugbetaalde bestellingen. De database verandert niet.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="opgelost">Opgelost<a href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-5-1#opgelost" class="hash-link" aria-label="Direct link naar Opgelost" title="Direct link naar Opgelost" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Elke keer een nieuw adres.</strong> Het agenda-abonnement inschakelen maakt altijd een nieuw geheim adres. Het adres van vóór het uitschakelen werkt niet opnieuw.</li>
+<li class=""><strong>Terugbetaalde bestellingen.</strong> Als een volledig terugbetaalde bestelling weer actief wordt, staat de afspraak op <strong>Terugbetaald</strong> in plaats van <strong>Betaald</strong>. Geef je de afspraak een nieuwe tijd, dan neemt die de betaalstatus van de bestelling weer over.</li>
+<li class=""><strong>Het adres opslaan.</strong> Als het agenda-adres niet kan worden opgeslagen, meldt de instellingenpagina dat. De pagina blijft geen oud adres meer tonen terwijl er een nieuw wordt gemaakt.</li>
+<li class=""><strong>Schermlezers.</strong> Ze melden dat het agenda-adres is gekopieerd.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="vanaf-150">Vanaf 1.5.0<a href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-5-1#vanaf-150" class="hash-link" aria-label="Direct link naar Vanaf 1.5.0" title="Direct link naar Vanaf 1.5.0" translate="no">​</a></h2>
+<p>Werk bij zoals altijd. Gebruik je het agenda-abonnement al, dan blijft je adres hetzelfde en hoef je het niet opnieuw toe te voegen.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[MHM Temzilo 1.5.0]]></title>
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-5-0</link>

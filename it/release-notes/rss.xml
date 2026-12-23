@@ -4,10 +4,27 @@
         <title>MHM Temzilo Documentation Blog</title>
         <link>https://MaxHandMade.github.io/mhm-temzilo-docs/it/release-notes</link>
         <description>MHM Temzilo Documentation Blog</description>
-        <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 12:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>it</language>
+        <item>
+            <title><![CDATA[MHM Temzilo 1.5.1]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/it/release-notes/mhm-temzilo-1-5-1</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/it/release-notes/mhm-temzilo-1-5-1</guid>
+            <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[Correzioni per l'abbonamento al calendario e per gli ordini rimborsati che tornano attivi.]]></description>
+            <content:encoded><![CDATA[<p>MHM Temzilo 1.5.1 è una piccola versione correttiva per l'abbonamento al calendario e gli ordini rimborsati. Il database non cambia.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="corretto">Corretto<a href="https://maxhandmade.github.io/mhm-temzilo-docs/it/release-notes/mhm-temzilo-1-5-1#corretto" class="hash-link" aria-label="Link diretto a Corretto" title="Link diretto a Corretto" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Un nuovo indirizzo ogni volta.</strong> Attivare l'abbonamento al calendario crea sempre un nuovo indirizzo segreto. L'indirizzo precedente alla disattivazione non funziona più.</li>
+<li class=""><strong>Ordini rimborsati.</strong> Quando un ordine rimborsato per intero torna attivo, il suo appuntamento viene mostrato come <strong>Rimborsato</strong> invece di <strong>Pagato</strong>. Quando imposti un nuovo orario, riprende lo stato di pagamento dell'ordine.</li>
+<li class=""><strong>Salvataggio dell'indirizzo.</strong> Se l'indirizzo del calendario non può essere salvato, la pagina delle impostazioni lo segnala. La pagina non continua più a mostrare un vecchio indirizzo mentre ne viene creato uno nuovo.</li>
+<li class=""><strong>Lettori di schermo.</strong> Annunciano che l'indirizzo del calendario è stato copiato.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="se-arrivi-dalla-150">Se arrivi dalla 1.5.0<a href="https://maxhandmade.github.io/mhm-temzilo-docs/it/release-notes/mhm-temzilo-1-5-1#se-arrivi-dalla-150" class="hash-link" aria-label="Link diretto a Se arrivi dalla 1.5.0" title="Link diretto a Se arrivi dalla 1.5.0" translate="no">​</a></h2>
+<p>Aggiorna come al solito. Se usi già l'abbonamento al calendario, il tuo indirizzo resta lo stesso e non devi aggiungerlo di nuovo.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[MHM Temzilo 1.5.0]]></title>
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/it/release-notes/mhm-temzilo-1-5-0</link>

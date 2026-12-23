@@ -2,11 +2,28 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://MaxHandMade.github.io/mhm-temzilo-docs/es/release-notes</id>
     <title>MHM Temzilo Documentation Blog</title>
-    <updated>2026-12-23T00:00:00.000Z</updated>
+    <updated>2026-12-23T12:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://MaxHandMade.github.io/mhm-temzilo-docs/es/release-notes"/>
     <subtitle>MHM Temzilo Documentation Blog</subtitle>
     <icon>https://MaxHandMade.github.io/mhm-temzilo-docs/es/img/favicon.png</icon>
+    <entry>
+        <title type="html"><![CDATA[MHM Temzilo 1.5.1]]></title>
+        <id>https://MaxHandMade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-5-1</id>
+        <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-5-1"/>
+        <updated>2026-12-23T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Correcciones para la suscripción al calendario y para pedidos reembolsados que vuelven a estar activos.]]></summary>
+        <content type="html"><![CDATA[<p>MHM Temzilo 1.5.1 es una pequeña versión de correcciones para la suscripción al calendario y los pedidos reembolsados. No hay cambios en la base de datos.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="correcciones">Correcciones<a href="https://maxhandmade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-5-1#correcciones" class="hash-link" aria-label="Enlace directo al Correcciones" title="Enlace directo al Correcciones" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Una dirección nueva cada vez.</strong> Activar la suscripción al calendario siempre crea una dirección secreta nueva. La dirección anterior a la desactivación no vuelve a funcionar.</li>
+<li class=""><strong>Pedidos reembolsados.</strong> Cuando un pedido reembolsado por completo vuelve a estar activo, su cita se muestra como <strong>Reembolsado</strong> en lugar de <strong>Pagado</strong>. Al asignarle una hora nueva, vuelve a tomar el estado de pago del pedido.</li>
+<li class=""><strong>Guardar la dirección.</strong> Si la dirección del calendario no se puede guardar, la página de ajustes te lo indica. La página ya no sigue mostrando una dirección antigua mientras se crea una nueva.</li>
+<li class=""><strong>Lectores de pantalla.</strong> Anuncian que se ha copiado la dirección del calendario.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="si-vienes-de-150">Si vienes de 1.5.0<a href="https://maxhandmade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-5-1#si-vienes-de-150" class="hash-link" aria-label="Enlace directo al Si vienes de 1.5.0" title="Enlace directo al Si vienes de 1.5.0" translate="no">​</a></h2>
+<p>Actualiza como siempre. Si ya usas la suscripción al calendario, tu dirección no cambia y no tienes que añadirla de nuevo.</p>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[MHM Temzilo 1.5.0]]></title>
         <id>https://MaxHandMade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-5-0</id>

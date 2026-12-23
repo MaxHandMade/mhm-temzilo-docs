@@ -4,10 +4,27 @@
         <title>MHM Temzilo Documentation Blog</title>
         <link>https://MaxHandMade.github.io/mhm-temzilo-docs/de/release-notes</link>
         <description>MHM Temzilo Documentation Blog</description>
-        <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 12:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>de</language>
+        <item>
+            <title><![CDATA[MHM Temzilo 1.5.1]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/de/release-notes/mhm-temzilo-1-5-1</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/de/release-notes/mhm-temzilo-1-5-1</guid>
+            <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[Korrekturen für das Kalender-Abo und für erstattete Bestellungen, die wieder aktiv werden.]]></description>
+            <content:encoded><![CDATA[<p>MHM Temzilo 1.5.1 ist eine kleine Korrekturversion für das Kalender-Abo und erstattete Bestellungen. Es gibt keine Datenbankänderung.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="behoben">Behoben<a href="https://maxhandmade.github.io/mhm-temzilo-docs/de/release-notes/mhm-temzilo-1-5-1#behoben" class="hash-link" aria-label="Direkter Link zur Behoben" title="Direkter Link zur Behoben" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Jedes Mal eine neue Adresse.</strong> Beim Einschalten des Kalender-Abos wird immer eine neue geheime Adresse erstellt. Die Adresse von vor dem Ausschalten funktioniert nicht wieder.</li>
+<li class=""><strong>Erstattete Bestellungen.</strong> Wird eine vollständig erstattete Bestellung wieder aktiv, wird ihr Termin als <strong>Erstattet</strong> statt als <strong>Bezahlt</strong> angezeigt. Legst du eine neue Zeit dafür fest, übernimmt er wieder den Zahlungsstatus der Bestellung.</li>
+<li class=""><strong>Speichern der Adresse.</strong> Kann die Kalenderadresse nicht gespeichert werden, sagt dir das die Einstellungsseite. Während eine neue Adresse erstellt wird, bleibt dort keine alte Adresse mehr stehen.</li>
+<li class=""><strong>Screenreader.</strong> Sie melden, dass die Kalenderadresse kopiert wurde.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="umstieg-von-150">Umstieg von 1.5.0<a href="https://maxhandmade.github.io/mhm-temzilo-docs/de/release-notes/mhm-temzilo-1-5-1#umstieg-von-150" class="hash-link" aria-label="Direkter Link zur Umstieg von 1.5.0" title="Direkter Link zur Umstieg von 1.5.0" translate="no">​</a></h2>
+<p>Aktualisiere wie gewohnt. Wenn du das Kalender-Abo schon nutzt, bleibt deine Adresse gleich und du musst sie nicht neu hinzufügen.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[MHM Temzilo 1.5.0]]></title>
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/de/release-notes/mhm-temzilo-1-5-0</link>
