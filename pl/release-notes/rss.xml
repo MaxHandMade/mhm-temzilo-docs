@@ -4,10 +4,28 @@
         <title>MHM Temzilo Documentation Blog</title>
         <link>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes</link>
         <description>MHM Temzilo Documentation Blog</description>
-        <lastBuildDate>Wed, 23 Dec 2026 12:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 12:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>pl</language>
+        <item>
+            <title><![CDATA[MHM Temzilo 1.5.2]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-5-2</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-5-2</guid>
+            <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[Poprawki zamówień ze statusem Zwrócono, niezapisanych ustawień i wizyt oznaczonych jako konflikt.]]></description>
+            <content:encoded><![CDATA[<p>MHM Temzilo 1.5.2 to niewielkie wydanie z poprawkami zwróconych zamówień, zapisywania ustawień i konfliktów. Baza danych się nie zmienia.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="naprawiono">Naprawiono<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-5-2#naprawiono" class="hash-link" aria-label="Bezpośredni link do Naprawiono" title="Bezpośredni link do Naprawiono" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Zamówienia ze statusem Zwrócono.</strong> Gdy nie ma już nic do zwrotu (zamówienie bezpłatne lub zwrócone wcześniej), wizyty są teraz także anulowane, a ich terminy się zwalniają.</li>
+<li class=""><strong>Zapisywanie ustawień.</strong> Jeśli nie można zapisać ustawień lub godzin pracy, strona o tym informuje. Dotąd mogła podawać, że zostały zapisane.</li>
+<li class=""><strong>Konflikty.</strong> Wizyta oznaczona jako <strong>Konflikt</strong> może odzyskać swój termin, jeśli jest wolny.</li>
+<li class=""><strong>Status płatności.</strong> Bezpłatne zamówienie, które staje się ponownie aktywne, pokazuje <strong>Bezpłatne</strong>, a nie <strong>Zapłacono</strong>. Zwrócone zamówienie pokazuje <strong>Zwrócono</strong>, także gdy po zwrocie zwiększono jego kwotę.</li>
+<li class=""><strong>Adres kalendarza.</strong> Jeśli tworzenie nowego adresu zakończy się błędem, strona pokazuje adres, który teraz działa.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="aktualizacja-z-151">Aktualizacja z 1.5.1<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-5-2#aktualizacja-z-151" class="hash-link" aria-label="Bezpośredni link do Aktualizacja z 1.5.1" title="Bezpośredni link do Aktualizacja z 1.5.1" translate="no">​</a></h2>
+<p>Zaktualizuj jak zwykle. Jeśli przed aktualizacją ustawiono bezpłatne zamówienie na <strong>Zwrócono</strong>, jego wizyta może być nadal otwarta: sprawdź ją na liście wizyt i anuluj.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[MHM Temzilo 1.5.1]]></title>
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-5-1</link>

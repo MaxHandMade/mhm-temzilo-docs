@@ -4,10 +4,28 @@
         <title>MHM Temzilo Documentation Blog</title>
         <link>https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes</link>
         <description>MHM Temzilo Documentation Blog</description>
-        <lastBuildDate>Wed, 23 Dec 2026 12:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 12:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>tr</language>
+        <item>
+            <title><![CDATA[MHM Temzilo 1.5.2]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-5-2</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-5-2</guid>
+            <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[“İade edildi” yapılan siparişler, kaydedilemeyen ayarlar ve çakışma olarak işaretlenen randevular için düzeltmeler.]]></description>
+            <content:encoded><![CDATA[<p>MHM Temzilo 1.5.2, iade edilmiş siparişler, ayarların kaydedilmesi ve çakışmalar için küçük bir düzeltme sürümüdür. Veritabanı değişikliği yok.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="düzeltildi">Düzeltildi<a href="https://maxhandmade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-5-2#d%C3%BCzeltildi" class="hash-link" aria-label="Düzeltildi doğrudan bağlantı" title="Düzeltildi doğrudan bağlantı" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>“İade edildi” yapılan siparişler.</strong> İade edilecek tutar kalmadıysa (ücretsiz sipariş ya da daha önce iade edilmiş sipariş) randevular artık yine iptal olur, saatleri boşalır.</li>
+<li class=""><strong>Ayarların kaydedilmesi.</strong> Ayarlar ya da çalışma saatleri kaydedilemezse sayfa bunu söyler. Şimdiye kadar kaydedildi diyebiliyordu.</li>
+<li class=""><strong>Çakışmalar.</strong> <strong>Çakışma</strong> olarak işaretlenen randevu, kendi saati boşsa o saati geri alabilir.</li>
+<li class=""><strong>Ödeme durumu.</strong> Yeniden etkinleşen ücretsiz sipariş <strong>Ödendi</strong> değil <strong>Ücretsiz</strong> görünür. İade edilmiş sipariş, toplamı iadeden sonra artırılmış olsa da <strong>İade edildi</strong> görünür.</li>
+<li class=""><strong>Takvim adresi.</strong> Yeni adres oluşturma hatayla biterse sayfa şu an çalışan adresi gösterir.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="151den-geliyorsan">1.5.1'den geliyorsan<a href="https://maxhandmade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-5-2#151den-geliyorsan" class="hash-link" aria-label="1.5.1'den geliyorsan doğrudan bağlantı" title="1.5.1'den geliyorsan doğrudan bağlantı" translate="no">​</a></h2>
+<p>Her zamanki gibi güncelle. Güncellemeden önce ücretsiz bir siparişi <strong>İade edildi</strong> yaptıysan randevusu hâlâ açık olabilir: Randevular listesinden bak ve iptal et.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[MHM Temzilo 1.5.1]]></title>
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-5-1</link>

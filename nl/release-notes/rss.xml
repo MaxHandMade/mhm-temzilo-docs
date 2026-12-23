@@ -4,10 +4,28 @@
         <title>MHM Temzilo Documentation Blog</title>
         <link>https://MaxHandMade.github.io/mhm-temzilo-docs/nl/release-notes</link>
         <description>MHM Temzilo Documentation Blog</description>
-        <lastBuildDate>Wed, 23 Dec 2026 12:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 12:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>nl</language>
+        <item>
+            <title><![CDATA[MHM Temzilo 1.5.2]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-5-2</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-5-2</guid>
+            <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[Oplossingen voor bestellingen met de status Terugbetaald, voor instellingen die niet konden worden opgeslagen en voor afspraken met een conflict.]]></description>
+            <content:encoded><![CDATA[<p>MHM Temzilo 1.5.2 is een kleine versie met oplossingen voor terugbetaalde bestellingen, het opslaan van instellingen en conflicten. De database verandert niet.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="opgelost">Opgelost<a href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-5-2#opgelost" class="hash-link" aria-label="Direct link naar Opgelost" title="Direct link naar Opgelost" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Bestellingen op Terugbetaald.</strong> Als er niets meer terug te betalen is (een gratis bestelling of een die al eerder is terugbetaald), worden de afspraken nu ook geannuleerd en komen hun tijden vrij.</li>
+<li class=""><strong>Instellingen opslaan.</strong> Als de instellingen of de werktijden niet kunnen worden opgeslagen, meldt de pagina dat. Tot nu toe kon er staan dat ze waren opgeslagen.</li>
+<li class=""><strong>Conflicten.</strong> Een afspraak met de status <strong>Conflict</strong> kan zijn eigen tijd terugkrijgen als die vrij is.</li>
+<li class=""><strong>Betaalstatus.</strong> Een gratis bestelling die weer actief wordt, toont <strong>Gratis</strong> en niet <strong>Betaald</strong>. Een terugbetaalde bestelling toont <strong>Terugbetaald</strong>, ook als het totaal na de terugbetaling is verhoogd.</li>
+<li class=""><strong>Agenda-adres.</strong> Als het maken van een nieuw adres met een fout eindigt, toont de pagina het adres dat nu werkt.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="vanaf-151">Vanaf 1.5.1<a href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-5-2#vanaf-151" class="hash-link" aria-label="Direct link naar Vanaf 1.5.1" title="Direct link naar Vanaf 1.5.1" translate="no">​</a></h2>
+<p>Werk bij zoals altijd. Heb je vóór de update een gratis bestelling op <strong>Terugbetaald</strong> gezet, dan kan de afspraak nog openstaan: controleer die in de lijst met afspraken en annuleer hem.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[MHM Temzilo 1.5.1]]></title>
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-5-1</link>

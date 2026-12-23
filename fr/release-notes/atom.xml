@@ -2,11 +2,29 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes</id>
     <title>MHM Temzilo Documentation Blog</title>
-    <updated>2026-12-23T12:00:00.000Z</updated>
+    <updated>2026-12-24T12:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes"/>
     <subtitle>MHM Temzilo Documentation Blog</subtitle>
     <icon>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/img/favicon.png</icon>
+    <entry>
+        <title type="html"><![CDATA[MHM Temzilo 1.5.2]]></title>
+        <id>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-5-2</id>
+        <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-5-2"/>
+        <updated>2026-12-24T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Des corrections pour les commandes passées à l’état Remboursé, pour les réglages non enregistrés et pour les rendez-vous en conflit.]]></summary>
+        <content type="html"><![CDATA[<p>MHM Temzilo 1.5.2 est une petite version de correction pour les commandes remboursées, l’enregistrement des réglages et les conflits. La base de données ne change pas.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="corrigé">Corrigé<a href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-5-2#corrig%C3%A9" class="hash-link" aria-label="Lien direct vers Corrigé" title="Lien direct vers Corrigé" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Commandes passées à Remboursé.</strong> Lorsqu’il ne reste rien à rembourser (commande gratuite ou déjà remboursée), les rendez-vous sont maintenant annulés eux aussi et leurs créneaux se libèrent.</li>
+<li class=""><strong>Enregistrement des réglages.</strong> Si les réglages ou les horaires de travail ne peuvent pas être enregistrés, la page l’indique. Jusqu’ici, elle pouvait annoncer qu’ils l’étaient.</li>
+<li class=""><strong>Conflits.</strong> Un rendez-vous marqué <strong>Conflit</strong> peut retrouver son propre créneau si celui-ci est libre.</li>
+<li class=""><strong>État de paiement.</strong> Une commande gratuite qui redevient active affiche <strong>Gratuit</strong> et non <strong>Payé</strong>. Une commande remboursée affiche <strong>Remboursé</strong>, même si son total a été augmenté après le remboursement.</li>
+<li class=""><strong>Adresse du calendrier.</strong> Si la création d’une nouvelle adresse se termine par une erreur, la page affiche l’adresse qui fonctionne maintenant.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="depuis-la-version-151">Depuis la version 1.5.1<a href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-5-2#depuis-la-version-151" class="hash-link" aria-label="Lien direct vers Depuis la version 1.5.1" title="Lien direct vers Depuis la version 1.5.1" translate="no">​</a></h2>
+<p>Mettez à jour comme d’habitude. Si vous avez passé une commande gratuite à <strong>Remboursé</strong> avant la mise à jour, son rendez-vous est peut-être encore ouvert : vérifiez-le dans la liste des rendez-vous et annulez-le.</p>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[MHM Temzilo 1.5.1]]></title>
         <id>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-5-1</id>

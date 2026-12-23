@@ -2,11 +2,29 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes</id>
     <title>MHM Temzilo Documentation Blog</title>
-    <updated>2026-12-23T12:00:00.000Z</updated>
+    <updated>2026-12-24T12:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes"/>
     <subtitle>MHM Temzilo Documentation Blog</subtitle>
     <icon>https://MaxHandMade.github.io/mhm-temzilo-docs/img/favicon.png</icon>
+    <entry>
+        <title type="html"><![CDATA[MHM Temzilo 1.5.2]]></title>
+        <id>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-5-2</id>
+        <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-5-2"/>
+        <updated>2026-12-24T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Fixes for orders set to Refunded, for settings that could not be saved, and for appointments marked as conflict.]]></summary>
+        <content type="html"><![CDATA[<p>MHM Temzilo 1.5.2 is a small fix release for refunded orders, saving settings and conflicts. There is no database change.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="fixed">Fixed<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-5-2#fixed" class="hash-link" aria-label="Direct link to Fixed" title="Direct link to Fixed" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Orders set to Refunded.</strong> When there is nothing left to refund (a free order, or an order that was refunded before), the appointments are now cancelled too and their times become free.</li>
+<li class=""><strong>Saving settings.</strong> When the settings or the working hours cannot be saved, the page says so. Until now it could say they were saved.</li>
+<li class=""><strong>Conflicts.</strong> An appointment marked as <strong>Conflict</strong> can get its own time back when that time is free.</li>
+<li class=""><strong>Payment status.</strong> A free order that becomes active again shows <strong>Free</strong>, not <strong>Paid</strong>. A refunded order shows <strong>Refunded</strong>, also when its total was raised after the refund.</li>
+<li class=""><strong>Calendar address.</strong> When creating a new address ends with an error, the page shows the address that works now.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="coming-from-151">Coming from 1.5.1<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-5-2#coming-from-151" class="hash-link" aria-label="Direct link to Coming from 1.5.1" title="Direct link to Coming from 1.5.1" translate="no">​</a></h2>
+<p>Update as usual. If you set a free order to <strong>Refunded</strong> before the update, its appointment may still be open: check it in the Appointments list and cancel it.</p>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[MHM Temzilo 1.5.1]]></title>
         <id>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-5-1</id>

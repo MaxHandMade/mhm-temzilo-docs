@@ -2,11 +2,29 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://MaxHandMade.github.io/mhm-temzilo-docs/de/release-notes</id>
     <title>MHM Temzilo Documentation Blog</title>
-    <updated>2026-12-23T12:00:00.000Z</updated>
+    <updated>2026-12-24T12:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://MaxHandMade.github.io/mhm-temzilo-docs/de/release-notes"/>
     <subtitle>MHM Temzilo Documentation Blog</subtitle>
     <icon>https://MaxHandMade.github.io/mhm-temzilo-docs/de/img/favicon.png</icon>
+    <entry>
+        <title type="html"><![CDATA[MHM Temzilo 1.5.2]]></title>
+        <id>https://MaxHandMade.github.io/mhm-temzilo-docs/de/release-notes/mhm-temzilo-1-5-2</id>
+        <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/de/release-notes/mhm-temzilo-1-5-2"/>
+        <updated>2026-12-24T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Korrekturen für Bestellungen mit dem Status Erstattet, für nicht gespeicherte Einstellungen und für Termine mit Konflikt.]]></summary>
+        <content type="html"><![CDATA[<p>MHM Temzilo 1.5.2 ist eine kleine Korrekturversion für erstattete Bestellungen, das Speichern der Einstellungen und Konflikte. Es gibt keine Datenbankänderung.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="behoben">Behoben<a href="https://maxhandmade.github.io/mhm-temzilo-docs/de/release-notes/mhm-temzilo-1-5-2#behoben" class="hash-link" aria-label="Direkter Link zur Behoben" title="Direkter Link zur Behoben" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Bestellungen auf Erstattet.</strong> Gibt es nichts mehr zu erstatten (kostenlose oder schon früher erstattete Bestellung), werden die Termine jetzt ebenfalls storniert und ihre Zeiten wieder frei.</li>
+<li class=""><strong>Einstellungen speichern.</strong> Können die Einstellungen oder die Arbeitszeiten nicht gespeichert werden, sagt dir das die Seite. Bisher konnte dort stehen, sie seien gespeichert.</li>
+<li class=""><strong>Konflikte.</strong> Ein Termin mit dem Status <strong>Konflikt</strong> kann seine eigene Zeit zurückbekommen, wenn sie frei ist.</li>
+<li class=""><strong>Zahlungsstatus.</strong> Eine kostenlose Bestellung, die wieder aktiv wird, zeigt <strong>Kostenlos</strong> statt <strong>Bezahlt</strong>. Eine erstattete Bestellung zeigt <strong>Erstattet</strong>, auch wenn ihr Betrag nach der Erstattung erhöht wurde.</li>
+<li class=""><strong>Kalenderadresse.</strong> Endet das Erstellen einer neuen Adresse mit einem Fehler, zeigt die Seite die Adresse, die jetzt funktioniert.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="umstieg-von-151">Umstieg von 1.5.1<a href="https://maxhandmade.github.io/mhm-temzilo-docs/de/release-notes/mhm-temzilo-1-5-2#umstieg-von-151" class="hash-link" aria-label="Direkter Link zur Umstieg von 1.5.1" title="Direkter Link zur Umstieg von 1.5.1" translate="no">​</a></h2>
+<p>Aktualisiere wie gewohnt. Hast du vor dem Update eine kostenlose Bestellung auf <strong>Erstattet</strong> gesetzt, kann ihr Termin noch offen sein: Prüfe ihn in der Terminliste und storniere ihn.</p>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[MHM Temzilo 1.5.1]]></title>
         <id>https://MaxHandMade.github.io/mhm-temzilo-docs/de/release-notes/mhm-temzilo-1-5-1</id>

@@ -4,10 +4,28 @@
         <title>MHM Temzilo Documentation Blog</title>
         <link>https://MaxHandMade.github.io/mhm-temzilo-docs/it/release-notes</link>
         <description>MHM Temzilo Documentation Blog</description>
-        <lastBuildDate>Wed, 23 Dec 2026 12:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 12:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>it</language>
+        <item>
+            <title><![CDATA[MHM Temzilo 1.5.2]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/it/release-notes/mhm-temzilo-1-5-2</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/it/release-notes/mhm-temzilo-1-5-2</guid>
+            <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[Correzioni per gli ordini impostati su Rimborsato, per le impostazioni non salvate e per gli appuntamenti in conflitto.]]></description>
+            <content:encoded><![CDATA[<p>MHM Temzilo 1.5.2 è una piccola versione correttiva per gli ordini rimborsati, il salvataggio delle impostazioni e i conflitti. Il database non cambia.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="corretto">Corretto<a href="https://maxhandmade.github.io/mhm-temzilo-docs/it/release-notes/mhm-temzilo-1-5-2#corretto" class="hash-link" aria-label="Link diretto a Corretto" title="Link diretto a Corretto" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Ordini impostati su Rimborsato.</strong> Quando non resta nulla da rimborsare (un ordine gratuito o già rimborsato in precedenza), ora vengono annullati anche gli appuntamenti e i loro orari tornano liberi.</li>
+<li class=""><strong>Salvataggio delle impostazioni.</strong> Se le impostazioni o gli orari di lavoro non possono essere salvati, la pagina lo segnala. Finora poteva dire che erano stati salvati.</li>
+<li class=""><strong>Conflitti.</strong> Un appuntamento segnato come <strong>Conflitto</strong> può riavere il proprio orario se è libero.</li>
+<li class=""><strong>Stato del pagamento.</strong> Un ordine gratuito che torna attivo mostra <strong>Gratuito</strong> e non <strong>Pagato</strong>. Un ordine rimborsato mostra <strong>Rimborsato</strong>, anche se il suo totale è stato aumentato dopo il rimborso.</li>
+<li class=""><strong>Indirizzo del calendario.</strong> Se la creazione di un nuovo indirizzo termina con un errore, la pagina mostra l'indirizzo che funziona ora.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="se-arrivi-dalla-151">Se arrivi dalla 1.5.1<a href="https://maxhandmade.github.io/mhm-temzilo-docs/it/release-notes/mhm-temzilo-1-5-2#se-arrivi-dalla-151" class="hash-link" aria-label="Link diretto a Se arrivi dalla 1.5.1" title="Link diretto a Se arrivi dalla 1.5.1" translate="no">​</a></h2>
+<p>Aggiorna come al solito. Se prima dell'aggiornamento hai impostato un ordine gratuito su <strong>Rimborsato</strong>, il suo appuntamento potrebbe essere ancora aperto: controllalo nell'elenco degli appuntamenti e annullalo.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[MHM Temzilo 1.5.1]]></title>
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/it/release-notes/mhm-temzilo-1-5-1</link>

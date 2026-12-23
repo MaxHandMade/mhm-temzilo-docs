@@ -4,10 +4,28 @@
         <title>MHM Temzilo Documentation Blog</title>
         <link>https://MaxHandMade.github.io/mhm-temzilo-docs/es/release-notes</link>
         <description>MHM Temzilo Documentation Blog</description>
-        <lastBuildDate>Wed, 23 Dec 2026 12:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 12:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>es</language>
+        <item>
+            <title><![CDATA[MHM Temzilo 1.5.2]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-5-2</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-5-2</guid>
+            <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[Correcciones para pedidos marcados como Reembolsado, para ajustes que no se podían guardar y para citas en conflicto.]]></description>
+            <content:encoded><![CDATA[<p>MHM Temzilo 1.5.2 es una pequeña versión de correcciones para los pedidos reembolsados, el guardado de los ajustes y los conflictos. No hay cambios en la base de datos.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="correcciones">Correcciones<a href="https://maxhandmade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-5-2#correcciones" class="hash-link" aria-label="Enlace directo al Correcciones" title="Enlace directo al Correcciones" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Pedidos marcados como Reembolsado.</strong> Cuando ya no queda nada que reembolsar (un pedido gratuito o uno que ya se reembolsó antes), ahora también se cancelan sus citas y sus horas quedan libres.</li>
+<li class=""><strong>Guardar los ajustes.</strong> Si los ajustes o el horario de trabajo no se pueden guardar, la página te lo indica. Hasta ahora podía decir que se habían guardado.</li>
+<li class=""><strong>Conflictos.</strong> Una cita marcada como <strong>Conflicto</strong> puede recuperar su propia hora si está libre.</li>
+<li class=""><strong>Estado de pago.</strong> Un pedido gratuito que vuelve a estar activo muestra <strong>Gratis</strong> en lugar de <strong>Pagado</strong>. Un pedido reembolsado muestra <strong>Reembolsado</strong>, también si su total se aumentó después del reembolso.</li>
+<li class=""><strong>Dirección del calendario.</strong> Si la creación de una dirección nueva termina con un error, la página muestra la dirección que funciona ahora.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="si-vienes-de-151">Si vienes de 1.5.1<a href="https://maxhandmade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-5-2#si-vienes-de-151" class="hash-link" aria-label="Enlace directo al Si vienes de 1.5.1" title="Enlace directo al Si vienes de 1.5.1" translate="no">​</a></h2>
+<p>Actualiza como siempre. Si antes de actualizar marcaste un pedido gratuito como <strong>Reembolsado</strong>, su cita puede seguir abierta: compruébala en la lista de citas y cancélala.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[MHM Temzilo 1.5.1]]></title>
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-5-1</link>
