@@ -1,9 +1,11 @@
 // Documentation screenshots for MHM Temzilo, taken from a local dev site running the documented version.
 //
-//   node scripts/shots/shots.mjs [--only <group>] [--locale en|tr]
+//   node scripts/shots/shots.mjs [--only <group>] [--locale en|tr] [--shots <name>[,<name>]]
 //
 // Groups: wizard, checklist, admin, checkout, capacity. Output: static/img/docs/<group>/<name>-<locale>.webp
-// (the capacity group writes into checkout/ and admin/).
+// (the capacity group writes into checkout/ and admin/). `--shots` writes only the named images of the group.
+// TEMZILO_IDS: the ids of the four demo services in the order counselling, consultation, lesson, dental (they change
+// each time the demo is seeded); PRODUCT and CAP_PRODUCT follow them.
 //
 // What it touches on the DEV site (every change is undone in `finally`, also on error):
 // - creates admin user `docs` (random password generated here, passed to wp-cli via env, never written) and deletes it;
@@ -17,7 +19,8 @@
 //   FORMATS, GATEWAY_TITLES); exact values restored;
 // - `admin`: open appointments (confirmed/held) keep the product and customer name they were booked with, so their
 //   `product_name` follows PRODUCT_NAMES and, in Turkish, the sample customer names become Turkish; closed-day notes
-//   follow NOTES per locale, stored appointment locations follow TEXT_TR; exact values restored;
+//   follow NOTES per locale, stored appointment locations follow TEXT_TR; exact values restored; the dental service gets
+//   own hours (Tuesday and Thursday) for the Working hours page, then its previous value back;
 // - `checkout`: places one guest bank-transfer order with fake `qa-` data for the "order received" shot, then cancels it;
 // - `capacity`: sets CAP_PRODUCT's capacity to CAP seats, places one guest bank-transfer order on it (so one time shows
 //   fewer seats left and the Appointments list shows the Booked column), takes the shots, cancels the order and restores
@@ -37,17 +40,21 @@ const SITE = process.env.TEMZILO_SITE || 'http://temzilo-dev.localhost';
 // The plugin checkout next to this one (public repo name); set TEMZILO_COMPOSE when your folder is named differently.
 const COMPOSE = process.env.TEMZILO_COMPOSE || join(ROOT, '..', 'mhm-temzilo', 'docker', 'docker-compose.yml');
 // Wizard steps 3/5, product tab and the checkout shots use PRODUCT: 45 min (store default 30), per slot, up to 3 times.
-const PRODUCT = process.env.TEMZILO_PRODUCT || '45';
+const IDS = (process.env.TEMZILO_IDS || '43,44,45,46').split(',').map((x) => x.trim());
+const PRODUCT = process.env.TEMZILO_PRODUCT || IDS[2];
 // Capacity shots: a single-time product that gets CAP seats for the run.
-const CAP_PRODUCT = process.env.TEMZILO_CAP_PRODUCT || '44';
+const CAP_PRODUCT = process.env.TEMZILO_CAP_PRODUCT || IDS[1];
 const CAP = 3;
 const HIDE = (process.env.TEMZILO_HIDE || '').split(',').map((x) => x.trim()).filter((x) => /^\d+$/.test(x));
 const LOCALES = { en: 'en_US', tr: 'tr_TR' };
 // Product names shown in screenshots, per locale (dev demo data is English). Originals are restored at the end.
+const byId = (names) => Object.fromEntries(IDS.map((id, i) => [id, names[i]]));
 const PRODUCT_NAMES = {
-  en: { 43: 'Counselling session (45 min)', 44: 'Consultation (60 min)', 45: 'Private lesson (45 min)', 46: 'Dental check-up (30 min)' },
-  tr: { 43: 'Danışmanlık seansı (45 dk)', 44: 'Görüşme (60 dk)', 45: 'Özel ders (45 dk)', 46: 'Diş kontrolü (30 dk)' },
+  en: byId(['Counselling session (45 min)', 'Consultation (60 min)', 'Private lesson (45 min)', 'Dental check-up (30 min)']),
+  tr: byId(['Danışmanlık seansı (45 dk)', 'Görüşme (60 dk)', 'Özel ders (45 dk)', 'Diş kontrolü (30 dk)']),
 };
+// One service with own hours, so that the Working hours page shows the list of such services.
+const OWN_HOURS = JSON.stringify([1, 3].reduce((week, day) => { week[day] = [{ from: '14:00', to: '19:00' }]; return week; }, Array.from({ length: 7 }, () => [])));
 // Demo free text (product location and policy, stored appointment locations) in Turkish on Turkish shots.
 const TEXT_TR = {
   'Sample Practice, 1 Example Street': 'Örnek Muayenehane, Örnek Sokak 1',
@@ -80,12 +87,14 @@ const NOTES = {
 };
 const noteFor = (note, loc) => {
   const bare = String(note).replace(/^\[demo\]\s*/, '');
-  return NOTES[loc][bare] || (loc === 'en' ? 'Day off' : 'İzin günü');
+  const key = Object.keys(NOTES.tr).find((k) => k === bare || NOTES.tr[k] === bare);
+  return NOTES[loc][key] || (loc === 'en' ? 'Day off' : 'İzin günü');
 };
 
 const args = process.argv.slice(2);
 const only = args.includes('--only') ? args[args.indexOf('--only') + 1] : null;
 const onlyLocale = args.includes('--locale') ? args[args.indexOf('--locale') + 1] : null;
+const onlyShots = args.includes('--shots') ? args[args.indexOf('--shots') + 1].split(',') : null;
 const want = (g) => !only || only === g;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -145,6 +154,7 @@ async function main() {
     let resOriginal = null;
     let excOriginal = null;
     const shot = async (group, name, locale, opts = {}) => {
+      if (onlyShots && !onlyShots.includes(name)) return;
       const dir = join(OUT, group);
       mkdirSync(dir, { recursive: true });
       const file = join(dir, `${name}-${locale}.webp`);
@@ -273,8 +283,13 @@ async function main() {
           || wp("db query \"SELECT id FROM wp_mhmappt_reservations WHERE status='confirmed' ORDER BY id DESC LIMIT 1\" --skip-column-names");
         await go(`/wp-admin/admin.php?page=mhmtemzilo-appointment&id=${rid}`);
         await shot('admin', 'appointment-detail', loc);
+        const ownBefore = getMeta(IDS[3], '_mhmappt_hours');
+        const restoreOwn = () => restoreMeta(IDS[3], '_mhmappt_hours', ownBefore);
+        undo.push(restoreOwn);
+        wp(`post meta update ${IDS[3]} _mhmappt_hours "$V"`, { V: OWN_HOURS });
         await go('/wp-admin/admin.php?page=mhmtemzilo-schedule');
         await shot('admin', 'working-hours', loc, { full: true });
+        restoreOwn();
         await go('/wp-admin/admin.php?page=mhmtemzilo-settings');
         await shot('admin', 'settings', loc, { full: true });
         await go(`/wp-admin/post.php?post=${PRODUCT}&action=edit#mhmtemzilo_product_data`, 1280, 900, 3000);
