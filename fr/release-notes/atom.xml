@@ -2,11 +2,39 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes</id>
     <title>MHM Temzilo Documentation Blog</title>
-    <updated>2026-12-24T12:00:00.000Z</updated>
+    <updated>2026-12-24T18:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes"/>
     <subtitle>MHM Temzilo Documentation Blog</subtitle>
     <icon>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/img/favicon.png</icon>
+    <entry>
+        <title type="html"><![CDATA[MHM Temzilo 1.6.0]]></title>
+        <id>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-6-0</id>
+        <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-6-0"/>
+        <updated>2026-12-24T18:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Un service peut désormais avoir ses propres horaires de travail. PHP 8.2 ou une version plus récente est requis.]]></summary>
+        <content type="html"><![CDATA[<p>Avec MHM Temzilo 1.6.0, un service peut avoir ses propres horaires de travail. L’extension exige désormais PHP 8.2 ou une version plus récente. La base de données ne change pas.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="nouveau">Nouveau<a href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-6-0#nouveau" class="hash-link" aria-label="Lien direct vers Nouveau" title="Lien direct vers Nouveau" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Horaires propres à chaque service.</strong> Dans l’onglet Temzilo du produit, un service peut utiliser les horaires de travail généraux ou sa propre semaine. Les jours de fermeture s’appliquent aussi à lui, les ouvertures supplémentaires non. Voir <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/docs/configuration/working-hours#service-hours">Services avec leurs propres horaires</a>.</li>
+<li class=""><strong>Liste et avertissement.</strong> La page Horaires de travail liste les services avec leurs propres horaires. Si de nouveaux horaires laissent des rendez-vous réservés en dehors, vous en êtes informé. Rien n’est annulé.</li>
+<li class=""><strong>Pour les développeurs.</strong> De nouveaux points permettent de raccorder d’autres extensions. Voir <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/docs/developers">Pour les développeurs</a>.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="modifié">Modifié<a href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-6-0#modifi%C3%A9" class="hash-link" aria-label="Lien direct vers Modifié" title="Lien direct vers Modifié" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>PHP 8.2 ou une version plus récente est requis.</strong> Les sites en PHP 8.1 voient la mise à jour mais ne peuvent pas l’installer ; ils restent en 1.5.2 tant que PHP n’est pas mis à jour.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="corrigé">Corrigé<a href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-6-0#corrig%C3%A9" class="hash-link" aria-label="Lien direct vers Corrigé" title="Lien direct vers Corrigé" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Changement d’heure.</strong> Le jour où l’on avance les horloges, les heures de l’intervalle sauté ne sont plus proposées comme des heures plus tardives ; aucune heure n’apparaît deux fois.</li>
+<li class=""><strong>Dernier jour réservable.</strong> Dans les fuseaux où le changement saute minuit (le Chili, par exemple), le dernier jour manquait autour de cette date.</li>
+<li class=""><strong>Saisie des heures.</strong> Une heure de fin commençant par 0, comme 09:00, ne devient plus 09:59.</li>
+<li class=""><strong>Premier jour libre.</strong> Si le prochain jour libre est plus loin, la rangée des jours, à la commande et lors du changement d’horaire, s’y déplace désormais. Avant, on ne voyait parfois que des jours fermés.</li>
+<li class=""><strong>Prix fixe et quantité supérieure à 1.</strong> Un tel panier ne pouvait pas être commandé. La quantité revient maintenant à 1 dès qu’un horaire est choisi, et la page du produit ne propose plus de quantité une fois le produit enregistré.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="depuis-la-version-152">Depuis la version 1.5.2<a href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-6-0#depuis-la-version-152" class="hash-link" aria-label="Lien direct vers Depuis la version 1.5.2" title="Lien direct vers Depuis la version 1.5.2" translate="no">​</a></h2>
+<p>Mettez à jour comme d’habitude. Si votre site utilise PHP 8.1, passez d’abord à PHP 8.2 ou plus récent. Vos services continuent d’utiliser les horaires de travail généraux tant que vous n’en décidez pas autrement.</p>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[MHM Temzilo 1.5.2]]></title>
         <id>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-5-2</id>

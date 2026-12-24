@@ -2,11 +2,39 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes</id>
     <title>MHM Temzilo Documentation Blog</title>
-    <updated>2026-12-24T12:00:00.000Z</updated>
+    <updated>2026-12-24T18:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes"/>
     <subtitle>MHM Temzilo Documentation Blog</subtitle>
     <icon>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/img/favicon.png</icon>
+    <entry>
+        <title type="html"><![CDATA[MHM Temzilo 1.6.0]]></title>
+        <id>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-6-0</id>
+        <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-6-0"/>
+        <updated>2026-12-24T18:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Usługa może teraz mieć własne godziny pracy. Wymagane jest PHP 8.2 lub nowsze.]]></summary>
+        <content type="html"><![CDATA[<p>W MHM Temzilo 1.6.0 usługa może mieć własne godziny pracy. Wtyczka wymaga teraz PHP 8.2 lub nowszego. Baza danych się nie zmienia.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="nowości">Nowości<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-6-0#nowo%C5%9Bci" class="hash-link" aria-label="Bezpośredni link do Nowości" title="Bezpośredni link do Nowości" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Własne godziny dla usługi.</strong> Na karcie Temzilo produktu usługa może korzystać z ogólnych godzin pracy albo z własnego tygodnia. Dni zamknięte obowiązują także ją, dodatkowy czas otwarcia nie. Zobacz <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/pl/docs/configuration/working-hours#service-hours">Usługi z własnymi godzinami</a>.</li>
+<li class=""><strong>Lista i ostrzeżenie.</strong> Strona Godziny pracy wymienia usługi z własnymi godzinami. Gdy nowe godziny zostawiają poza sobą zarezerwowane wizyty, dowiadujesz się o tym. Nic nie zostaje anulowane.</li>
+<li class=""><strong>Dla programistów.</strong> Są nowe sposoby łączenia innych wtyczek. Zobacz <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/pl/docs/developers">Dla programistów</a>.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="zmienione">Zmienione<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-6-0#zmienione" class="hash-link" aria-label="Bezpośredni link do Zmienione" title="Bezpośredni link do Zmienione" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Wymagane jest PHP 8.2 lub nowsze.</strong> Strony na PHP 8.1 widzą aktualizację, ale nie mogą jej zainstalować i zostają przy 1.5.2, dopóki PHP nie zostanie zaktualizowane.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="naprawiono">Naprawiono<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-6-0#naprawiono" class="hash-link" aria-label="Bezpośredni link do Naprawiono" title="Bezpośredni link do Naprawiono" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Zmiana czasu.</strong> W dniu przestawienia zegarów do przodu godziny z pominiętej godziny nie są już proponowane jako późniejsze, więc żadna nie pojawia się dwa razy.</li>
+<li class=""><strong>Ostatni dzień rezerwacji.</strong> W strefach, w których zmiana czasu pomija północ (na przykład w Chile), w okolicy tej daty brakowało ostatniego dnia.</li>
+<li class=""><strong>Wpisywanie godzin.</strong> Godzina końcowa zaczynająca się od 0, na przykład 09:00, nie zmienia się już w 09:59.</li>
+<li class=""><strong>Pierwszy wolny dzień.</strong> Jeśli najbliższy wolny dzień jest dalej, pasek dni przy zamówieniu i przy zmianie godziny teraz się do niego przesuwa. Wcześniej czasem widać było same zamknięte dni.</li>
+<li class=""><strong>Stała cena i ilość większa niż 1.</strong> Takiego koszyka nie dało się zamówić. Ilość wraca teraz do 1 po wybraniu godziny, a strona produktu po zapisaniu produktu nie proponuje już ilości.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="aktualizacja-z-152">Aktualizacja z 1.5.2<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-6-0#aktualizacja-z-152" class="hash-link" aria-label="Bezpośredni link do Aktualizacja z 1.5.2" title="Bezpośredni link do Aktualizacja z 1.5.2" translate="no">​</a></h2>
+<p>Zaktualizuj jak zwykle. Jeśli strona działa na PHP 8.1, najpierw przejdź na PHP 8.2 lub nowsze. Twoje usługi nadal korzystają z ogólnych godzin pracy, dopóki nie wybierzesz inaczej.</p>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[MHM Temzilo 1.5.2]]></title>
         <id>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-5-2</id>

@@ -4,10 +4,38 @@
         <title>MHM Temzilo Documentation Blog</title>
         <link>https://MaxHandMade.github.io/mhm-temzilo-docs/nl/release-notes</link>
         <description>MHM Temzilo Documentation Blog</description>
-        <lastBuildDate>Thu, 24 Dec 2026 12:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 18:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>nl</language>
+        <item>
+            <title><![CDATA[MHM Temzilo 1.6.0]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-6-0</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-6-0</guid>
+            <pubDate>Thu, 24 Dec 2026 18:00:00 GMT</pubDate>
+            <description><![CDATA[Een dienst kan nu eigen werktijden hebben. PHP 8.2 of nieuwer is vereist.]]></description>
+            <content:encoded><![CDATA[<p>Met MHM Temzilo 1.6.0 kan een dienst eigen werktijden hebben. De plugin vereist nu PHP 8.2 of nieuwer. De database verandert niet.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="nieuw">Nieuw<a href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-6-0#nieuw" class="hash-link" aria-label="Direct link naar Nieuw" title="Direct link naar Nieuw" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Eigen tijden per dienst.</strong> Op de tab Temzilo van het product kan een dienst de algemene werktijden of een eigen week gebruiken. Gesloten dagen gelden er ook voor, extra geopende tijden niet. Zie <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/docs/configuration/working-hours#service-hours">Diensten met eigen tijden</a>.</li>
+<li class=""><strong>Overzicht en waarschuwing.</strong> De pagina Werktijden toont de diensten met eigen tijden. Vallen geboekte afspraken buiten nieuwe tijden, dan krijg je dat te horen. Er wordt niets geannuleerd.</li>
+<li class=""><strong>Voor ontwikkelaars.</strong> Er zijn nieuwe manieren om andere plugins aan te sluiten. Zie <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/docs/developers">Voor ontwikkelaars</a>.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="gewijzigd">Gewijzigd<a href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-6-0#gewijzigd" class="hash-link" aria-label="Direct link naar Gewijzigd" title="Direct link naar Gewijzigd" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>PHP 8.2 of nieuwer is vereist.</strong> Sites met PHP 8.1 zien de update, maar kunnen hem niet installeren en blijven op 1.5.2 tot PHP is bijgewerkt.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="opgelost">Opgelost<a href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-6-0#opgelost" class="hash-link" aria-label="Direct link naar Opgelost" title="Direct link naar Opgelost" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Zomertijd.</strong> Op de dag dat de klok vooruitgaat, worden tijden uit het overgeslagen uur niet meer als latere tijden aangeboden; geen enkele tijd verschijnt twee keer.</li>
+<li class=""><strong>Laatste boekbare dag.</strong> In tijdzones waar de omschakeling middernacht overslaat (bijvoorbeeld Chili) ontbrak rond die datum de laatste dag.</li>
+<li class=""><strong>Tijden typen.</strong> Een eindtijd die met 0 begint, zoals 09:00, verandert niet meer in 09:59.</li>
+<li class=""><strong>Eerste vrije dag.</strong> Ligt de volgende vrije dag verder weg, dan schuift de rij met dagen bij het afrekenen en bij het wijzigen van de tijd er nu naartoe. Voorheen waren er soms alleen gesloten dagen te zien.</li>
+<li class=""><strong>Vaste prijs met aantal boven 1.</strong> Zo’n winkelwagen kon niet worden besteld. Het aantal gaat nu terug naar 1 zodra een tijd is gekozen, en de productpagina biedt na het opslaan van het product geen aantal meer aan.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="vanaf-152">Vanaf 1.5.2<a href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-6-0#vanaf-152" class="hash-link" aria-label="Direct link naar Vanaf 1.5.2" title="Direct link naar Vanaf 1.5.2" translate="no">​</a></h2>
+<p>Werk bij zoals altijd. Draait je site op PHP 8.1, ga dan eerst naar PHP 8.2 of nieuwer. Je diensten blijven de algemene werktijden gebruiken tot je iets anders kiest.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[MHM Temzilo 1.5.2]]></title>
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-5-2</link>

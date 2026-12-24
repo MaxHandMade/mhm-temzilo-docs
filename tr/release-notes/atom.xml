@@ -2,11 +2,39 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes</id>
     <title>MHM Temzilo Documentation Blog</title>
-    <updated>2026-12-24T12:00:00.000Z</updated>
+    <updated>2026-12-24T18:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes"/>
     <subtitle>MHM Temzilo Documentation Blog</subtitle>
     <icon>https://MaxHandMade.github.io/mhm-temzilo-docs/tr/img/favicon.png</icon>
+    <entry>
+        <title type="html"><![CDATA[MHM Temzilo 1.6.0]]></title>
+        <id>https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-6-0</id>
+        <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-6-0"/>
+        <updated>2026-12-24T18:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Bir hizmetin artık kendi çalışma saatleri olabilir. PHP 8.2 ya da üstü gerekir.]]></summary>
+        <content type="html"><![CDATA[<p>MHM Temzilo 1.6.0 ile bir hizmetin kendi çalışma saatleri olabilir. Eklenti artık PHP 8.2 ya da üstünü istiyor. Veritabanı değişikliği yok.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="yeni">Yeni<a href="https://maxhandmade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-6-0#yeni" class="hash-link" aria-label="Yeni doğrudan bağlantı" title="Yeni doğrudan bağlantı" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Hizmete özel saatler.</strong> Ürünün Temzilo sekmesinde bir hizmet genel çalışma saatlerini ya da kendi haftasını kullanabilir. Kapalı günler ona da uygulanır, ek açık zaman uygulanmaz. Bkz. <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/tr/docs/configuration/working-hours#service-hours">Kendi saatleri olan hizmetler</a>.</li>
+<li class=""><strong>Liste ve uyarı.</strong> Çalışma saatleri sayfası kendi saatleri olan hizmetleri listeler. Yeni saatler alınmış randevuları dışarıda bırakırsa sana söylenir. Hiçbiri iptal edilmez.</li>
+<li class=""><strong>Geliştiriciler için.</strong> Başka eklentileri bağlamanın yeni yolları var. Bkz. <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/tr/docs/developers">Geliştiriciler için</a>.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="değişti">Değişti<a href="https://maxhandmade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-6-0#de%C4%9Fi%C5%9Fti" class="hash-link" aria-label="Değişti doğrudan bağlantı" title="Değişti doğrudan bağlantı" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>PHP 8.2 ya da üstü gerekir.</strong> PHP 8.1 kullanan siteler güncellemeyi görür ama kuramaz; PHP güncellenene kadar 1.5.2'de kalır.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="düzeltildi">Düzeltildi<a href="https://maxhandmade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-6-0#d%C3%BCzeltildi" class="hash-link" aria-label="Düzeltildi doğrudan bağlantı" title="Düzeltildi doğrudan bağlantı" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Saat değişimi.</strong> Saatlerin ileri alındığı gün, atlanan saatteki zamanlar artık daha geç bir saat gibi sunulmaz; hiçbir saat iki kez görünmez.</li>
+<li class=""><strong>Alınabilir son gün.</strong> Saat değişiminin gece yarısını atladığı saat dilimlerinde (örneğin Şili) o tarih civarında son gün eksik kalıyordu.</li>
+<li class=""><strong>Saat yazma.</strong> 09:00 gibi 0 ile başlayan bir bitiş saati artık 09:59'a dönüşmüyor.</li>
+<li class=""><strong>İlk boş gün.</strong> Sıradaki boş gün daha ilerideyse, ödeme sayfasındaki ve "Saati değiştir"deki gün şeridi artık o güne gider. Önceden bazen yalnız kapalı günler görünüyordu.</li>
+<li class=""><strong>Sabit fiyat, adet 1'den fazla.</strong> Böyle bir sepet sipariş edilemiyordu. Saat seçilince adet artık 1'e döner; ürün kaydedildikten sonra ürün sayfası da adet sormaz.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="152den-geliyorsan">1.5.2'den geliyorsan<a href="https://maxhandmade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-6-0#152den-geliyorsan" class="hash-link" aria-label="1.5.2'den geliyorsan doğrudan bağlantı" title="1.5.2'den geliyorsan doğrudan bağlantı" translate="no">​</a></h2>
+<p>Her zamanki gibi güncelle. Siten PHP 8.1 kullanıyorsa önce PHP sürümünü 8.2 ya da üstüne çıkar. Sen değiştirmedikçe hizmetlerin genel çalışma saatlerini kullanmaya devam eder.</p>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[MHM Temzilo 1.5.2]]></title>
         <id>https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-5-2</id>

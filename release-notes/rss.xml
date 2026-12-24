@@ -4,10 +4,38 @@
         <title>MHM Temzilo Documentation Blog</title>
         <link>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes</link>
         <description>MHM Temzilo Documentation Blog</description>
-        <lastBuildDate>Thu, 24 Dec 2026 12:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 18:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
+        <item>
+            <title><![CDATA[MHM Temzilo 1.6.0]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-6-0</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-6-0</guid>
+            <pubDate>Thu, 24 Dec 2026 18:00:00 GMT</pubDate>
+            <description><![CDATA[A service can now have its own working hours. PHP 8.2 or newer is required.]]></description>
+            <content:encoded><![CDATA[<p>With MHM Temzilo 1.6.0 a service can have its own working hours. The plugin now needs PHP 8.2 or newer. There is no database change.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="new">New<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-6-0#new" class="hash-link" aria-label="Direct link to New" title="Direct link to New" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Own hours per service.</strong> On the product's Temzilo tab a service can use the general working hours or its own week. Closed days still apply to it, extra open time does not. See <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/docs/configuration/working-hours#service-hours">Services with their own hours</a>.</li>
+<li class=""><strong>Overview and warning.</strong> The Working hours page lists the services with their own hours. When new hours leave booked appointments outside them, you are told. Nothing is cancelled.</li>
+<li class=""><strong>For developers.</strong> There are new ways to connect other plugins. See <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/docs/developers">For developers</a>.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="changed">Changed<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-6-0#changed" class="hash-link" aria-label="Direct link to Changed" title="Direct link to Changed" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>PHP 8.2 or newer is required.</strong> Sites on PHP 8.1 see the update but cannot install it, and stay on 1.5.2 until PHP is updated.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="fixed">Fixed<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-6-0#fixed" class="hash-link" aria-label="Direct link to Fixed" title="Direct link to Fixed" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Clock change.</strong> On the day the clocks go forward, times in the skipped hour are no longer offered as later times, so no time appears twice.</li>
+<li class=""><strong>Last bookable day.</strong> In time zones where the clock change skips midnight (for example Chile), the last day was missing around that date.</li>
+<li class=""><strong>Typing hours.</strong> An end time that starts with 0, such as 09:00, no longer turns into 09:59.</li>
+<li class=""><strong>First free day.</strong> When the next free day is further ahead, the row of days at checkout and in "Change time" now moves to it. Before, only closed days could be in view.</li>
+<li class=""><strong>Fixed price, quantity above 1.</strong> Such a cart could not be ordered. The quantity now goes back to 1 when a time is chosen, and the product page no longer offers a quantity after you save the product.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="coming-from-152">Coming from 1.5.2<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-6-0#coming-from-152" class="hash-link" aria-label="Direct link to Coming from 1.5.2" title="Direct link to Coming from 1.5.2" translate="no">​</a></h2>
+<p>Update as usual. If your site runs PHP 8.1, first change the PHP version to 8.2 or newer. Your services keep using the general working hours until you choose otherwise.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[MHM Temzilo 1.5.2]]></title>
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-5-2</link>
