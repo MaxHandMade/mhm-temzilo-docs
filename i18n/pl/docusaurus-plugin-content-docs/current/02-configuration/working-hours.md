@@ -9,6 +9,8 @@ description: "Tygodniowe godziny, dni zamknięte i dodatkowe godziny oraz zasady
 Wszystko, co opisano na tej stronie, znajduje się w **Temzilo → Godziny pracy**. Zmiany obowiązują dla nowych rezerwacji od razu po kliknięciu **Zapisz
 zmiany**; istniejące wizyty nie są przenoszone.
 
+Jeden wyjątek: pojedyncza usługa może mieć własne godziny. Ustawiasz je przy produkcie, zobacz [Usługi z własnymi godzinami](#service-hours).
+
 ![Temzilo → Godziny pracy](/img/docs/admin/working-hours-en.webp)
 
 ## Harmonogram tygodniowy
@@ -18,6 +20,8 @@ między dwoma przedziałami to przerwa (na przykład przerwa obiadowa: 09:00–1
 
 Klienci mogą wybierać tylko terminy, które w całości mieszczą się w przedziale.
 
+To są **ogólne godziny pracy**. Każda usługa ich przestrzega, dopóki nie nadasz jej własnych.
+
 ## Dni zamknięte i dodatkowe godziny
 
 Użyj opcji **Dodaj czas zamknięcia lub dodatkowego otwarcia** dla jednej daty:
@@ -26,6 +30,33 @@ Użyj opcji **Dodaj czas zamknięcia lub dodatkowego otwarcia** dla jednej daty:
 - **Dodatkowy czas otwarcia** — otwarte w dniu lub w godzinach, w których zwykle nie pracujesz.
 
 Każdy wpis może zawierać krótką notatkę dla ciebie. Wpisy są wyświetlane na liście z odnośnikiem **Usuń**.
+
+Dni zamknięte obowiązują wszystkie usługi. Dodatkowy czas otwarcia nie dotyczy usług z własnymi godzinami.
+
+## Usługi z własnymi godzinami {#service-hours}
+
+Niektóre usługi odbywają się tylko w wybrane dni lub o wybranych porach. Takiej usłudze możesz nadać własne godziny tygodniowe:
+
+1. Otwórz produkt i przejdź do **Dane produktu → Temzilo**.
+2. W sekcji **Godziny pracy** wybierz **Własne godziny dla tej usługi**. Na początku są kopią twoich godzin ogólnych.
+3. Zmień dni i godziny. Co najmniej jeden dzień musi być otwarty.
+4. Zapisz produkt.
+
+Przy ustawieniu **Ogólne godziny pracy** (domyślnym) usługa nadal trzyma się tej strony.
+
+Dla usługi z własnymi godzinami:
+
+- Jej godziny **zastępują** harmonogram tygodniowy. Zmiana harmonogramu tygodniowego jej nie dotyczy.
+- Dni zamknięte nadal obowiązują. Dodatkowy czas otwarcia nie.
+- Poniższe zasady rezerwacji pozostają takie same.
+
+Wszystkie warianty produktu z wariantami mają te same godziny. Dwóch różnych usług nie można zarezerwować na tę samą chwilę, także gdy każda ma własne godziny.
+
+Gdy co najmniej jedna usługa ma własne godziny, **Temzilo → Godziny pracy** pokazuje listę **Usługi z własnymi godzinami** wraz z dniami otwarcia każdej z nich. Kliknij nazwę, aby otworzyć kartę Temzilo tego produktu.
+
+**Zarezerwowane wizyty poza nowymi godzinami.** Jeśli zapiszesz nowe godziny usługi i część jej zarezerwowanych wizyt już się w nich nie mieści, ostrzeżenie na stronie produktu poda, ile ich jest, i pokaże pierwsze terminy. Nic nie zostaje anulowane. Kliknij **Otwórz wizyty** i zdecyduj, co zrobić z każdą z nich.
+
+Aby wrócić, wybierz **Ogólne godziny pracy** na karcie Temzilo i zapisz produkt.
 
 ## Zasady rezerwacji
 

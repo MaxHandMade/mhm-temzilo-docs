@@ -30,6 +30,8 @@ er in een dag en een week passen.
 
 Minstens één dag moet open zijn om verder te gaan: een winkel zonder openingstijden heeft niets te verkopen.
 
+Dit zijn je algemene werktijden. Later kan een afzonderlijke dienst [eigen tijden](../02-configuration/working-hours.md#service-hours) krijgen.
+
 ![Stap 2: werktijden met het klantvoorbeeld](/img/docs/wizard/step-2-en.webp)
 
 ## Stap 3 — Product {#step-3}
@@ -86,6 +88,8 @@ Onderaan opent **Gids voor de eerste setup** deze pagina in een nieuw tabblad.
 
 Zolang de drie verplichte onderdelen — werktijden, afrekenpagina en een boekbaar product — niet klaar zijn, toont **Temzilo → Afspraken**
 een checklist boven de lijst. Deze verdwijnt vanzelf zodra de setup voltooid is, of je kunt hem verbergen.
+
+Werktijden gelden ook als klaar wanneer de algemene tijden leeg zijn, maar een gepubliceerd boekbaar product eigen tijden heeft. Bij het onderdeel staat dan **Per dienst ingesteld**.
 
 ![De setup-checklist op de pagina Afspraken](/img/docs/checklist/checklist-en.webp)
 

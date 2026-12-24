@@ -9,6 +9,8 @@ description: "Horaires hebdomadaires, jours de fermeture et horaires supplément
 Tout ce qui est décrit sur cette page se trouve dans **Temzilo → Horaires de travail**. Les modifications s’appliquent aux nouvelles réservations dès que vous cliquez sur **Enregistrer
 les modifications**ont ; les rendez-vous existants ne sont pas déplacés.
 
+Une exception : un service peut avoir ses propres horaires. Vous les définissez sur le produit ; voir [Services avec leurs propres horaires](#service-hours).
+
 ![Temzilo → Horaires de travail](/img/docs/admin/working-hours-en.webp)
 
 ## Planning hebdomadaire
@@ -18,6 +20,8 @@ entre deux plages constitue une pause (par exemple une pause déjeuner : 09:00�
 
 Les clients ne peuvent choisir que des créneaux entièrement compris dans une plage.
 
+Ce sont les **horaires de travail généraux**. Chaque service les suit tant que vous ne lui en donnez pas d’autres.
+
 ## Jours de fermeture et horaires supplémentaires
 
 Utilisez **Ajouter une fermeture ou une ouverture supplémentaire** pour une date donnée :
@@ -26,6 +30,33 @@ Utilisez **Ajouter une fermeture ou une ouverture supplémentaire** pour une dat
 - **Ouverture supplémentaire** — ouvert un jour ou à des heures où vous ne travaillez habituellement pas.
 
 Chaque entrée peut comporter une courte note pour vous-même. Les entrées sont listées avec un lien **Supprimer**.
+
+Les jours de fermeture s’appliquent à tous les services. Les ouvertures supplémentaires ne s’appliquent pas aux services avec leurs propres horaires.
+
+## Services avec leurs propres horaires {#service-hours}
+
+Certains services n’ont lieu que certains jours ou à certaines heures. Vous pouvez donner à un tel service ses propres horaires hebdomadaires :
+
+1. Ouvrez le produit et allez dans **Données produit → Temzilo**.
+2. Sous **Horaires de travail**, choisissez **Horaires propres à ce service**. Au départ, c’est une copie de vos horaires généraux.
+3. Modifiez les jours et les heures. Au moins un jour doit être ouvert.
+4. Enregistrez le produit.
+
+Avec **Horaires de travail généraux** (par défaut), le service continue de suivre cette page.
+
+Pour un service avec ses propres horaires :
+
+- Ses horaires **remplacent** le planning hebdomadaire. Modifier le planning hebdomadaire ne le concerne pas.
+- Les jours de fermeture s’appliquent toujours. Les ouvertures supplémentaires, non.
+- Les règles de réservation ci-dessous restent les mêmes.
+
+Toutes les variations d’un produit variable partagent ces horaires. Deux services différents ne peuvent pas être réservés pour le même moment, même si chacun a ses propres horaires.
+
+Dès qu’au moins un service a ses propres horaires, **Temzilo → Horaires de travail** affiche la liste **Services avec leurs propres horaires**, avec les jours d’ouverture de chacun. Cliquez sur un nom pour ouvrir l’onglet Temzilo du produit.
+
+**Rendez-vous réservés en dehors des nouveaux horaires.** Si vous enregistrez de nouveaux horaires pour un service et que certains de ses rendez-vous réservés n’y entrent plus, un avertissement sur la page du produit indique combien et affiche les premiers créneaux. Rien n’est annulé. Cliquez sur **Ouvrir les rendez-vous** et décidez quoi faire pour chacun.
+
+Pour revenir en arrière, choisissez **Horaires de travail généraux** dans l’onglet Temzilo et enregistrez le produit.
 
 ## Règles de réservation
 

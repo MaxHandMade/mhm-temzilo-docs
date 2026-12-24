@@ -30,6 +30,8 @@ rientrano in un giorno e in una settimana.
 
 Per continuare deve essere aperto almeno un giorno: un negozio senza orari di apertura non ha nulla da vendere.
 
+Questi sono i tuoi orari di lavoro generali. In seguito un singolo servizio può avere [orari propri](../02-configuration/working-hours.md#service-hours).
+
 ![Passaggio 2: orari di lavoro con l'anteprima per il cliente](/img/docs/wizard/step-2-en.webp)
 
 ## Passaggio 3 — Prodotto {#step-3}
@@ -86,6 +88,8 @@ In fondo, **Guida alla prima configurazione** apre questa pagina in una nuova sc
 
 Finché i tre elementi obbligatori — orari di lavoro, pagina di pagamento e un prodotto prenotabile — non sono completati, **Temzilo → Appuntamenti**
 mostra una checklist sopra l'elenco. Scompare da sola una volta completata la configurazione, oppure puoi nasconderla.
+
+Gli orari di lavoro risultano completati anche quando gli orari generali sono vuoti ma un prodotto prenotabile pubblicato ha orari specifici. La voce indica allora **Impostati per servizio**.
 
 ![La checklist di configurazione nella pagina Appuntamenti](/img/docs/checklist/checklist-en.webp)
 

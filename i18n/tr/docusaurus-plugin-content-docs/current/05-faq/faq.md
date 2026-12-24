@@ -17,15 +17,23 @@ description: Klasik ödeme sayfası, saat dilimi uyarıları, ödeme yöntemleri
 
 ## Müşteri hiç boş saat görmüyor {#no-free-times}
 
-Seçici yalnız çalışma saatlerinin içinde kalan, o tarih için kapatılmamış, tamamen dolmamış ve randevu aralığındaki saatleri gösterir:
+Seçici yalnız hizmetin çalışma saatlerinin içinde kalan, o tarih için kapatılmamış, tamamen dolmamış ve randevu aralığındaki saatleri gösterir:
 **En erken** (varsayılan 24 saat sonrası) ile **En geç** (varsayılan 14 gün ileri) arası. Uzun bir ürün süresi, ona sığacak kadar
-uzun bir aralık da ister. **Temzilo → Çalışma saatleri**'ni ve ürünün Temzilo sekmesini kontrol et.
+uzun bir aralık da ister. **Temzilo → Çalışma saatleri**'ni ve ürünün Temzilo sekmesini kontrol et (hizmetin [kendi saatleri](../02-configuration/working-hours.md#service-hours) olabilir).
 
 ## Aynı saate birden fazla müşteri randevu alabilir mi? {#capacity}
 
 Evet. Varsayılan olarak bir saate bir müşteri randevu alır, ama 50'ye kadar izin verebilirsin: ürünün Temzilo sekmesinde
 **Kapasite (randevu saati başına kişi)** alanını ayarla. Müşteriler kaç yer kaldığını görür, randevu listesi de dolu ve toplam yeri
 gösterir. Bkz. [Kapasite](../02-configuration/bookable-product.md#capacity).
+
+## İki hizmet aynı saate alınabilir mi? {#two-services}
+
+Hayır. İki farklı hizmet aynı ana alınamaz; her birinin kendi çalışma saatleri olsa da.
+
+## Bir hizmetin kendi çalışma saatleri olabilir mi? {#service-hours}
+
+Evet. Ürünün Temzilo sekmesinde **Çalışma saatleri** altında **Bu hizmete özel saatler**'i seç. Bkz. [Kendi saatleri olan hizmetler](../02-configuration/working-hours.md#service-hours).
 
 ## Sihirbaz saat diliminin kontrol edilmesi gerektiğini söylüyor {#time-zone}
 

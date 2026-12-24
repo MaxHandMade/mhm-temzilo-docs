@@ -11,12 +11,14 @@ description: "Requisitos, instalação pelo WordPress.org (ou por um arquivo ZIP
 | | Mínimo |
 |---|---|
 | WordPress | 7.0 |
-| PHP | 8.1 |
+| PHP | 8.2 |
 | WooCommerce | 11.2 |
 | Banco de dados | MySQL ou MariaDB com InnoDB |
 | Página de finalização de compra | Deve usar o **bloco de finalização de compra** do WooCommerce |
 
-O Temzilo foi testado até o WordPress 7.1 e o WooCommerce 11.3.
+O Temzilo foi testado até o WordPress 7.2 e o WooCommerce 11.4.
+
+Desde o Temzilo 1.6.0 é necessário PHP 8.2 ou mais recente. Um site com PHP 8.1 vê a atualização, mas não consegue instalá-la e permanece na 1.5.2 até o PHP ser atualizado. Sua hospedagem pode informar como mudar a versão do PHP.
 
 :::warning A página de finalização de compra deve usar o bloco de finalização de compra
 O seletor de horário fica dentro do **bloco de finalização de compra** do WooCommerce. A finalização de compra clássica (o shortcode `[woocommerce_checkout]`)

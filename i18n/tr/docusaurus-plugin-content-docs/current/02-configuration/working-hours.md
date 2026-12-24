@@ -9,6 +9,8 @@ description: Haftalık saatler, kapalı günler ve ek saatler, müşterinin hang
 Bu sayfadaki her şey **Temzilo → Çalışma saatleri**'ndedir. **Değişiklikleri kaydet**'e tıkladığın anda yeni randevular için
 geçerli olur; mevcut randevular kaydırılmaz.
 
+Bir istisna var: tek bir hizmetin kendi saatleri olabilir. Onları üründe belirlersin, bkz. [Kendi saatleri olan hizmetler](#service-hours).
+
 ![Temzilo → Çalışma saatleri](/img/docs/admin/working-hours-tr.webp)
 
 ## Haftalık düzen
@@ -18,6 +20,8 @@ aralık arasındaki boşluk bir aradır (örneğin öğle arası: 09:00–12:00 
 
 Müşteri yalnız bir aralığa tamamen sığan saatleri seçebilir.
 
+Bunlar **genel çalışma saatleri**dir. Kendine özel saat vermediğin her hizmet bunlara uyar.
+
 ## Kapalı günler ve ek saatler
 
 Tek bir tarih için **+ Kapalı ya da ek açık zaman ekle**'yi kullan:
@@ -26,6 +30,33 @@ Tek bir tarih için **+ Kapalı ya da ek açık zaman ekle**'yi kullan:
 - **Ek açık zaman** — normalde çalışmadığın bir günde ya da saatlerde aç.
 
 Her kayda kendin için kısa bir not ekleyebilirsin. Kayıtlar bir **Sil** bağlantısıyla listelenir.
+
+Kapalı günler bütün hizmetlere uygulanır. Ek açık zaman, kendi saatleri olan hizmetlere uygulanmaz.
+
+## Kendi saatleri olan hizmetler {#service-hours}
+
+Bazı hizmetler yalnız belirli günlerde ya da saatlerde verilir. Böyle bir hizmete kendi haftalık saatlerini verebilirsin:
+
+1. Ürünü aç ve **Ürün verileri → Temzilo**'ya git.
+2. **Çalışma saatleri** altında **Bu hizmete özel saatler**'i seç. Başlangıçta genel saatlerinin bir kopyasıdır.
+3. Günleri ve saatleri değiştir. En az bir gün açık olmalı.
+4. Ürünü kaydet.
+
+**Genel çalışma saatleri** seçiliyken (varsayılan) hizmet bu sayfaya uymaya devam eder.
+
+Kendi saatleri olan bir hizmette:
+
+- Kendi saatleri haftalık düzenin **yerine** geçer. Haftalık düzeni değiştirmek bu hizmeti etkilemez.
+- Kapalı günler yine geçerlidir. Ek açık zaman geçerli değildir.
+- Aşağıdaki randevu kuralları aynı kalır.
+
+Değişken bir ürünün bütün varyasyonları bu saatleri paylaşır. İki farklı hizmet aynı ana alınamaz; her birinin kendi saatleri olsa da.
+
+En az bir hizmetin kendi saatleri olduğunda **Temzilo → Çalışma saatleri** sayfasında **Kendi saatleri olan hizmetler** listesi görünür; her birinin açık günleri yazar. Bir ada tıklayınca o ürünün Temzilo sekmesi açılır.
+
+**Yeni saatlerin dışında kalan randevular.** Bir hizmetin yeni saatlerini kaydettiğinde alınmış randevularından bazıları artık sığmıyorsa, ürün sayfasındaki bir uyarı kaç tane olduğunu söyler ve ilk birkaç saati gösterir. Hiçbiri iptal edilmez. **Randevuları aç**'a tıkla ve her biri için ne yapacağına karar ver.
+
+Geri dönmek için Temzilo sekmesinde **Genel çalışma saatleri**'ni seç ve ürünü kaydet.
 
 ## Randevu kuralları
 

@@ -9,6 +9,8 @@ description: "Wekelijkse tijden, gesloten dagen en extra tijden, en de regels di
 Alles op deze pagina staat onder **Temzilo → Werktijden**. Wijzigingen gelden voor nieuwe boekingen zodra je op **Wijzigingen
 opslaan** klikt; bestaande afspraken worden niet verplaatst.
 
+Eén uitzondering: een afzonderlijke dienst kan eigen tijden hebben. Die stel je in bij het product, zie [Diensten met eigen tijden](#service-hours).
+
 ![Temzilo → Werktijden](/img/docs/admin/working-hours-en.webp)
 
 ## Weekrooster
@@ -18,6 +20,8 @@ tussen twee tijdvakken is een pauze (bijvoorbeeld een lunchpauze: 09:00–12:00 
 
 Klanten kunnen alleen tijdsloten kiezen die volledig binnen een tijdvak passen.
 
+Dit zijn de **algemene werktijden**. Elke dienst volgt ze, zolang je hem geen eigen tijden geeft.
+
 ## Gesloten dagen en extra tijden
 
 Gebruik **Gesloten of extra geopende tijd toevoegen** voor één datum:
@@ -26,6 +30,33 @@ Gebruik **Gesloten of extra geopende tijd toevoegen** voor één datum:
 - **Extra geopende tijd** — open op een dag of op tijden waarop je normaal niet werkt.
 
 Elke invoer kan een korte notitie voor jezelf bevatten. Invoeren worden weergegeven met een link **Verwijderen**.
+
+Gesloten dagen gelden voor alle diensten. Extra geopende tijden gelden niet voor diensten met eigen tijden.
+
+## Diensten met eigen tijden {#service-hours}
+
+Sommige diensten zijn er alleen op bepaalde dagen of tijden. Zo’n dienst kun je eigen weektijden geven:
+
+1. Open het product en ga naar **Productgegevens → Temzilo**.
+2. Kies onder **Werktijden** voor **Eigen tijden voor deze dienst**. Ze beginnen als een kopie van je algemene tijden.
+3. Pas de dagen en tijden aan. Minstens één dag moet open zijn.
+4. Sla het product op.
+
+Met **Algemene werktijden** (standaard) blijft de dienst deze pagina volgen.
+
+Voor een dienst met eigen tijden geldt:
+
+- De eigen tijden **vervangen** het weekrooster. Het weekrooster wijzigen heeft geen invloed op deze dienst.
+- Gesloten dagen gelden nog steeds. Extra geopende tijden niet.
+- De boekingsregels hieronder blijven hetzelfde.
+
+Alle variaties van een variabel product delen deze tijden. Twee verschillende diensten kunnen niet voor hetzelfde moment worden geboekt, ook niet als elk eigen tijden heeft.
+
+Zodra minstens één dienst eigen tijden heeft, toont **Temzilo → Werktijden** de lijst **Diensten met eigen tijden**, met de open dagen van elke dienst. Klik op een naam om de tab Temzilo van dat product te openen.
+
+**Geboekte afspraken buiten de nieuwe tijden.** Sla je nieuwe tijden voor een dienst op en passen sommige geboekte afspraken er niet meer in, dan meldt een waarschuwing op de productpagina hoeveel het er zijn en toont de eerste tijden. Er wordt niets geannuleerd. Klik op **Afspraken openen** en beslis wat je met elke afspraak doet.
+
+Wil je terug, kies dan **Algemene werktijden** op de tab Temzilo en sla het product op.
 
 ## Boekingsregels
 

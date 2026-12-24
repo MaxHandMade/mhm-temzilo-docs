@@ -17,15 +17,23 @@ Check two things:
 
 ## A customer sees no free times {#no-free-times}
 
-The picker only offers times that are inside your working hours, not closed for that date, not already fully booked, and within the
+The picker only offers times that are inside the service's working hours, not closed for that date, not already fully booked, and within the
 booking window: from **Earliest booking** (default 24 hours ahead) to **Latest booking** (default 14 days ahead). A long product
-length also needs a range long enough to fit it. Check **Temzilo → Working hours** and the product's Temzilo tab.
+length also needs a range long enough to fit it. Check **Temzilo → Working hours** and the product's Temzilo tab (the service may have [its own hours](../02-configuration/working-hours.md#service-hours)).
 
 ## Can several customers book the same time? {#capacity}
 
 Yes. By default one customer books a time, but you can allow up to 50: set **Capacity (seats per time)** on the product's
 Temzilo tab. Customers then see how many seats are left, and the appointments list shows booked and total seats. See
 [Capacity](../02-configuration/bookable-product.md#capacity).
+
+## Can two services be booked at the same time? {#two-services}
+
+No. Two different services cannot be booked for the same moment, also when each has its own working hours.
+
+## Can a service have its own working hours? {#service-hours}
+
+Yes. On the product's Temzilo tab, under **Working hours**, choose **Own hours for this service**. See [Services with their own hours](../02-configuration/working-hours.md#service-hours).
 
 ## The wizard says the time zone should be checked {#time-zone}
 

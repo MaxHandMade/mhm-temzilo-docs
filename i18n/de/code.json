@@ -45,7 +45,7 @@
     "message": "MHM Temzilo – Termine für Dienstleistungen in WooCommerce. Kunden wählen ihre Zeit direkt an der Kasse."
   },
   "home.requires": {
-    "message": "Erfordert WordPress 7.0+, PHP 8.1+ und WooCommerce 11.2+ mit dem Block „Kasse“."
+    "message": "Erfordert WordPress 7.0+, PHP 8.2+ und WooCommerce 11.2+ mit dem Block „Kasse“."
   },
   "theme.ErrorPageContent.title": {
     "message": "Die Seite ist abgestürzt.",

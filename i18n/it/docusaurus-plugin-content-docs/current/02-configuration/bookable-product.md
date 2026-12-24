@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: "Prodotto prenotabile"
-description: "Rendi prenotabile un prodotto WooCommerce e impostane la durata, le fasce orarie per ordine, la capacità, i prezzi e la finestra di prenotazione."
+description: "Rendi prenotabile un prodotto WooCommerce e impostane la durata, le fasce orarie per ordine, la capacità, i prezzi, gli orari di lavoro e la finestra di prenotazione."
 ---
 
 # Prodotto prenotabile
@@ -24,6 +24,7 @@ per altri prodotti, o per perfezionarne uno, apri il prodotto e vai su **Dati pr
 | **Prenotazione più vicina (ore di anticipo)** | Facoltativo. Lascia vuoto per usare la regola generale in Temzilo → Orari di lavoro. |
 | **Prenotazione più lontana (giorni di anticipo)** | Facoltativo, da 1 a 62. Lascia vuoto per usare la regola generale. |
 | **Politica di annullamento e modifica** | Facoltativo. Lascia vuoto per usare la politica generale da Temzilo → Impostazioni. |
+| **Orari di lavoro** | **Orari di lavoro generali** (predefinito) oppure **Orari specifici per questo servizio**. Vedi [Servizi con orari specifici](./working-hours.md#service-hours). |
 | **Modifiche del cliente** | Facoltativo. Consenti o vieta le modifiche online per questo servizio e stabilisci le sue ore limite. Vedi [Modifiche del cliente](./customer-changes.md). |
 | **Domande per il cliente** | Facoltativo. Fino a 10 domande brevi al pagamento. Vedi [Domande sulla prenotazione](./booking-questions.md). |
 

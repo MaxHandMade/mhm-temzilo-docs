@@ -9,6 +9,8 @@ description: Weekly hours, closed days and extra hours, and the rules that decid
 Everything on this page lives on **Temzilo → Working hours**. Changes take effect for new bookings as soon as you click **Save
 changes**; existing appointments are not moved.
 
+One exception: a single service can have its own hours. You set those on the product, see [Services with their own hours](#service-hours).
+
 ![Temzilo → Working hours](/img/docs/admin/working-hours-en.webp)
 
 ## Weekly schedule
@@ -18,6 +20,8 @@ between two ranges is a break (for example a lunch break: 09:00–12:00 and 13:0
 
 Customers can only pick times that fit completely inside a range.
 
+These are the **general working hours**. Every service follows them unless you give it its own.
+
 ## Closed days and extra hours
 
 Use **Add closed or extra open time** for one date:
@@ -26,6 +30,33 @@ Use **Add closed or extra open time** for one date:
 - **Extra open time** — open on a day or at hours you normally do not work.
 
 Each entry can carry a short note for yourself. Entries are listed with a **Delete** link.
+
+Closed days apply to every service. Extra open time does not apply to services with their own hours.
+
+## Services with their own hours {#service-hours}
+
+Some services run only on certain days or at certain times. You can give such a service its own weekly hours:
+
+1. Open the product and go to **Product data → Temzilo**.
+2. Under **Working hours**, choose **Own hours for this service**. It starts as a copy of your general hours.
+3. Change the days and times. At least one day must be open.
+4. Save the product.
+
+With **General working hours** (the default) the service keeps following this page.
+
+For a service with its own hours:
+
+- Its own hours **replace** the weekly schedule. Changing the weekly schedule does not affect this service.
+- Closed days still apply. Extra open time does not.
+- The booking rules below stay the same.
+
+All variations of a variable product share these hours. Two different services cannot be booked for the same moment, also when each has its own hours.
+
+Once at least one service has its own hours, **Temzilo → Working hours** shows the list **Services with their own hours**, with the open days of each. Click a name to open that product's Temzilo tab.
+
+**Booked appointments outside the new hours.** When you save new hours for a service and some of its booked appointments no longer fit, a warning on the product page tells you how many and shows the first few times. Nothing is cancelled. Click **Open appointments** and decide what to do with each one.
+
+To go back, choose **General working hours** on the Temzilo tab and save the product.
 
 ## Booking rules
 

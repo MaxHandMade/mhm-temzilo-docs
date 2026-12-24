@@ -17,15 +17,23 @@ Prüfe zwei Dinge:
 
 ## Ein Kunde sieht keine freien Zeitfenster {#no-free-times}
 
-Die Auswahl bietet nur Zeitfenster an, die innerhalb deiner Arbeitszeiten liegen, an diesem Datum nicht geschlossen sind, noch nicht ausgebucht sind und innerhalb des
+Die Auswahl bietet nur Zeitfenster an, die innerhalb der Arbeitszeiten der Dienstleistung liegen, an diesem Datum nicht geschlossen sind, noch nicht ausgebucht sind und innerhalb des
 Buchungszeitraums liegen: von **Früheste Buchung** (standardmäßig 24 Stunden im Voraus) bis **Späteste Buchung** (standardmäßig 14 Tage im Voraus). Bei einer langen Termindauer
-des Produkts muss außerdem ein Zeitraum vorhanden sein, der lang genug ist. Prüfe **Temzilo → Arbeitszeiten** und den Temzilo-Tab des Produkts.
+des Produkts muss außerdem ein Zeitraum vorhanden sein, der lang genug ist. Prüfe **Temzilo → Arbeitszeiten** und den Temzilo-Tab des Produkts (die Dienstleistung kann [eigene Zeiten](../02-configuration/working-hours.md#service-hours) haben).
 
 ## Können mehrere Kunden dasselbe Zeitfenster buchen? {#capacity}
 
 Ja. Standardmäßig bucht ein Kunde ein Zeitfenster, du kannst aber bis zu 50 zulassen: Lege dazu **Kapazität (Plätze pro Zeitfenster)** im
 Temzilo-Tab des Produkts fest. Kunden sehen dann, wie viele Plätze noch frei sind, und die Terminliste zeigt gebuchte und gesamte Plätze an. Siehe
 [Kapazität](../02-configuration/bookable-product.md#capacity).
+
+## Können zwei Dienstleistungen zur selben Zeit gebucht werden? {#two-services}
+
+Nein. Zwei verschiedene Dienstleistungen können nicht für denselben Zeitpunkt gebucht werden, auch wenn jede eigene Arbeitszeiten hat.
+
+## Kann eine Dienstleistung eigene Arbeitszeiten haben? {#service-hours}
+
+Ja. Wähle im Temzilo-Tab des Produkts unter **Arbeitszeiten** die Option **Eigene Zeiten für diese Dienstleistung**. Siehe [Dienstleistungen mit eigenen Zeiten](../02-configuration/working-hours.md#service-hours).
 
 ## Der Assistent meldet, dass die Zeitzone geprüft werden sollte {#time-zone}
 

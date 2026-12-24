@@ -17,15 +17,23 @@ Comprueba dos cosas:
 
 ## Un cliente no ve ninguna franja horaria libre {#no-free-times}
 
-El selector solo ofrece franjas horarias que están dentro de tu horario de trabajo, que no están cerradas para esa fecha, que no están ya completas y que están dentro del
+El selector solo ofrece franjas horarias que están dentro del horario de trabajo del servicio, que no están cerradas para esa fecha, que no están ya completas y que están dentro del
 periodo de reserva: desde **Reserva más temprana** (por defecto, 24 horas de antelación) hasta **Reserva más lejana** (por defecto, 14 días de antelación). Si el producto tiene una
-duración larga, también necesita un tramo lo bastante largo para que quepa. Revisa **Temzilo → Horario de trabajo** y la pestaña Temzilo del producto.
+duración larga, también necesita un tramo lo bastante largo para que quepa. Revisa **Temzilo → Horario de trabajo** y la pestaña Temzilo del producto (el servicio puede tener [su propio horario](../02-configuration/working-hours.md#service-hours)).
 
 ## ¿Pueden varios clientes reservar la misma franja horaria? {#capacity}
 
 Sí. Por defecto, un solo cliente reserva cada franja horaria, pero puedes permitir hasta 50: configura **Capacidad (plazas por franja)** en la pestaña
 Temzilo del producto. Así, los clientes ven cuántas plazas quedan y la lista de citas muestra las plazas reservadas y totales. Consulta
 [Capacidad](../02-configuration/bookable-product.md#capacity).
+
+## ¿Se pueden reservar dos servicios a la misma hora? {#two-services}
+
+No. Dos servicios distintos no se pueden reservar para el mismo momento, aunque cada uno tenga su propio horario de trabajo.
+
+## ¿Puede un servicio tener su propio horario? {#service-hours}
+
+Sí. En la pestaña Temzilo del producto, en **Horario de trabajo**, elige **Horario propio para este servicio**. Consulta [Servicios con horario propio](../02-configuration/working-hours.md#service-hours).
 
 ## El asistente dice que hay que revisar la zona horaria {#time-zone}
 

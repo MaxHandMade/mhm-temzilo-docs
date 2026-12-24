@@ -17,15 +17,23 @@ Controlla due cose:
 
 ## Un cliente non vede fasce orarie libere {#no-free-times}
 
-Il selettore offre solo fasce orarie che rientrano nei tuoi orari di lavoro, non chiuse per quella data, non già completamente prenotate e all'interno della
+Il selettore offre solo fasce orarie che rientrano negli orari di lavoro del servizio, non chiuse per quella data, non già completamente prenotate e all'interno della
 finestra di prenotazione: da **Prima prenotazione possibile** (predefinito 24 ore prima) a **Ultima prenotazione possibile** (predefinito 14 giorni dopo). Una durata del prodotto
-lunga richiede anche un intervallo abbastanza lungo da contenerla. Controlla **Temzilo → Orari di lavoro** e la scheda Temzilo del prodotto.
+lunga richiede anche un intervallo abbastanza lungo da contenerla. Controlla **Temzilo → Orari di lavoro** e la scheda Temzilo del prodotto (il servizio potrebbe avere [orari propri](../02-configuration/working-hours.md#service-hours)).
 
 ## Più clienti possono prenotare la stessa fascia oraria? {#capacity}
 
 Sì. Per impostazione predefinita un solo cliente prenota una fascia oraria, ma puoi consentirne fino a 50: imposta **Capacità (posti per fascia oraria)** nella scheda
 Temzilo del prodotto. I clienti vedono quindi quanti posti sono rimasti e l'elenco degli appuntamenti mostra i posti prenotati e totali. Consulta
 [Capacità](../02-configuration/bookable-product.md#capacity).
+
+## Si possono prenotare due servizi nello stesso momento? {#two-services}
+
+No. Due servizi diversi non possono essere prenotati per lo stesso momento, anche se ciascuno ha orari di lavoro propri.
+
+## Un servizio può avere orari di lavoro propri? {#service-hours}
+
+Sì. Nella scheda Temzilo del prodotto, in **Orari di lavoro**, scegli **Orari specifici per questo servizio**. Vedi [Servizi con orari specifici](../02-configuration/working-hours.md#service-hours).
 
 ## La procedura guidata dice che il fuso orario va controllato {#time-zone}
 

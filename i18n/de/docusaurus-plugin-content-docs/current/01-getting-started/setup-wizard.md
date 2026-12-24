@@ -30,6 +30,8 @@ an einem Tag und in einer Woche Platz haben.
 
 Mindestens ein Tag muss geöffnet sein, damit du fortfahren kannst: Ein Shop ohne Öffnungszeiten hat nichts zu verkaufen.
 
+Das sind deine allgemeinen Arbeitszeiten. Später kann eine einzelne Dienstleistung [eigene Zeiten](../02-configuration/working-hours.md#service-hours) bekommen.
+
 ![Schritt 2: Arbeitszeiten mit der Kundenvorschau](/img/docs/wizard/step-2-en.webp)
 
 ## Schritt 3 — Produkt {#step-3}
@@ -86,6 +88,8 @@ Ganz unten öffnet **Anleitung zur Ersteinrichtung** diese Seite in einem neuen 
 
 Solange die drei erforderlichen Punkte — Arbeitszeiten, Kassenseite und ein buchbares Produkt — nicht erledigt sind, zeigt **Temzilo → Termine**
 eine Checkliste oberhalb der Liste an. Sie verschwindet von selbst, sobald die Einrichtung abgeschlossen ist, oder du kannst sie ausblenden.
+
+Die Arbeitszeiten gelten auch dann als erledigt, wenn die allgemeinen Zeiten leer sind, aber ein veröffentlichtes buchbares Produkt eigene Zeiten hat. Beim Punkt steht dann **Je Dienstleistung festgelegt**.
 
 ![Die Einrichtungs-Checkliste auf der Seite „Termine“](/img/docs/checklist/checklist-en.webp)
 

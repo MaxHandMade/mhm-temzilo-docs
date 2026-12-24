@@ -11,12 +11,14 @@ description: "Vereisten, installeren vanaf WordPress.org (of via een ZIP-bestand
 | | Minimum |
 |---|---|
 | WordPress | 7.0 |
-| PHP | 8.1 |
+| PHP | 8.2 |
 | WooCommerce | 11.2 |
 | Database | MySQL of MariaDB met InnoDB |
 | Afrekenpagina | Moet het WooCommerce-**Afrekenen-blok** gebruiken |
 
-Temzilo is getest tot en met WordPress 7.1 en WooCommerce 11.3.
+Temzilo is getest tot en met WordPress 7.2 en WooCommerce 11.4.
+
+Sinds Temzilo 1.6.0 is PHP 8.2 of nieuwer vereist. Een site met PHP 8.1 ziet de update, maar kan hem niet installeren en blijft op 1.5.2 tot PHP is bijgewerkt. Je hostingprovider kan je vertellen hoe je de PHP-versie wijzigt.
 
 :::warning De afrekenpagina moet het Afrekenen-blok gebruiken
 De tijdkiezer zit in het WooCommerce-**Afrekenen-blok**. Met de klassieke afrekenpagina (de `[woocommerce_checkout]`-shortcode)

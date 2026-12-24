@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: "Produit réservable"
-description: "Rendez un produit WooCommerce réservable et définissez sa durée, le nombre de créneaux par commande, sa capacité, sa tarification et sa fenêtre de réservation."
+description: "Rendez un produit WooCommerce réservable et définissez sa durée, le nombre de créneaux par commande, sa capacité, sa tarification, ses horaires de travail et sa fenêtre de réservation."
 ---
 
 # Produit réservable
@@ -24,6 +24,7 @@ pour d’autres produits, ou pour en affiner un, ouvrez le produit et allez dans
 | **Réservation au plus tôt (heures à l’avance)** | Facultatif. Laissez vide pour utiliser la règle générale de Temzilo → Horaires de travail. |
 | **Réservation au plus tard (jours à l’avance)** | Facultatif, de 1 à 62. Laissez vide pour utiliser la règle générale. |
 | **Politique d’annulation et de modification** | Facultatif. Laissez vide pour utiliser la politique générale de Temzilo → Réglages. |
+| **Horaires de travail** | **Horaires de travail généraux** (par défaut) ou **Horaires propres à ce service**. Voir [Services avec leurs propres horaires](./working-hours.md#service-hours). |
 | **Modifications par le client** | Facultatif. Autorisez ou interdisez les modifications en ligne pour ce service et fixez ses propres heures limites. Voir [Modifications par le client](./customer-changes.md). |
 | **Questions pour le client** | Facultatif. Jusqu’à 10 questions courtes au paiement. Voir [Questions de réservation](./booking-questions.md). |
 

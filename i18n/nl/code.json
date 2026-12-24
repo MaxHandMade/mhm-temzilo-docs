@@ -45,7 +45,7 @@
     "message": "MHM Temzilo: afspraken voor diensten in WooCommerce. Klanten kiezen hun tijdslot direct bij het afrekenen."
   },
   "home.requires": {
-    "message": "Vereist WordPress 7.0+, PHP 8.1+ en WooCommerce 11.2+ met het Afrekenen-blok."
+    "message": "Vereist WordPress 7.0+, PHP 8.2+ en WooCommerce 11.2+ met het Afrekenen-blok."
   },
   "theme.ErrorPageContent.title": {
     "message": "Deze pagina is gecrasht.",

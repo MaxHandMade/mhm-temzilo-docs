@@ -30,6 +30,8 @@ fit in a day and a week.
 
 At least one day must be open to continue: a store with no open hours has nothing to sell.
 
+These are your general working hours. Later, a single service can get [its own hours](../02-configuration/working-hours.md#service-hours).
+
 ![Step 2: working hours with the customer preview](/img/docs/wizard/step-2-en.webp)
 
 ## Step 3 — Product {#step-3}
@@ -86,6 +88,8 @@ At the bottom, **First-time setup guide** opens this page in a new tab.
 
 Until the three required items — working hours, checkout page and a bookable product — are done, **Temzilo → Appointments**
 shows a checklist above the list. It disappears by itself once setup is complete, or you can hide it.
+
+Working hours also count as done when the general hours are empty but a published bookable product has its own hours. The item then reads **Set per service**.
 
 ![The setup checklist on the Appointments page](/img/docs/checklist/checklist-en.webp)
 

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: "Produkt z rezerwacją"
-description: "Zmień produkt WooCommerce w produkt z rezerwacją i ustaw jego długość, liczbę terminów w zamówieniu, pojemność, cennik oraz okno rezerwacji."
+description: "Zmień produkt WooCommerce w produkt z rezerwacją i ustaw jego długość, liczbę terminów w zamówieniu, pojemność, cennik, godziny pracy oraz okno rezerwacji."
 ---
 
 # Produkt z rezerwacją
@@ -24,6 +24,7 @@ aby dodać kolejne produkty lub dopracować ustawienia jednego z nich, otwórz p
 | **Najwcześniejsza rezerwacja (godziny naprzód)** | Opcjonalne. Pozostaw puste, aby użyć ogólnej reguły z Temzilo → Godziny pracy. |
 | **Najpóźniejsza rezerwacja (dni naprzód)** | Opcjonalne, od 1 do 62. Pozostaw puste, aby użyć ogólnej reguły. |
 | **Zasady anulowania i zmian** | Opcjonalne. Pozostaw puste, aby użyć ogólnych zasad z Temzilo → Ustawienia. |
+| **Godziny pracy** | **Ogólne godziny pracy** (domyślnie) lub **Własne godziny dla tej usługi**. Zobacz [Usługi z własnymi godzinami](./working-hours.md#service-hours). |
 | **Zmiany klienta** | Opcjonalne. Zezwól na zmiany online dla tej usługi lub je zakaż i ustaw własne graniczne godziny. Zobacz [Zmiany klienta](./customer-changes.md). |
 | **Pytania do klienta** | Opcjonalne. Do 10 krótkich pytań przy składaniu zamówienia. Zobacz [Pytania do rezerwacji](./booking-questions.md). |
 

@@ -11,12 +11,14 @@ description: "Requisiti, installazione da WordPress.org (o da un file ZIP) e cos
 | | Minimo |
 |---|---|
 | WordPress | 7.0 |
-| PHP | 8.1 |
+| PHP | 8.2 |
 | WooCommerce | 11.2 |
 | Database | MySQL o MariaDB con InnoDB |
 | Pagina di pagamento | Deve usare il **blocco Pagamento** di WooCommerce |
 
-Temzilo è testato fino a WordPress 7.1 e WooCommerce 11.3.
+Temzilo è testato fino a WordPress 7.2 e WooCommerce 11.4.
+
+Da Temzilo 1.6.0 è richiesto PHP 8.2 o successivo. Un sito con PHP 8.1 vede l’aggiornamento ma non può installarlo e resta alla 1.5.2 finché PHP non viene aggiornato. Il tuo provider di hosting può dirti come cambiare la versione di PHP.
 
 :::warning La pagina di pagamento deve usare il blocco Pagamento
 Il selettore dell'orario si trova all'interno del **blocco Pagamento** di WooCommerce. Il pagamento classico (lo shortcode `[woocommerce_checkout]`)

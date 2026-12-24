@@ -9,6 +9,8 @@ description: "Horário semanal, dias fechados e horários extras, e as regras qu
 Tudo nesta página fica em **Temzilo → Horário de trabalho**. As alterações passam a valer para novas reservas assim que você clica em **Salvar
 alterações**; os agendamentos existentes não são movidos.
 
+Uma exceção: um serviço específico pode ter horários próprios. Você os define no produto; veja [Serviços com horários próprios](#service-hours).
+
 ![Temzilo → Horário de trabalho](/img/docs/admin/working-hours-en.webp)
 
 ## Horário semanal
@@ -18,6 +20,8 @@ entre duas faixas é um intervalo (por exemplo, um intervalo de almoço: 09:00�
 
 Os clientes só podem escolher horários que caibam inteiramente dentro de uma faixa.
 
+Este é o **horário de trabalho geral**. Todo serviço o segue enquanto você não der a ele horários próprios.
+
 ## Dias fechados e horários extras
 
 Use **Adicionar horário fechado ou aberto extra** para uma data:
@@ -26,6 +30,33 @@ Use **Adicionar horário fechado ou aberto extra** para uma data:
 - **Horário aberto extra** — aberto em um dia ou em horários em que você normalmente não trabalha.
 
 Cada entrada pode ter uma breve anotação para você mesmo. As entradas são listadas com um link **Excluir**.
+
+Os dias fechados valem para todos os serviços. Os horários abertos extras não valem para serviços com horários próprios.
+
+## Serviços com horários próprios {#service-hours}
+
+Alguns serviços só acontecem em certos dias ou horas. A um serviço assim você pode dar uma semana própria:
+
+1. Abra o produto e vá em **Dados do produto → Temzilo**.
+2. Em **Horário de trabalho**, escolha **Horários próprios deste serviço**. Eles começam como uma cópia do seu horário geral.
+3. Altere os dias e as horas. Pelo menos um dia precisa estar aberto.
+4. Salve o produto.
+
+Com **Horário de trabalho geral** (o padrão), o serviço continua seguindo esta página.
+
+Em um serviço com horários próprios:
+
+- Os horários dele **substituem** o horário semanal. Alterar o horário semanal não o afeta.
+- Os dias fechados continuam valendo. Os horários abertos extras, não.
+- As regras de reserva abaixo continuam as mesmas.
+
+Todas as variações de um produto variável compartilham esses horários. Dois serviços diferentes não podem ser agendados para o mesmo momento, mesmo que cada um tenha horários próprios.
+
+Quando pelo menos um serviço tem horários próprios, **Temzilo → Horário de trabalho** mostra a lista **Serviços com horários próprios**, com os dias abertos de cada um. Clique em um nome para abrir a aba Temzilo desse produto.
+
+**Agendamentos reservados fora dos novos horários.** Se você salvar novos horários de um serviço e alguns agendamentos reservados dele não couberem mais, um aviso na página do produto informa quantos são e mostra os primeiros horários. Nada é cancelado. Clique em **Abrir agendamentos** e decida o que fazer com cada um.
+
+Para voltar, escolha **Horário de trabalho geral** na aba Temzilo e salve o produto.
 
 ## Regras de reserva
 

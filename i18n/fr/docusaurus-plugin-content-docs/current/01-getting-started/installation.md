@@ -11,12 +11,14 @@ description: "Prérequis, installation depuis WordPress.org (ou à partir d’un
 | | Minimum |
 |---|---|
 | WordPress | 7.0 |
-| PHP | 8.1 |
+| PHP | 8.2 |
 | WooCommerce | 11.2 |
 | Base de données | MySQL ou MariaDB avec InnoDB |
 | Page de validation de la commande | Doit utiliser le **bloc Validation de la commande** de WooCommerce |
 
-Temzilo est testé jusqu’à WordPress 7.1 et WooCommerce 11.3.
+Temzilo est testé jusqu’à WordPress 7.2 et WooCommerce 11.4.
+
+Depuis Temzilo 1.6.0, PHP 8.2 ou une version plus récente est requis. Un site en PHP 8.1 voit la mise à jour mais ne peut pas l’installer ; il reste en 1.5.2 tant que PHP n’est pas mis à jour. Votre hébergeur peut vous indiquer comment changer la version de PHP.
 
 :::warning La page de validation de la commande doit utiliser le bloc Validation de la commande
 Le sélecteur d’horaire se trouve dans le **bloc Validation de la commande** de WooCommerce. La validation de commande classique (le code court `[woocommerce_checkout]`)

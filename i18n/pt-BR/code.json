@@ -45,7 +45,7 @@
     "message": "MHM Temzilo — agendamentos de serviços para WooCommerce. Os clientes escolhem o horário diretamente ao finalizar a compra."
   },
   "home.requires": {
-    "message": "Requer WordPress 7.0+, PHP 8.1+ e WooCommerce 11.2+ com o bloco Finalizar compra."
+    "message": "Requer WordPress 7.0+, PHP 8.2+ e WooCommerce 11.2+ com o bloco Finalizar compra."
   },
   "theme.ErrorPageContent.title": {
     "message": "Esta página deu erro.",

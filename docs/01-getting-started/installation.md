@@ -11,12 +11,14 @@ description: Requirements, installing from WordPress.org (or a ZIP), and what ha
 | | Minimum |
 |---|---|
 | WordPress | 7.0 |
-| PHP | 8.1 |
+| PHP | 8.2 |
 | WooCommerce | 11.2 |
 | Database | MySQL or MariaDB with InnoDB |
 | Checkout page | Must use the WooCommerce **Checkout block** |
 
-Temzilo is tested up to WordPress 7.1 and WooCommerce 11.3.
+Temzilo is tested up to WordPress 7.2 and WooCommerce 11.4.
+
+Since Temzilo 1.6.0, PHP 8.2 or newer is required. A site on PHP 8.1 sees the update but cannot install it, and stays on 1.5.2 until PHP is updated. Your host can tell you how to change the PHP version.
 
 :::warning The checkout page must use the Checkout block
 The time picker lives inside the WooCommerce **Checkout block**. The classic checkout (the `[woocommerce_checkout]` shortcode)

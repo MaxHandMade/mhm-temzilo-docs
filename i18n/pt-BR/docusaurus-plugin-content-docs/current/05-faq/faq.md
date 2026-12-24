@@ -17,15 +17,23 @@ Verifique duas coisas:
 
 ## Um cliente não vê nenhum horário livre {#no-free-times}
 
-O seletor só oferece horários que estejam dentro do seu horário de trabalho, que não estejam fechados naquela data, que ainda não estejam totalmente reservados e que estejam dentro da
+O seletor só oferece horários que estejam dentro do horário de trabalho do serviço, que não estejam fechados naquela data, que ainda não estejam totalmente reservados e que estejam dentro da
 janela de reserva: de **Reserva mais cedo** (padrão: 24 horas de antecedência) até **Reserva mais tardia** (padrão: 14 dias de antecedência). Uma duração longa do produto
-também exige um intervalo de tempo longo o suficiente para comportá-la. Verifique **Temzilo → Horário de trabalho** e a aba Temzilo do produto.
+também exige um intervalo de tempo longo o suficiente para comportá-la. Verifique **Temzilo → Horário de trabalho** e a aba Temzilo do produto (o serviço pode ter [horários próprios](../02-configuration/working-hours.md#service-hours)).
 
 ## Vários clientes podem agendar o mesmo horário? {#capacity}
 
 Sim. Por padrão, um cliente agenda um horário, mas você pode permitir até 50: defina **Capacidade (vagas por horário)** na aba
 Temzilo do produto. Os clientes passam a ver quantas vagas restam, e a lista de agendamentos mostra as vagas ocupadas e o total de vagas. Consulte
 [Capacidade](../02-configuration/bookable-product.md#capacity).
+
+## Dois serviços podem ser agendados ao mesmo tempo? {#two-services}
+
+Não. Dois serviços diferentes não podem ser agendados para o mesmo momento, mesmo que cada um tenha horários de trabalho próprios.
+
+## Um serviço pode ter horários próprios? {#service-hours}
+
+Sim. Na aba Temzilo do produto, em **Horário de trabalho**, escolha **Horários próprios deste serviço**. Veja [Serviços com horários próprios](../02-configuration/working-hours.md#service-hours).
 
 ## O assistente diz que o fuso horário deve ser verificado {#time-zone}
 

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: Bookable product
-description: Make a WooCommerce product bookable and set its length, times per order, capacity, pricing and booking window.
+description: Make a WooCommerce product bookable and set its length, times per order, capacity, pricing, working hours and booking window.
 ---
 
 # Bookable product
@@ -23,6 +23,7 @@ for more products, or to fine-tune one, open the product and go to **Product dat
 | **Location** | Optional. Shown with the appointment (for example an address or "Online"). |
 | **Earliest booking (hours ahead)** | Optional. Leave empty to use the general rule on Temzilo → Working hours. |
 | **Latest booking (days ahead)** | Optional, 1 to 62. Leave empty to use the general rule. |
+| **Working hours** | **General working hours** (default) or **Own hours for this service**. See [Services with their own hours](./working-hours.md#service-hours). |
 | **Customer changes** | Optional. Allow or forbid online changes for this service and set its own cut-off hours. See [Customer changes](./customer-changes.md). |
 | **Questions for the customer** | Optional. Up to 10 short questions at checkout. See [Booking questions](./booking-questions.md). |
 | **Cancellation and change policy** | Optional. Leave empty to use the general policy from Temzilo → Settings. |

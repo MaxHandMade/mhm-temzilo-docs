@@ -333,7 +333,7 @@
     "message": "MHM Temzilo — WooCommerce için hizmet randevuları. Müşteri saatini ödeme sayfasında seçer."
   },
   "home.requires": {
-    "message": "WordPress 7.0+, PHP 8.1+ ve Ödeme (Checkout) bloğuyla WooCommerce 11.2+ gerekir."
+    "message": "WordPress 7.0+, PHP 8.2+ ve Ödeme (Checkout) bloğuyla WooCommerce 11.2+ gerekir."
   },
   "home.title": {
     "message": "MHM Temzilo Belgeleri"

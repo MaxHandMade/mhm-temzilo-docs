@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: "Producto reservable"
-description: "Haz que un producto de WooCommerce sea reservable y define su duración, las franjas por pedido, la capacidad, los precios y el periodo de reserva."
+description: "Haz que un producto de WooCommerce sea reservable y define su duración, las franjas por pedido, la capacidad, los precios, el horario de trabajo y el periodo de reserva."
 ---
 
 # Producto reservable
@@ -24,6 +24,7 @@ para más productos, o para ajustar uno con más detalle, abre el producto y ve 
 | **Reserva más temprana (horas de antelación)** | Opcional. Déjalo vacío para usar la regla general de Temzilo → Horario de trabajo. |
 | **Reserva más tardía (días de antelación)** | Opcional, de 1 a 62. Déjalo vacío para usar la regla general. |
 | **Política de cancelación y cambios** | Opcional. Déjalo vacío para usar la política general de Temzilo → Ajustes. |
+| **Horario de trabajo** | **Horario de trabajo general** (por defecto) u **Horario propio para este servicio**. Consulta [Servicios con horario propio](./working-hours.md#service-hours). |
 | **Cambios del cliente** | Opcional. Permite o prohíbe los cambios en línea para este servicio y fija sus propias horas límite. Consulta [Cambios del cliente](./customer-changes.md). |
 | **Preguntas para el cliente** | Opcional. Hasta 10 preguntas breves al pagar. Consulta [Preguntas de la reserva](./booking-questions.md). |
 

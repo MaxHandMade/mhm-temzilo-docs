@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: "Produto agendável"
-description: "Torne um produto do WooCommerce agendável e defina a duração, os horários por pedido, a capacidade, os preços e a janela de reserva."
+description: "Torne um produto do WooCommerce agendável e defina a duração, os horários por pedido, a capacidade, os preços, o horário de trabalho e a janela de reserva."
 ---
 
 # Produto agendável
@@ -24,6 +24,7 @@ para outros produtos, ou para ajustar um deles, abra o produto e vá em **Dados 
 | **Reserva mais próxima (horas de antecedência)** | Opcional. Deixe em branco para usar a regra geral em Temzilo → Horário de trabalho. |
 | **Reserva mais distante (dias de antecedência)** | Opcional, de 1 a 62. Deixe em branco para usar a regra geral. |
 | **Política de cancelamento e alteração** | Opcional. Deixe em branco para usar a política geral de Temzilo → Configurações. |
+| **Horário de trabalho** | **Horário de trabalho geral** (padrão) ou **Horários próprios deste serviço**. Veja [Serviços com horários próprios](./working-hours.md#service-hours). |
 | **Alterações do cliente** | Opcional. Permita ou proíba alterações online para este serviço e defina as próprias horas-limite. Veja [Alterações do cliente](./customer-changes.md). |
 | **Perguntas para o cliente** | Opcional. Até 10 perguntas curtas no checkout. Veja [Perguntas do agendamento](./booking-questions.md). |
 

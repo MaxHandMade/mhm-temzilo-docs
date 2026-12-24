@@ -11,12 +11,14 @@ description: "Voraussetzungen, Installation über WordPress.org (oder als ZIP-Da
 | | Mindestens |
 |---|---|
 | WordPress | 7.0 |
-| PHP | 8.1 |
+| PHP | 8.2 |
 | WooCommerce | 11.2 |
 | Datenbank | MySQL oder MariaDB mit InnoDB |
 | Kassenseite | Muss den WooCommerce-**Kasse-Block** verwenden |
 
-Temzilo ist bis WordPress 7.1 und WooCommerce 11.3 getestet.
+Temzilo ist bis WordPress 7.2 und WooCommerce 11.4 getestet.
+
+Seit Temzilo 1.6.0 ist PHP 8.2 oder neuer erforderlich. Eine Website mit PHP 8.1 sieht das Update, kann es aber nicht installieren und bleibt bei 1.5.2, bis PHP aktualisiert ist. Dein Hoster kann dir sagen, wie du die PHP-Version änderst.
 
 :::warning Die Kassenseite muss den Kasse-Block verwenden
 Die Zeitauswahl befindet sich im WooCommerce-**Kasse-Block**. Über die klassische Kasse (den Shortcode `[woocommerce_checkout]`)

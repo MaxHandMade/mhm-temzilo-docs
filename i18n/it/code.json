@@ -45,7 +45,7 @@
     "message": "MHM Temzilo: appuntamenti per servizi con WooCommerce. I clienti scelgono la fascia oraria direttamente al pagamento."
   },
   "home.requires": {
-    "message": "Richiede WordPress 7.0+, PHP 8.1+ e WooCommerce 11.2+ con il blocco Pagamento."
+    "message": "Richiede WordPress 7.0+, PHP 8.2+ e WooCommerce 11.2+ con il blocco Pagamento."
   },
   "theme.ErrorPageContent.title": {
     "message": "Questa pagina è andata in crash.",

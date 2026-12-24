@@ -17,15 +17,23 @@ Controleer twee dingen:
 
 ## Een klant ziet geen vrije tijdsloten {#no-free-times}
 
-De kiezer biedt alleen tijdsloten aan die binnen je werktijden vallen, niet gesloten zijn voor die datum, nog niet volgeboekt zijn en binnen de
+De kiezer biedt alleen tijdsloten aan die binnen de werktijden van de dienst vallen, niet gesloten zijn voor die datum, nog niet volgeboekt zijn en binnen de
 boekingsperiode vallen: van **Vroegste boeking** (standaard 24 uur vooruit) tot **Laatste boeking** (standaard 14 dagen vooruit). Een lange productduur
-vereist ook een tijdsbereik dat lang genoeg is om erin te passen. Controleer **Temzilo → Werktijden** en het Temzilo-tabblad van het product.
+vereist ook een tijdsbereik dat lang genoeg is om erin te passen. Controleer **Temzilo → Werktijden** en het Temzilo-tabblad van het product (de dienst kan [eigen tijden](../02-configuration/working-hours.md#service-hours) hebben).
 
 ## Kunnen meerdere klanten hetzelfde tijdslot boeken? {#capacity}
 
 Ja. Standaard boekt één klant een tijdslot, maar je kunt er maximaal 50 toestaan: stel **Capaciteit (plaatsen per tijdslot)** in op het
 Temzilo-tabblad van het product. Klanten zien dan hoeveel plaatsen er nog over zijn, en de afsprakenlijst toont geboekte en totale plaatsen. Zie
 [Capaciteit](../02-configuration/bookable-product.md#capacity).
+
+## Kunnen twee diensten op hetzelfde moment worden geboekt? {#two-services}
+
+Nee. Twee verschillende diensten kunnen niet voor hetzelfde moment worden geboekt, ook niet als elk eigen werktijden heeft.
+
+## Kan een dienst eigen werktijden hebben? {#service-hours}
+
+Ja. Kies op de tab Temzilo van het product onder **Werktijden** voor **Eigen tijden voor deze dienst**. Zie [Diensten met eigen tijden](../02-configuration/working-hours.md#service-hours).
 
 ## De wizard zegt dat de tijdzone gecontroleerd moet worden {#time-zone}
 

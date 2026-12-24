@@ -30,6 +30,8 @@ tiennent dans une journée et dans une semaine.
 
 Au moins un jour doit être ouvert pour continuer : une boutique sans horaires d’ouverture n’a rien à vendre.
 
+Ce sont vos horaires de travail généraux. Plus tard, un service peut recevoir [ses propres horaires](../02-configuration/working-hours.md#service-hours).
+
 ![Étape 2 : horaires de travail avec l’aperçu client](/img/docs/wizard/step-2-en.webp)
 
 ## Étape 3 — Produit {#step-3}
@@ -86,6 +88,8 @@ En bas, **Guide de première configuration** ouvre cette page dans un nouvel ong
 
 Tant que les trois éléments requis — horaires de travail, page de validation de commande et un produit réservable — ne sont pas finalisés, **Temzilo → Rendez-vous**
 affiche une liste de contrôle au-dessus de la liste. Elle disparaît d’elle-même une fois la configuration terminée, mais vous pouvez aussi la masquer.
+
+Les horaires de travail comptent aussi comme faits quand les horaires généraux sont vides mais qu’un produit réservable publié a ses propres horaires. La ligne affiche alors **Définis par service**.
 
 ![La liste de contrôle de configuration sur la page Rendez-vous](/img/docs/checklist/checklist-en.webp)
 

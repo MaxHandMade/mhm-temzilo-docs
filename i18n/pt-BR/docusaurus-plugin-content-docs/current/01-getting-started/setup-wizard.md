@@ -30,6 +30,8 @@ cabem em um dia e em uma semana.
 
 Pelo menos um dia precisa estar aberto para continuar: uma loja sem horário de funcionamento não tem nada para vender.
 
+Este é o seu horário de trabalho geral. Depois, um serviço específico pode receber [horários próprios](../02-configuration/working-hours.md#service-hours).
+
 ![Etapa 2: horário de trabalho com a pré-visualização do cliente](/img/docs/wizard/step-2-en.webp)
 
 ## Etapa 3 — Produto {#step-3}
@@ -86,6 +88,8 @@ Na parte inferior, **Guia de configuração inicial** abre esta página em uma n
 
 Até que os três itens obrigatórios — horário de trabalho, página de finalização da compra e um produto agendável — estejam concluídos, **Temzilo → Agendamentos**
 exibe uma lista de verificação acima da lista. Ela desaparece sozinha quando a configuração é concluída, ou você pode ocultá-la.
+
+O horário de trabalho também conta como concluído quando o horário geral está vazio, mas um produto agendável publicado tem horários próprios. O item então mostra **Definido por serviço**.
 
 ![A lista de verificação da configuração na página Agendamentos](/img/docs/checklist/checklist-en.webp)
 

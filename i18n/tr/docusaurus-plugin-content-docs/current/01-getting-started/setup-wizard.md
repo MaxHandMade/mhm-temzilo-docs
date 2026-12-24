@@ -29,6 +29,8 @@ günleri düzenle. Sağdaki panel, müşterinin ödeme sayfasında ne göreceği
 
 Devam etmek için en az bir gün açık olmalı: hiç açık saati olmayan bir mağazanın satacağı bir şey yoktur.
 
+Bunlar senin genel çalışma saatlerindir. Sonradan tek bir hizmete [kendi saatlerini](../02-configuration/working-hours.md#service-hours) verebilirsin.
+
 ![Adım 2: müşteri önizlemesiyle çalışma saatleri](/img/docs/wizard/step-2-tr.webp)
 
 ## Adım 3 — Ürün {#step-3}
@@ -83,6 +85,8 @@ En altta **İlk kurulum rehberi** bu sayfayı yeni sekmede açar.
 
 Zorunlu üç madde — çalışma saatleri, ödeme sayfası ve randevulu bir ürün — tamamlanana kadar **Temzilo → Randevular** listenin
 üstünde bir kurulum listesi gösterir. Kurulum tamamlanınca kendiliğinden kaybolur ya da onu gizleyebilirsin.
+
+Genel saatler boş olsa da yayındaki randevulu bir ürünün kendi saatleri varsa çalışma saatleri maddesi tamamlanmış sayılır. Maddede o zaman **Hizmete göre ayarlı** yazar.
 
 ![Randevular sayfasındaki kurulum listesi](/img/docs/checklist/checklist-tr.webp)
 

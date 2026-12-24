@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: "Boekbaar product"
-description: "Maak een WooCommerce-product boekbaar en stel de lengte, het aantal tijdslots per bestelling, de capaciteit, de prijs en de boekingsperiode in."
+description: "Maak een WooCommerce-product boekbaar en stel de lengte, het aantal tijdslots per bestelling, de capaciteit, de prijs, de werktijden en de boekingsperiode in."
 ---
 
 # Boekbaar product
@@ -24,6 +24,7 @@ voor meer producten, of om een product te verfijnen, open je het product en ga j
 | **Vroegste boeking (uren vooruit)** | Optioneel. Laat leeg om de algemene regel onder Temzilo → Werktijden te gebruiken. |
 | **Laatste boeking (dagen vooruit)** | Optioneel, 1 tot 62. Laat leeg om de algemene regel te gebruiken. |
 | **Annulerings- en wijzigingsbeleid** | Optioneel. Laat leeg om het algemene beleid uit Temzilo → Instellingen te gebruiken. |
+| **Werktijden** | **Algemene werktijden** (standaard) of **Eigen tijden voor deze dienst**. Zie [Diensten met eigen tijden](./working-hours.md#service-hours). |
 | **Wijzigingen door klanten** | Optioneel. Sta online wijzigingen voor deze dienst toe of verbied ze, en stel eigen grensuren in. Zie [Wijzigingen door klanten](./customer-changes.md). |
 | **Vragen voor de klant** | Optioneel. Tot 10 korte vragen bij het afrekenen. Zie [Boekingsvragen](./booking-questions.md). |
 

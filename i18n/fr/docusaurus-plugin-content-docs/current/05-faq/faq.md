@@ -17,15 +17,23 @@ Vérifiez deux points :
 
 ## Un client ne voit aucun créneau libre {#no-free-times}
 
-Le sélecteur ne propose que les créneaux situés dans vos horaires de travail, non fermés à cette date, pas déjà complets, et compris dans la
+Le sélecteur ne propose que les créneaux situés dans les horaires de travail du service, non fermés à cette date, pas déjà complets, et compris dans la
 fenêtre de réservation : de **Réservation au plus tôt** (par défaut 24 heures à l’avance) à **Réservation au plus tard** (par défaut 14 jours à l’avance). Une durée de produit
-longue nécessite également une plage suffisamment longue pour la contenir. Vérifiez **Temzilo → Horaires de travail** et l’onglet Temzilo du produit.
+longue nécessite également une plage suffisamment longue pour la contenir. Vérifiez **Temzilo → Horaires de travail** et l’onglet Temzilo du produit (le service a peut-être [ses propres horaires](../02-configuration/working-hours.md#service-hours)).
 
 ## Plusieurs clients peuvent-ils réserver le même créneau ? {#capacity}
 
 Oui. Par défaut, un seul client réserve un créneau, mais vous pouvez en autoriser jusqu’à 50 : définissez **Capacité (places par créneau)** dans l’onglet
 Temzilo du produit. Les clients voient alors combien de places il reste, et la liste des rendez-vous affiche les places réservées et le nombre total de places. Consultez
 [Capacité](../02-configuration/bookable-product.md#capacity).
+
+## Deux services peuvent-ils être réservés en même temps ? {#two-services}
+
+Non. Deux services différents ne peuvent pas être réservés pour le même moment, même si chacun a ses propres horaires de travail.
+
+## Un service peut-il avoir ses propres horaires ? {#service-hours}
+
+Oui. Dans l’onglet Temzilo du produit, sous **Horaires de travail**, choisissez **Horaires propres à ce service**. Voir [Services avec leurs propres horaires](../02-configuration/working-hours.md#service-hours).
 
 ## L’assistant indique que le fuseau horaire doit être vérifié {#time-zone}
 

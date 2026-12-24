@@ -45,7 +45,7 @@
     "message": "MHM Temzilo: citas de servicios para WooCommerce. Los clientes eligen su hora directamente al finalizar la compra."
   },
   "home.requires": {
-    "message": "Requiere WordPress 7.0+, PHP 8.1+ y WooCommerce 11.2+ con el bloque de Finalizar compra."
+    "message": "Requiere WordPress 7.0+, PHP 8.2+ y WooCommerce 11.2+ con el bloque de Finalizar compra."
   },
   "theme.ErrorPageContent.title": {
     "message": "Esta página ha fallado.",

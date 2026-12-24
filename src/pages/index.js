@@ -113,7 +113,7 @@ export default function Home() {
         </div>
         <p className={styles.requires}>
           <Translate id="home.requires">
-            Requires WordPress 7.0+, PHP 8.1+ and WooCommerce 11.2+ with the Checkout block.
+            Requires WordPress 7.0+, PHP 8.2+ and WooCommerce 11.2+ with the Checkout block.
           </Translate>
         </p>
       </main>

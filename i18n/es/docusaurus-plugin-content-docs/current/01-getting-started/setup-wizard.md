@@ -30,6 +30,8 @@ caben en un día y en una semana.
 
 Para continuar, al menos un día debe estar abierto: una tienda sin horario de apertura no tiene nada que vender.
 
+Este es tu horario de trabajo general. Más adelante, un servicio concreto puede tener [su propio horario](../02-configuration/working-hours.md#service-hours).
+
 ![Paso 2: horario de trabajo con la vista previa del cliente](/img/docs/wizard/step-2-en.webp)
 
 ## Paso 3 — Producto {#step-3}
@@ -86,6 +88,8 @@ Abajo del todo, **Guía de configuración inicial** abre esta página en una pes
 
 Hasta que estén completados los tres elementos obligatorios —horario de trabajo, página de finalizar compra y un producto reservable—, **Temzilo → Citas**
 muestra una lista de comprobación encima del listado. Desaparece sola cuando se completa la configuración, o puedes ocultarla.
+
+El horario de trabajo también cuenta como completado cuando el horario general está vacío pero un producto reservable publicado tiene horario propio. El elemento muestra entonces **Definido por servicio**.
 
 ![La lista de comprobación de la configuración en la página Citas](/img/docs/checklist/checklist-en.webp)
 

@@ -11,12 +11,14 @@ description: "Wymagania, instalacja z WordPress.org (lub z pliku ZIP) i co się 
 | | Minimum |
 |---|---|
 | WordPress | 7.0 |
-| PHP | 8.1 |
+| PHP | 8.2 |
 | WooCommerce | 11.2 |
 | Baza danych | MySQL lub MariaDB z InnoDB |
 | Strona zamówienia | Musi używać **bloku zamówienia** WooCommerce |
 
-Temzilo jest przetestowany do wersji WordPress 7.1 i WooCommerce 11.3.
+Temzilo jest przetestowany do wersji WordPress 7.2 i WooCommerce 11.4.
+
+Od Temzilo 1.6.0 wymagane jest PHP 8.2 lub nowsze. Strona na PHP 8.1 widzi aktualizację, ale nie może jej zainstalować i zostaje przy 1.5.2, dopóki PHP nie zostanie zaktualizowane. Twój dostawca hostingu powie ci, jak zmienić wersję PHP.
 
 :::warning Strona zamówienia musi używać bloku zamówienia
 Wybór godziny znajduje się w **bloku zamówienia** WooCommerce. Klasyczna strona zamówienia (krótki kod `[woocommerce_checkout]`)

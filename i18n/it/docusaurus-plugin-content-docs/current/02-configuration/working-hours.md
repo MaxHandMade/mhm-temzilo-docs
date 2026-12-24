@@ -9,6 +9,8 @@ description: "Orari settimanali, giorni di chiusura e orari extra, e le regole c
 Tutto ciò che trovi in questa pagina si trova in **Temzilo → Orari di lavoro**. Le modifiche hanno effetto sulle nuove prenotazioni non appena fai clic su **Salva
 modifiche**; gli appuntamenti esistenti non vengono spostati.
 
+Un’eccezione: un singolo servizio può avere orari propri. Li imposti sul prodotto, vedi [Servizi con orari specifici](#service-hours).
+
 ![Temzilo → Orari di lavoro](/img/docs/admin/working-hours-en.webp)
 
 ## Programma settimanale
@@ -18,6 +20,8 @@ tra due intervalli è una pausa (ad esempio la pausa pranzo: 09:00–12:00 e 13:
 
 I clienti possono scegliere solo fasce orarie che rientrano completamente in un intervallo.
 
+Questi sono gli **orari di lavoro generali**. Ogni servizio li segue finché non gli dai orari specifici.
+
 ## Giorni di chiusura e orari extra
 
 Usa **Aggiungi chiusura o apertura extra** per una singola data:
@@ -26,6 +30,33 @@ Usa **Aggiungi chiusura o apertura extra** per una singola data:
 - **Apertura extra**: aperto in un giorno o in orari in cui normalmente non lavori.
 
 Ogni voce può contenere una breve nota per te. Le voci sono elencate con un link **Elimina**.
+
+I giorni di chiusura valgono per tutti i servizi. Le aperture extra non valgono per i servizi con orari specifici.
+
+## Servizi con orari specifici {#service-hours}
+
+Alcuni servizi si svolgono solo in certi giorni o a certe ore. A un servizio così puoi dare un orario settimanale tutto suo:
+
+1. Apri il prodotto e vai su **Dati prodotto → Temzilo**.
+2. In **Orari di lavoro** scegli **Orari specifici per questo servizio**. All’inizio sono una copia dei tuoi orari generali.
+3. Modifica i giorni e gli orari. Almeno un giorno deve essere aperto.
+4. Salva il prodotto.
+
+Con **Orari di lavoro generali** (predefinito) il servizio continua a seguire questa pagina.
+
+Per un servizio con orari specifici:
+
+- I suoi orari **sostituiscono** il programma settimanale. Modificare il programma settimanale non lo riguarda.
+- I giorni di chiusura valgono comunque. Le aperture extra no.
+- Le regole di prenotazione qui sotto restano le stesse.
+
+Tutte le variazioni di un prodotto variabile condividono questi orari. Due servizi diversi non possono essere prenotati per lo stesso momento, anche se ciascuno ha orari propri.
+
+Quando almeno un servizio ha orari specifici, **Temzilo → Orari di lavoro** mostra l’elenco **Servizi con orari specifici**, con i giorni di apertura di ciascuno. Fai clic su un nome per aprire la scheda Temzilo di quel prodotto.
+
+**Appuntamenti prenotati fuori dai nuovi orari.** Se salvi nuovi orari per un servizio e alcuni suoi appuntamenti prenotati non ci stanno più, un avviso nella pagina del prodotto ti dice quanti sono e mostra i primi orari. Nulla viene annullato. Fai clic su **Apri gli appuntamenti** e decidi cosa fare per ciascuno.
+
+Per tornare indietro, scegli **Orari di lavoro generali** nella scheda Temzilo e salva il prodotto.
 
 ## Regole di prenotazione
 

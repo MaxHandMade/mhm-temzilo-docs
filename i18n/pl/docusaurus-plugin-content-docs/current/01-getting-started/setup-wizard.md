@@ -30,6 +30,8 @@ zmieści się w ciągu dnia i tygodnia.
 
 Aby przejść dalej, co najmniej jeden dzień musi być otwarty: sklep bez godzin otwarcia nie ma czego sprzedawać.
 
+To są twoje ogólne godziny pracy. Później pojedyncza usługa może dostać [własne godziny](../02-configuration/working-hours.md#service-hours).
+
 ![Krok 2: godziny pracy z podglądem dla klienta](/img/docs/wizard/step-2-en.webp)
 
 ## Krok 3 — Produkt {#step-3}
@@ -86,6 +88,8 @@ Na dole odnośnik **Przewodnik pierwszej konfiguracji** otwiera tę stronę w no
 
 Dopóki trzy wymagane elementy — godziny pracy, strona zamówienia i produkt z rezerwacją — nie zostaną ukończone, strona **Temzilo → Wizyty**
 wyświetla nad listą listę kontrolną. Znika ona sama po ukończeniu konfiguracji; możesz ją też ukryć.
+
+Godziny pracy są uznawane za gotowe także wtedy, gdy godziny ogólne są puste, ale opublikowany produkt z rezerwacją ma własne godziny. Przy tej pozycji widnieje wtedy **Ustawione dla usług**.
 
 ![Lista kontrolna konfiguracji na stronie Wizyty](/img/docs/checklist/checklist-en.webp)
 

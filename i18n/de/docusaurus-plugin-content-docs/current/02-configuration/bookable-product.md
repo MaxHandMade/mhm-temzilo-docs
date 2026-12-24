@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: "Buchbares Produkt"
-description: "Mach ein WooCommerce-Produkt buchbar und lege Termindauer, Zeitfenster pro Bestellung, Kapazität, Preisgestaltung und Buchungszeitraum fest."
+description: "Mach ein WooCommerce-Produkt buchbar und lege Termindauer, Zeitfenster pro Bestellung, Kapazität, Preisgestaltung, Arbeitszeiten und Buchungszeitraum fest."
 ---
 
 # Buchbares Produkt
@@ -24,6 +24,7 @@ für weitere Produkte oder zur Feinabstimmung öffnest du das Produkt und gehst 
 | **Früheste Buchung (Stunden im Voraus)** | Optional. Lass das Feld leer, um die allgemeine Regel unter Temzilo → Arbeitszeiten zu verwenden. |
 | **Späteste Buchung (Tage im Voraus)** | Optional, 1 bis 62. Lass das Feld leer, um die allgemeine Regel zu verwenden. |
 | **Stornierungs- und Änderungsrichtlinie** | Optional. Lass das Feld leer, um die allgemeine Richtlinie aus Temzilo → Einstellungen zu verwenden. |
+| **Arbeitszeiten** | **Allgemeine Arbeitszeiten** (Standard) oder **Eigene Zeiten für diese Dienstleistung**. Siehe [Dienstleistungen mit eigenen Zeiten](./working-hours.md#service-hours). |
 | **Änderungen durch Kunden** | Optional. Online-Änderungen für diese Dienstleistung erlauben oder verbieten und eigene Fristen festlegen. Siehe [Änderungen durch Kunden](./customer-changes.md). |
 | **Fragen an den Kunden** | Optional. Bis zu 10 kurze Fragen an der Kasse. Siehe [Buchungsfragen](./booking-questions.md). |
 | **Änderungen durch Kunden** | Optional. Online-Änderungen für diese Dienstleistung erlauben oder verbieten und eigene Fristen festlegen. Siehe [Änderungen durch Kunden](./customer-changes.md). |

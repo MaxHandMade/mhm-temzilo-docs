@@ -11,12 +11,14 @@ description: Gereksinimler, WordPress.org üzerinden (ya da ZIP ile) kurulum ve 
 | | En az |
 |---|---|
 | WordPress | 7.0 |
-| PHP | 8.1 |
+| PHP | 8.2 |
 | WooCommerce | 11.2 |
 | Veritabanı | InnoDB ile MySQL ya da MariaDB |
 | Ödeme sayfası | WooCommerce **Ödeme (Checkout) bloğu** kullanmalı |
 
-Temzilo, WordPress 7.1 ve WooCommerce 11.3'e kadar test edildi.
+Temzilo, WordPress 7.2 ve WooCommerce 11.4'e kadar test edildi.
+
+Temzilo 1.6.0'dan beri PHP 8.2 ya da üstü gerekir. PHP 8.1 kullanan bir site güncellemeyi görür ama kuramaz; PHP güncellenene kadar 1.5.2'de kalır. PHP sürümünü nasıl değiştireceğini barındırma firman söyleyebilir.
 
 :::warning Ödeme sayfası Ödeme (Checkout) bloğunu kullanmalı
 Saat seçici WooCommerce **Ödeme bloğunun** içinde çalışır. Klasik ödeme sayfası (`[woocommerce_checkout]` kısa kodu) randevulu

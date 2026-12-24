@@ -45,7 +45,7 @@
     "message": "MHM Temzilo — rendez-vous de service pour WooCommerce. Les clients choisissent leur créneau directement lors de la validation de la commande."
   },
   "home.requires": {
-    "message": "Nécessite WordPress 7.0+, PHP 8.1+ et WooCommerce 11.2+ avec le bloc Validation de la commande."
+    "message": "Nécessite WordPress 7.0+, PHP 8.2+ et WooCommerce 11.2+ avec le bloc Validation de la commande."
   },
   "theme.ErrorPageContent.title": {
     "message": "Cette page a planté.",

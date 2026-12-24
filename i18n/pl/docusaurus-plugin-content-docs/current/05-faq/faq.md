@@ -17,15 +17,23 @@ Sprawdź dwie rzeczy:
 
 ## Klient nie widzi żadnych wolnych terminów {#no-free-times}
 
-Wybór terminu pokazuje tylko terminy, które mieszczą się w twoich godzinach pracy, nie są zamknięte w danym dniu, nie są już w pełni zarezerwowane i mieszczą się w
+Wybór terminu pokazuje tylko terminy, które mieszczą się w godzinach pracy usługi, nie są zamknięte w danym dniu, nie są już w pełni zarezerwowane i mieszczą się w
 oknie rezerwacji: od **Najwcześniejsza rezerwacja** (domyślnie 24 godziny naprzód) do **Najpóźniejsza rezerwacja** (domyślnie 14 dni naprzód). Długi czas trwania
-produktu wymaga też przedziału wystarczająco długiego, aby się w nim zmieścił. Sprawdź **Temzilo → Godziny pracy** oraz kartę Temzilo produktu.
+produktu wymaga też przedziału wystarczająco długiego, aby się w nim zmieścił. Sprawdź **Temzilo → Godziny pracy** oraz kartę Temzilo produktu (usługa może mieć [własne godziny](../02-configuration/working-hours.md#service-hours)).
 
 ## Czy kilku klientów może zarezerwować ten sam termin? {#capacity}
 
 Tak. Domyślnie jeden termin rezerwuje jeden klient, ale możesz zezwolić na maksymalnie 50: ustaw **Pojemność (miejsca na termin)** na karcie
 Temzilo produktu. Klienci widzą wtedy, ile miejsc zostało, a lista wizyt pokazuje zarezerwowane i wszystkie miejsca. Zobacz
 [Pojemność](../02-configuration/bookable-product.md#capacity).
+
+## Czy można zarezerwować dwie usługi na ten sam czas? {#two-services}
+
+Nie. Dwóch różnych usług nie można zarezerwować na tę samą chwilę, także gdy każda ma własne godziny pracy.
+
+## Czy usługa może mieć własne godziny pracy? {#service-hours}
+
+Tak. Na karcie Temzilo produktu, w sekcji **Godziny pracy**, wybierz **Własne godziny dla tej usługi**. Zobacz [Usługi z własnymi godzinami](../02-configuration/working-hours.md#service-hours).
 
 ## Kreator informuje, że należy sprawdzić strefę czasową {#time-zone}
 

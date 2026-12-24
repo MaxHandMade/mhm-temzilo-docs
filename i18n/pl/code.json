@@ -45,7 +45,7 @@
     "message": "MHM Temzilo — wizyty na usługi w WooCommerce. Klienci wybierają termin bezpośrednio przy składaniu zamówienia."
   },
   "home.requires": {
-    "message": "Wymaga WordPressa 7.0+, PHP 8.1+ i WooCommerce 11.2+ z blokiem zamówienia."
+    "message": "Wymaga WordPressa 7.0+, PHP 8.2+ i WooCommerce 11.2+ z blokiem zamówienia."
   },
   "theme.ErrorPageContent.title": {
     "message": "Ta strona uległa awarii.",
