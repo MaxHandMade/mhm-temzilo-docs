@@ -38,7 +38,7 @@ Gesloten dagen gelden voor alle diensten. Extra geopende tijden gelden niet voor
 Sommige diensten zijn er alleen op bepaalde dagen of tijden. Zo’n dienst kun je eigen weektijden geven:
 
 1. Open het product en ga naar **Productgegevens → Temzilo**.
-2. Kies onder **Werktijden** voor **Eigen tijden voor deze dienst**. Ze beginnen als een kopie van je algemene tijden.
+2. Kies onder **Werktijden** voor **Eigen tijden voor deze dienst**. Ze beginnen als een kopie van je algemene tijden. Zijn die leeg, dan beginnen ze met maandag tot en met vrijdag, 09:00–17:00.
 3. Pas de dagen en tijden aan. Minstens één dag moet open zijn.
 4. Sla het product op.
 

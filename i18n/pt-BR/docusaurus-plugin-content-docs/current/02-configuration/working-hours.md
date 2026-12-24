@@ -38,7 +38,7 @@ Os dias fechados valem para todos os serviços. Os horários abertos extras não
 Alguns serviços só acontecem em certos dias ou horas. A um serviço assim você pode dar uma semana própria:
 
 1. Abra o produto e vá em **Dados do produto → Temzilo**.
-2. Em **Horário de trabalho**, escolha **Horários próprios deste serviço**. Eles começam como uma cópia do seu horário geral.
+2. Em **Horário de trabalho**, escolha **Horários próprios deste serviço**. Eles começam como uma cópia do seu horário geral. Se ele estiver vazio, começam de segunda a sexta, das 09:00 às 17:00.
 3. Altere os dias e as horas. Pelo menos um dia precisa estar aberto.
 4. Salve o produto.
 

@@ -38,7 +38,7 @@ Kapalı günler bütün hizmetlere uygulanır. Ek açık zaman, kendi saatleri o
 Bazı hizmetler yalnız belirli günlerde ya da saatlerde verilir. Böyle bir hizmete kendi haftalık saatlerini verebilirsin:
 
 1. Ürünü aç ve **Ürün verileri → Temzilo**'ya git.
-2. **Çalışma saatleri** altında **Bu hizmete özel saatler**'i seç. Başlangıçta genel saatlerinin bir kopyasıdır.
+2. **Çalışma saatleri** altında **Bu hizmete özel saatler**'i seç. Başlangıçta genel saatlerinin bir kopyasıdır. Genel saatler boşsa Pazartesi–Cuma 09:00–17:00 ile başlar.
 3. Günleri ve saatleri değiştir. En az bir gün açık olmalı.
 4. Ürünü kaydet.
 

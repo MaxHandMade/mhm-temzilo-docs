@@ -89,7 +89,7 @@ Na dole odnośnik **Przewodnik pierwszej konfiguracji** otwiera tę stronę w no
 Dopóki trzy wymagane elementy — godziny pracy, strona zamówienia i produkt z rezerwacją — nie zostaną ukończone, strona **Temzilo → Wizyty**
 wyświetla nad listą listę kontrolną. Znika ona sama po ukończeniu konfiguracji; możesz ją też ukryć.
 
-Godziny pracy są uznawane za gotowe także wtedy, gdy godziny ogólne są puste, ale opublikowany produkt z rezerwacją ma własne godziny. Przy tej pozycji widnieje wtedy **Ustawione dla usług**.
+Godziny pracy są uznawane za gotowe także wtedy, gdy godziny ogólne są puste, ale opublikowany produkt z rezerwacją ma własne godziny. Przy tej pozycji widnieje wtedy **Ustawione osobno dla usług**.
 
 ![Lista kontrolna konfiguracji na stronie Wizyty](/img/docs/checklist/checklist-en.webp)
 

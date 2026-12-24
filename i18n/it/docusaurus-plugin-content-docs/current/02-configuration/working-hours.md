@@ -38,7 +38,7 @@ I giorni di chiusura valgono per tutti i servizi. Le aperture extra non valgono 
 Alcuni servizi si svolgono solo in certi giorni o a certe ore. A un servizio così puoi dare un orario settimanale tutto suo:
 
 1. Apri il prodotto e vai su **Dati prodotto → Temzilo**.
-2. In **Orari di lavoro** scegli **Orari specifici per questo servizio**. All’inizio sono una copia dei tuoi orari generali.
+2. In **Orari di lavoro** scegli **Orari specifici per questo servizio**. All’inizio sono una copia dei tuoi orari generali. Se sono vuoti, partono da lunedì a venerdì, 09:00–17:00.
 3. Modifica i giorni e gli orari. Almeno un giorno deve essere aperto.
 4. Salva il prodotto.
 

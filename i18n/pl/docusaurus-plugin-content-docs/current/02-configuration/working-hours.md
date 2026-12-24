@@ -38,7 +38,7 @@ Dni zamknięte obowiązują wszystkie usługi. Dodatkowy czas otwarcia nie dotyc
 Niektóre usługi odbywają się tylko w wybrane dni lub o wybranych porach. Takiej usłudze możesz nadać własne godziny tygodniowe:
 
 1. Otwórz produkt i przejdź do **Dane produktu → Temzilo**.
-2. W sekcji **Godziny pracy** wybierz **Własne godziny dla tej usługi**. Na początku są kopią twoich godzin ogólnych.
+2. W sekcji **Godziny pracy** wybierz **Własne godziny dla tej usługi**. Na początku są kopią twoich godzin ogólnych. Jeśli godziny ogólne są puste, na początek ustawione są dni od poniedziałku do piątku, 09:00–17:00.
 3. Zmień dni i godziny. Co najmniej jeden dzień musi być otwarty.
 4. Zapisz produkt.
 

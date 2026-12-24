@@ -38,7 +38,7 @@ Closed days apply to every service. Extra open time does not apply to services w
 Some services run only on certain days or at certain times. You can give such a service its own weekly hours:
 
 1. Open the product and go to **Product data → Temzilo**.
-2. Under **Working hours**, choose **Own hours for this service**. It starts as a copy of your general hours.
+2. Under **Working hours**, choose **Own hours for this service**. It starts as a copy of your general hours. If those are empty, it starts with Monday to Friday, 09:00–17:00.
 3. Change the days and times. At least one day must be open.
 4. Save the product.
 

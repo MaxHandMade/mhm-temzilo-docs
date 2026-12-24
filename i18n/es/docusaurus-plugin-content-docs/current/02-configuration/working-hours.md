@@ -38,7 +38,7 @@ Los días cerrados se aplican a todos los servicios. Las aperturas adicionales n
 Algunos servicios solo se ofrecen ciertos días o a ciertas horas. A un servicio así puedes darle su propio horario semanal:
 
 1. Abre el producto y ve a **Datos del producto → Temzilo**.
-2. En **Horario de trabajo**, elige **Horario propio para este servicio**. Empieza como una copia de tu horario general.
+2. En **Horario de trabajo**, elige **Horario propio para este servicio**. Empieza como una copia de tu horario general. Si está vacío, empieza de lunes a viernes, de 09:00 a 17:00.
 3. Cambia los días y las horas. Al menos un día tiene que estar abierto.
 4. Guarda el producto.
 

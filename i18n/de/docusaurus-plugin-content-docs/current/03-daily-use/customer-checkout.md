@@ -50,11 +50,6 @@ nur neu auswählen muss.
 Hat die Dienstleistung [Buchungsfragen](../02-configuration/booking-questions.md), erscheint unter der Uhrzeitauswahl ein Abschnitt namens **Ein paar Fragen**.
 Erforderliche Fragen müssen beantwortet sein, bevor die Bestellung aufgegeben werden kann.
 
-### Fragen
-
-Hat die Dienstleistung [Buchungsfragen](../02-configuration/booking-questions.md), erscheint unter der Uhrzeitauswahl ein Abschnitt namens **Ein paar Fragen**.
-Erforderliche Fragen müssen beantwortet sein, bevor die Bestellung aufgegeben werden kann.
-
 ## Während der Kunde bezahlt {#while-paying}
 
 | Zahlung | Was mit der Zeit passiert |

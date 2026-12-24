@@ -38,7 +38,7 @@ Les jours de fermeture s’appliquent à tous les services. Les ouvertures suppl
 Certains services n’ont lieu que certains jours ou à certaines heures. Vous pouvez donner à un tel service ses propres horaires hebdomadaires :
 
 1. Ouvrez le produit et allez dans **Données produit → Temzilo**.
-2. Sous **Horaires de travail**, choisissez **Horaires propres à ce service**. Au départ, c’est une copie de vos horaires généraux.
+2. Sous **Horaires de travail**, choisissez **Horaires propres à ce service**. Au départ, c’est une copie de vos horaires généraux. S’ils sont vides, elle commence du lundi au vendredi, de 09:00 à 17:00.
 3. Modifiez les jours et les heures. Au moins un jour doit être ouvert.
 4. Enregistrez le produit.
 

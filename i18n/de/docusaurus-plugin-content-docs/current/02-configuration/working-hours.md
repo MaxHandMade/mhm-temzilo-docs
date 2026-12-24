@@ -38,7 +38,7 @@ Geschlossene Tage gelten für alle Dienstleistungen. Zusätzliche Öffnungszeite
 Manche Dienstleistungen gibt es nur an bestimmten Tagen oder zu bestimmten Zeiten. Einer solchen Dienstleistung kannst du eigene Wochenzeiten geben:
 
 1. Öffne das Produkt und gehe zu **Produktdaten → Temzilo**.
-2. Wähle unter **Arbeitszeiten** die Option **Eigene Zeiten für diese Dienstleistung**. Zu Beginn sind sie eine Kopie deiner allgemeinen Zeiten.
+2. Wähle unter **Arbeitszeiten** die Option **Eigene Zeiten für diese Dienstleistung**. Zu Beginn sind sie eine Kopie deiner allgemeinen Zeiten. Sind diese leer, beginnen sie mit Montag bis Freitag, 09:00–17:00.
 3. Ändere die Tage und Zeiten. Mindestens ein Tag muss geöffnet sein.
 4. Speichere das Produkt.
 
