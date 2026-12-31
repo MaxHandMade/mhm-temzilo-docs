@@ -2,11 +2,39 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://MaxHandMade.github.io/mhm-temzilo-docs/de/release-notes</id>
     <title>MHM Temzilo Documentation Blog</title>
-    <updated>2026-12-24T18:00:00.000Z</updated>
+    <updated>2026-12-31T18:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://MaxHandMade.github.io/mhm-temzilo-docs/de/release-notes"/>
     <subtitle>MHM Temzilo Documentation Blog</subtitle>
     <icon>https://MaxHandMade.github.io/mhm-temzilo-docs/de/img/favicon.png</icon>
+    <entry>
+        <title type="html"><![CDATA[MHM Temzilo 1.7.0]]></title>
+        <id>https://MaxHandMade.github.io/mhm-temzilo-docs/de/release-notes/mhm-temzilo-1-7-0</id>
+        <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/de/release-notes/mhm-temzilo-1-7-0"/>
+        <updated>2026-12-31T18:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Übernimm deine kommenden Termine aus einer CSV-Datei.]]></summary>
+        <content type="html"><![CDATA[<p>MHM Temzilo 1.7.0 kann deine kommenden Termine aus einem anderen Buchungstool oder einer Tabelle übernehmen. Es gibt keine Datenbankänderung.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="neu">Neu<a href="https://maxhandmade.github.io/mhm-temzilo-docs/de/release-notes/mhm-temzilo-1-7-0#neu" class="hash-link" aria-label="Direkter Link zur Neu" title="Direkter Link zur Neu" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Import aus einer CSV-Datei.</strong> Unter Temzilo → Termine kannst du eine CSV-Datei auswählen. Für jede Zeile siehst du, ob sie hinzugefügt werden kann, bevor etwas gespeichert wird. Niemand erhält eine Bestätigungs-E-Mail, und du kannst den letzten Import 30 Tage lang rückgängig machen. Siehe <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/de/docs/daily-use/appointments#import">Import aus einer CSV-Datei</a>.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="geändert">Geändert<a href="https://maxhandmade.github.io/mhm-temzilo-docs/de/release-notes/mhm-temzilo-1-7-0#ge%C3%A4ndert" class="hash-link" aria-label="Direkter Link zur Geändert" title="Direkter Link zur Geändert" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Hilfe in deiner Sprache.</strong> Die Hilfelinks im Plugin öffnen jetzt auch die Dokumentation auf Deutsch, Spanisch, Französisch, Italienisch, Niederländisch, Polnisch und brasilianischem Portugiesisch. Bisher kannten sie nur Englisch und Türkisch.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="behoben">Behoben<a href="https://maxhandmade.github.io/mhm-temzilo-docs/de/release-notes/mhm-temzilo-1-7-0#behoben" class="hash-link" aria-label="Direkter Link zur Behoben" title="Direkter Link zur Behoben" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Tage ohne freie Zeit.</strong> Unter „Uhrzeit ändern“ werden sie jetzt als geschlossen angezeigt.</li>
+<li class=""><strong>Keine Änderung mehr übrig.</strong> Ein Gast, der alle Änderungen verbraucht hat, erfährt jetzt, dass der Termin nur noch storniert werden kann. Bisher bot die Bestellseite die Änderung weiter an.</li>
+<li class=""><strong>Kasse.</strong> Alte Zeiten lassen sich nicht mehr wählen, während neue geladen werden, ein neuer Bestellversuch entfernt die Meldung des vorigen, und die Tagespfeile zeigen in Sprachen mit Schrift von rechts nach links in die richtige Richtung.</li>
+<li class=""><strong>Erhöhte Kapazität.</strong> Wird die Kapazität einer Dienstleistung erhöht, verschwindet ein Hinweis, der nicht mehr gilt.</li>
+<li class=""><strong>Bestellnotiz.</strong> Konnte ein Termin wegen eines Fehlers nicht gespeichert werden, steht in der Notiz nicht mehr, die Bestellung sei beschäftigt gewesen.</li>
+<li class=""><strong>Export personenbezogener Daten.</strong> Er überspringt oder wiederholt keinen Termin mehr, wenn währenddessen ein anderer hinzukommt oder gelöscht wird.</li>
+<li class=""><strong>Plugin samt Daten löschen.</strong> In sehr großen Shops werden die Buchungsantworten jetzt aus allen Bestellungen entfernt.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="umstieg-von-160">Umstieg von 1.6.0<a href="https://maxhandmade.github.io/mhm-temzilo-docs/de/release-notes/mhm-temzilo-1-7-0#umstieg-von-160" class="hash-link" aria-label="Direkter Link zur Umstieg von 1.6.0" title="Direkter Link zur Umstieg von 1.6.0" translate="no">​</a></h2>
+<p>Aktualisiere wie gewohnt. Deine Einstellungen und Termine bleiben unverändert.</p>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[MHM Temzilo 1.6.0]]></title>
         <id>https://MaxHandMade.github.io/mhm-temzilo-docs/de/release-notes/mhm-temzilo-1-6-0</id>

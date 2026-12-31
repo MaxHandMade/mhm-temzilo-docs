@@ -2,11 +2,39 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes</id>
     <title>MHM Temzilo Documentation Blog</title>
-    <updated>2026-12-24T18:00:00.000Z</updated>
+    <updated>2026-12-31T18:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes"/>
     <subtitle>MHM Temzilo Documentation Blog</subtitle>
     <icon>https://MaxHandMade.github.io/mhm-temzilo-docs/tr/img/favicon.png</icon>
+    <entry>
+        <title type="html"><![CDATA[MHM Temzilo 1.7.0]]></title>
+        <id>https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-7-0</id>
+        <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-7-0"/>
+        <updated>2026-12-31T18:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Gelecek randevularını CSV dosyasından içeri al.]]></summary>
+        <content type="html"><![CDATA[<p>MHM Temzilo 1.7.0, gelecek randevularını başka bir randevu aracından ya da bir hesap tablosundan devralabilir. Veritabanı değişikliği yok.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="yeni">Yeni<a href="https://maxhandmade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-7-0#yeni" class="hash-link" aria-label="Yeni doğrudan bağlantı" title="Yeni doğrudan bağlantı" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>CSV dosyasından içe aktarma.</strong> Temzilo → Randevular altında bir CSV dosyası seçebilirsin. Hiçbir şey kaydedilmeden önce her satır için eklenip eklenemeyeceğini görürsün. Kimseye onay e-postası gitmez ve son içe aktarmayı 30 gün boyunca geri alabilirsin. Bkz. <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/tr/docs/daily-use/appointments#import">CSV dosyasından içe aktarma</a>.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="değişti">Değişti<a href="https://maxhandmade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-7-0#de%C4%9Fi%C5%9Fti" class="hash-link" aria-label="Değişti doğrudan bağlantı" title="Değişti doğrudan bağlantı" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Yardım kendi dilinde.</strong> Eklentideki yardım bağlantıları artık Almanca, İspanyolca, Fransızca, İtalyanca, Felemenkçe, Lehçe ve Brezilya Portekizcesi belgeleri de açıyor. Önceden yalnız İngilizce ve Türkçeyi tanıyordu.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="düzeltildi">Düzeltildi<a href="https://maxhandmade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-7-0#d%C3%BCzeltildi" class="hash-link" aria-label="Düzeltildi doğrudan bağlantı" title="Düzeltildi doğrudan bağlantı" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Boş saati olmayan günler.</strong> "Saati değiştir"de artık kapalı görünüyor.</li>
+<li class=""><strong>Değişiklik hakkı kalmayınca.</strong> Bütün değişiklik haklarını kullanan misafire artık randevunun yalnız iptal edilebileceği söyleniyor. Önceden sipariş sayfası hâlâ değiştirmeyi öneriyordu.</li>
+<li class=""><strong>Ödeme sayfası.</strong> Yeni saatler yüklenirken eski saatler artık seçilemiyor, yeni sipariş denemesi bir öncekinin uyarısını siliyor ve sağdan sola yazılan dillerde gün okları doğru yönü gösteriyor.</li>
+<li class=""><strong>Artan kapasite.</strong> Bir hizmetin kapasitesi yükseltilince artık geçerli olmayan uyarı kalkıyor.</li>
+<li class=""><strong>Sipariş notu.</strong> Randevu bir hata yüzünden kaydedilemediyse not artık siparişin meşgul olduğunu söylemiyor.</li>
+<li class=""><strong>Kişisel veri dışa aktarımı.</strong> Çalışırken başka bir randevu eklenir ya da silinirse artık hiçbir randevuyu atlamıyor ve tekrarlamıyor.</li>
+<li class=""><strong>Eklentiyi verileriyle silmek.</strong> Çok büyük mağazalarda randevu yanıtları artık bütün siparişlerden siliniyor.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="160dan-geliyorsan">1.6.0'dan geliyorsan<a href="https://maxhandmade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-7-0#160dan-geliyorsan" class="hash-link" aria-label="1.6.0'dan geliyorsan doğrudan bağlantı" title="1.6.0'dan geliyorsan doğrudan bağlantı" translate="no">​</a></h2>
+<p>Her zamanki gibi güncelle. Ayarların ve randevuların olduğu gibi kalır.</p>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[MHM Temzilo 1.6.0]]></title>
         <id>https://MaxHandMade.github.io/mhm-temzilo-docs/tr/release-notes/mhm-temzilo-1-6-0</id>

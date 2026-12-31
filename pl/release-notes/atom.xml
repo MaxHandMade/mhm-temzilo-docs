@@ -2,11 +2,39 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes</id>
     <title>MHM Temzilo Documentation Blog</title>
-    <updated>2026-12-24T18:00:00.000Z</updated>
+    <updated>2026-12-31T18:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes"/>
     <subtitle>MHM Temzilo Documentation Blog</subtitle>
     <icon>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/img/favicon.png</icon>
+    <entry>
+        <title type="html"><![CDATA[MHM Temzilo 1.7.0]]></title>
+        <id>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-7-0</id>
+        <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-7-0"/>
+        <updated>2026-12-31T18:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Przenieś nadchodzące wizyty z pliku CSV.]]></summary>
+        <content type="html"><![CDATA[<p>MHM Temzilo 1.7.0 może przejąć nadchodzące wizyty z innego narzędzia do rezerwacji albo z arkusza. Baza danych się nie zmienia.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="nowości">Nowości<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-7-0#nowo%C5%9Bci" class="hash-link" aria-label="Bezpośredni link do Nowości" title="Bezpośredni link do Nowości" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Import z pliku CSV.</strong> W Temzilo → Wizyty możesz wybrać plik CSV. Zanim cokolwiek zostanie zapisane, przy każdym wierszu widzisz, czy można go dodać. Nikt nie dostaje e-maila z potwierdzeniem, a ostatni import możesz cofnąć przez 30 dni. Zobacz <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/pl/docs/daily-use/appointments#import">Import z pliku CSV</a>.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="zmienione">Zmienione<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-7-0#zmienione" class="hash-link" aria-label="Bezpośredni link do Zmienione" title="Bezpośredni link do Zmienione" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Pomoc w twoim języku.</strong> Linki pomocy we wtyczce otwierają teraz także dokumentację po niemiecku, hiszpańsku, francusku, włosku, niderlandzku, polsku i portugalsku (Brazylia). Dotąd znały tylko angielski i turecki.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="naprawiono">Naprawiono<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-7-0#naprawiono" class="hash-link" aria-label="Bezpośredni link do Naprawiono" title="Bezpośredni link do Naprawiono" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Dni bez wolnej godziny.</strong> W „Zmień termin” są teraz pokazywane jako zamknięte.</li>
+<li class=""><strong>Brak dalszych zmian.</strong> Gość, który wykorzystał wszystkie zmiany, dowiaduje się teraz, że wizytę można już tylko anulować. Dotąd strona zamówienia nadal proponowała zmianę.</li>
+<li class=""><strong>Składanie zamówienia.</strong> Nie można już wybrać starych godzin, gdy ładują się nowe, ponowna próba zamówienia usuwa komunikat z poprzedniej, a strzałki dni wskazują właściwy kierunek w językach pisanych od prawej do lewej.</li>
+<li class=""><strong>Większa pojemność.</strong> Zwiększenie pojemności usługi usuwa ostrzeżenie, które nie jest już aktualne.</li>
+<li class=""><strong>Notatka do zamówienia.</strong> Gdy wizyty nie udało się zapisać z powodu błędu, notatka nie mówi już, że zamówienie było zajęte.</li>
+<li class=""><strong>Eksport danych osobowych.</strong> Nie pomija już ani nie powtarza wizyty, gdy w trakcie dodano lub usunięto inną.</li>
+<li class=""><strong>Usuwanie wtyczki wraz z danymi.</strong> W bardzo dużych sklepach odpowiedzi z rezerwacji są teraz usuwane ze wszystkich zamówień.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="aktualizacja-z-160">Aktualizacja z 1.6.0<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-7-0#aktualizacja-z-160" class="hash-link" aria-label="Bezpośredni link do Aktualizacja z 1.6.0" title="Bezpośredni link do Aktualizacja z 1.6.0" translate="no">​</a></h2>
+<p>Zaktualizuj jak zwykle. Ustawienia i wizyty zostają bez zmian.</p>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[MHM Temzilo 1.6.0]]></title>
         <id>https://MaxHandMade.github.io/mhm-temzilo-docs/pl/release-notes/mhm-temzilo-1-6-0</id>

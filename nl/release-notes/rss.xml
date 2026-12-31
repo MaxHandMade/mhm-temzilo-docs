@@ -4,10 +4,38 @@
         <title>MHM Temzilo Documentation Blog</title>
         <link>https://MaxHandMade.github.io/mhm-temzilo-docs/nl/release-notes</link>
         <description>MHM Temzilo Documentation Blog</description>
-        <lastBuildDate>Thu, 24 Dec 2026 18:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 18:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>nl</language>
+        <item>
+            <title><![CDATA[MHM Temzilo 1.7.0]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-7-0</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-7-0</guid>
+            <pubDate>Thu, 31 Dec 2026 18:00:00 GMT</pubDate>
+            <description><![CDATA[Neem je komende afspraken mee uit een CSV-bestand.]]></description>
+            <content:encoded><![CDATA[<p>MHM Temzilo 1.7.0 kan je komende afspraken overnemen uit een andere boekingstool of een spreadsheet. De database verandert niet.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="nieuw">Nieuw<a href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-7-0#nieuw" class="hash-link" aria-label="Direct link naar Nieuw" title="Direct link naar Nieuw" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Importeren uit een CSV-bestand.</strong> Onder Temzilo → Afspraken kun je een CSV-bestand kiezen. Voordat er iets wordt opgeslagen, zie je per rij of die kan worden toegevoegd. Niemand krijgt een bevestigingsmail en je kunt de laatste import 30 dagen lang ongedaan maken. Zie <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/docs/daily-use/appointments#import">Importeren uit een CSV-bestand</a>.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="gewijzigd">Gewijzigd<a href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-7-0#gewijzigd" class="hash-link" aria-label="Direct link naar Gewijzigd" title="Direct link naar Gewijzigd" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Hulp in je eigen taal.</strong> De hulplinks in de plugin openen nu ook de documentatie in het Duits, Spaans, Frans, Italiaans, Nederlands, Pools en Braziliaans-Portugees. Tot nu toe kenden ze alleen Engels en Turks.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="opgelost">Opgelost<a href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-7-0#opgelost" class="hash-link" aria-label="Direct link naar Opgelost" title="Direct link naar Opgelost" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Dagen zonder vrije tijd.</strong> Bij "Tijd wijzigen" worden ze nu als gesloten getoond.</li>
+<li class=""><strong>Geen wijzigingen meer over.</strong> Een gast die alle wijzigingen heeft gebruikt, krijgt nu te lezen dat de afspraak alleen nog kan worden geannuleerd. Tot nu toe bood de bestelpagina het wijzigen nog aan.</li>
+<li class=""><strong>Afrekenen.</strong> Oude tijden zijn niet meer te kiezen terwijl nieuwe worden geladen, een nieuwe bestelpoging haalt de melding van de vorige weg en de dagpijlen wijzen de goede kant op in talen die van rechts naar links worden geschreven.</li>
+<li class=""><strong>Hogere capaciteit.</strong> Als je de capaciteit van een dienst verhoogt, verdwijnt een waarschuwing die niet meer klopt.</li>
+<li class=""><strong>Bestelnotitie.</strong> Als een afspraak door een fout niet kon worden opgeslagen, zegt de notitie niet meer dat de bestelling bezet was.</li>
+<li class=""><strong>Export van persoonsgegevens.</strong> Die slaat geen afspraak meer over en herhaalt er geen wanneer er tijdens het exporteren een andere bijkomt of wordt verwijderd.</li>
+<li class=""><strong>De plugin met gegevens verwijderen.</strong> In zeer grote winkels worden de boekingsantwoorden nu uit alle bestellingen verwijderd.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="vanaf-160">Vanaf 1.6.0<a href="https://maxhandmade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-7-0#vanaf-160" class="hash-link" aria-label="Direct link naar Vanaf 1.6.0" title="Direct link naar Vanaf 1.6.0" translate="no">​</a></h2>
+<p>Werk bij zoals altijd. Je instellingen en afspraken blijven zoals ze zijn.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[MHM Temzilo 1.6.0]]></title>
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/nl/release-notes/mhm-temzilo-1-6-0</link>

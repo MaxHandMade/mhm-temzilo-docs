@@ -2,11 +2,39 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes</id>
     <title>MHM Temzilo Documentation Blog</title>
-    <updated>2026-12-24T18:00:00.000Z</updated>
+    <updated>2026-12-31T18:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes"/>
     <subtitle>MHM Temzilo Documentation Blog</subtitle>
     <icon>https://MaxHandMade.github.io/mhm-temzilo-docs/img/favicon.png</icon>
+    <entry>
+        <title type="html"><![CDATA[MHM Temzilo 1.7.0]]></title>
+        <id>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-7-0</id>
+        <link href="https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-7-0"/>
+        <updated>2026-12-31T18:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Bring your upcoming appointments along from a CSV file.]]></summary>
+        <content type="html"><![CDATA[<p>MHM Temzilo 1.7.0 can take over your upcoming appointments from another booking tool or a spreadsheet. There is no database change.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="new">New<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-7-0#new" class="hash-link" aria-label="Direct link to New" title="Direct link to New" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Import from a CSV file.</strong> Under Temzilo → Appointments you can choose a CSV file. For every row you see whether it can be added before anything is saved. Nobody gets a confirmation email, and you can undo the last import for 30 days. See <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/docs/daily-use/appointments#import">Importing from a CSV file</a>.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="changed">Changed<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-7-0#changed" class="hash-link" aria-label="Direct link to Changed" title="Direct link to Changed" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Help in your language.</strong> The help links in the plugin now also open the German, Spanish, French, Italian, Dutch, Polish and Brazilian Portuguese documentation. Until now they knew only English and Turkish.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="fixed">Fixed<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-7-0#fixed" class="hash-link" aria-label="Direct link to Fixed" title="Direct link to Fixed" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Days without a free time.</strong> In "Change time" they are now shown as closed.</li>
+<li class=""><strong>No changes left.</strong> A guest who has used all changes is now told that the appointment can only be cancelled. Until now the order page still offered to change it.</li>
+<li class=""><strong>Checkout.</strong> Old times can no longer be chosen while new ones load, a new order attempt removes the message of the last one, and the day arrows point the right way in right-to-left languages.</li>
+<li class=""><strong>Raised capacity.</strong> Raising the capacity of a service removes a warning that no longer applies.</li>
+<li class=""><strong>Order note.</strong> When a booking could not be saved because of an error, the note no longer says that the order was busy.</li>
+<li class=""><strong>Personal data export.</strong> It no longer skips or repeats an appointment when another one is added or deleted while it runs.</li>
+<li class=""><strong>Deleting the plugin with its data.</strong> In very large shops the booking answers are now removed from all orders.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="coming-from-160">Coming from 1.6.0<a href="https://maxhandmade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-7-0#coming-from-160" class="hash-link" aria-label="Direct link to Coming from 1.6.0" title="Direct link to Coming from 1.6.0" translate="no">​</a></h2>
+<p>Update as usual. Your settings and appointments stay as they are.</p>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[MHM Temzilo 1.6.0]]></title>
         <id>https://MaxHandMade.github.io/mhm-temzilo-docs/release-notes/mhm-temzilo-1-6-0</id>

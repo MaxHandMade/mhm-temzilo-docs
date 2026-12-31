@@ -4,10 +4,38 @@
         <title>MHM Temzilo Documentation Blog</title>
         <link>https://MaxHandMade.github.io/mhm-temzilo-docs/pt-BR/release-notes</link>
         <description>MHM Temzilo Documentation Blog</description>
-        <lastBuildDate>Thu, 24 Dec 2026 18:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 18:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>pt-BR</language>
+        <item>
+            <title><![CDATA[MHM Temzilo 1.7.0]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-7-0</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-7-0</guid>
+            <pubDate>Thu, 31 Dec 2026 18:00:00 GMT</pubDate>
+            <description><![CDATA[Traga seus próximos agendamentos de um arquivo CSV.]]></description>
+            <content:encoded><![CDATA[<p>O MHM Temzilo 1.7.0 pode trazer seus próximos agendamentos de outra ferramenta de reservas ou de uma planilha. Não há mudança no banco de dados.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="novidades">Novidades<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-7-0#novidades" class="hash-link" aria-label="Link direto para Novidades" title="Link direto para Novidades" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Importação de um arquivo CSV.</strong> Em Temzilo → Agendamentos você pode escolher um arquivo CSV. Antes de salvar qualquer coisa, você vê, linha por linha, se ela pode ser adicionada. Ninguém recebe e-mail de confirmação, e você pode desfazer a última importação por 30 dias. Veja <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/pt-BR/docs/daily-use/appointments#import">Importar de um arquivo CSV</a>.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="alterado">Alterado<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-7-0#alterado" class="hash-link" aria-label="Link direto para Alterado" title="Link direto para Alterado" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Ajuda no seu idioma.</strong> Os links de ajuda do plugin agora também abrem a documentação em alemão, espanhol, francês, italiano, holandês, polonês e português do Brasil. Até agora eles só conheciam inglês e turco.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="corrigido">Corrigido<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-7-0#corrigido" class="hash-link" aria-label="Link direto para Corrigido" title="Link direto para Corrigido" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Dias sem horário livre.</strong> Em "Alterar horário", eles agora aparecem como fechados.</li>
+<li class=""><strong>Sem alterações restantes.</strong> O convidado que já usou todas as alterações agora é informado de que o agendamento só pode ser cancelado. Até agora a página do pedido ainda oferecia a alteração.</li>
+<li class=""><strong>Finalização da compra.</strong> Não dá mais para escolher horários antigos enquanto os novos carregam, uma nova tentativa de pedido remove a mensagem da anterior, e as setas dos dias apontam para o lado certo em idiomas escritos da direita para a esquerda.</li>
+<li class=""><strong>Capacidade maior.</strong> Aumentar a capacidade de um serviço remove um aviso que não vale mais.</li>
+<li class=""><strong>Nota do pedido.</strong> Quando um agendamento não pôde ser salvo por causa de um erro, a nota não diz mais que o pedido estava ocupado.</li>
+<li class=""><strong>Exportação de dados pessoais.</strong> Ela não pula nem repete mais um agendamento quando outro é adicionado ou excluído durante a execução.</li>
+<li class=""><strong>Excluir o plugin com seus dados.</strong> Em lojas muito grandes, as respostas dos agendamentos agora são removidas de todos os pedidos.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="vindo-da-160">Vindo da 1.6.0<a href="https://maxhandmade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-7-0#vindo-da-160" class="hash-link" aria-label="Link direto para Vindo da 1.6.0" title="Link direto para Vindo da 1.6.0" translate="no">​</a></h2>
+<p>Atualize como sempre. Suas configurações e seus agendamentos continuam como estão.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[MHM Temzilo 1.6.0]]></title>
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/pt-BR/release-notes/mhm-temzilo-1-6-0</link>

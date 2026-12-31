@@ -4,10 +4,38 @@
         <title>MHM Temzilo Documentation Blog</title>
         <link>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes</link>
         <description>MHM Temzilo Documentation Blog</description>
-        <lastBuildDate>Thu, 24 Dec 2026 18:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 18:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>fr</language>
+        <item>
+            <title><![CDATA[MHM Temzilo 1.7.0]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-7-0</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-7-0</guid>
+            <pubDate>Thu, 31 Dec 2026 18:00:00 GMT</pubDate>
+            <description><![CDATA[Reprenez vos prochains rendez-vous depuis un fichier CSV.]]></description>
+            <content:encoded><![CDATA[<p>MHM Temzilo 1.7.0 peut reprendre vos prochains rendez-vous depuis un autre outil de réservation ou un tableur. La base de données ne change pas.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="nouveau">Nouveau<a href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-7-0#nouveau" class="hash-link" aria-label="Lien direct vers Nouveau" title="Lien direct vers Nouveau" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Importation depuis un fichier CSV.</strong> Dans Temzilo → Rendez-vous, vous pouvez choisir un fichier CSV. Avant tout enregistrement, vous voyez pour chaque ligne si elle peut être ajoutée. Personne ne reçoit d’e-mail de confirmation, et vous pouvez annuler la dernière importation pendant 30 jours. Voir <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/docs/daily-use/appointments#import">Importer depuis un fichier CSV</a>.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="modifié">Modifié<a href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-7-0#modifi%C3%A9" class="hash-link" aria-label="Lien direct vers Modifié" title="Lien direct vers Modifié" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>L’aide dans votre langue.</strong> Les liens d’aide de l’extension ouvrent désormais aussi la documentation en allemand, espagnol, français, italien, néerlandais, polonais et portugais du Brésil. Jusqu’ici, ils ne connaissaient que l’anglais et le turc.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="corrigé">Corrigé<a href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-7-0#corrig%C3%A9" class="hash-link" aria-label="Lien direct vers Corrigé" title="Lien direct vers Corrigé" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Jours sans créneau libre.</strong> Dans « Modifier le créneau », ils apparaissent désormais comme fermés.</li>
+<li class=""><strong>Plus de modification possible.</strong> Un invité qui a utilisé toutes ses modifications apprend maintenant que le rendez-vous peut seulement être annulé. Jusqu’ici, la page de commande proposait encore de le modifier.</li>
+<li class=""><strong>Commande.</strong> Les anciens créneaux ne peuvent plus être choisis pendant le chargement des nouveaux, une nouvelle tentative de commande efface le message de la précédente, et les flèches des jours pointent dans le bon sens dans les langues écrites de droite à gauche.</li>
+<li class=""><strong>Capacité augmentée.</strong> Augmenter la capacité d’un service retire un avertissement qui n’a plus lieu d’être.</li>
+<li class=""><strong>Note de commande.</strong> Quand un rendez-vous n’a pas pu être enregistré à cause d’une erreur, la note ne dit plus que la commande était occupée.</li>
+<li class=""><strong>Export des données personnelles.</strong> Il ne saute ni ne répète plus un rendez-vous lorsqu’un autre est ajouté ou supprimé pendant son exécution.</li>
+<li class=""><strong>Suppression de l’extension avec ses données.</strong> Dans les très grandes boutiques, les réponses de réservation sont maintenant retirées de toutes les commandes.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="depuis-la-version-160">Depuis la version 1.6.0<a href="https://maxhandmade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-7-0#depuis-la-version-160" class="hash-link" aria-label="Lien direct vers Depuis la version 1.6.0" title="Lien direct vers Depuis la version 1.6.0" translate="no">​</a></h2>
+<p>Mettez à jour comme d’habitude. Vos réglages et vos rendez-vous restent tels quels.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[MHM Temzilo 1.6.0]]></title>
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/fr/release-notes/mhm-temzilo-1-6-0</link>

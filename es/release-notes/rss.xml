@@ -4,10 +4,38 @@
         <title>MHM Temzilo Documentation Blog</title>
         <link>https://MaxHandMade.github.io/mhm-temzilo-docs/es/release-notes</link>
         <description>MHM Temzilo Documentation Blog</description>
-        <lastBuildDate>Thu, 24 Dec 2026 18:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 18:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>es</language>
+        <item>
+            <title><![CDATA[MHM Temzilo 1.7.0]]></title>
+            <link>https://MaxHandMade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-7-0</link>
+            <guid>https://MaxHandMade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-7-0</guid>
+            <pubDate>Thu, 31 Dec 2026 18:00:00 GMT</pubDate>
+            <description><![CDATA[Trae tus próximas citas desde un archivo CSV.]]></description>
+            <content:encoded><![CDATA[<p>MHM Temzilo 1.7.0 puede traer tus próximas citas desde otra herramienta de reservas o una hoja de cálculo. No hay cambios en la base de datos.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="novedades">Novedades<a href="https://maxhandmade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-7-0#novedades" class="hash-link" aria-label="Enlace directo al Novedades" title="Enlace directo al Novedades" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Importar desde un archivo CSV.</strong> En Temzilo → Citas puedes elegir un archivo CSV. Antes de guardar nada ves, fila por fila, si se puede añadir. Nadie recibe un correo de confirmación y puedes deshacer la última importación durante 30 días. Consulta <a class="" href="https://maxhandmade.github.io/mhm-temzilo-docs/es/docs/daily-use/appointments#import">Importar desde un archivo CSV</a>.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="cambios">Cambios<a href="https://maxhandmade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-7-0#cambios" class="hash-link" aria-label="Enlace directo al Cambios" title="Enlace directo al Cambios" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Ayuda en tu idioma.</strong> Los enlaces de ayuda del plugin abren ahora también la documentación en alemán, español, francés, italiano, neerlandés, polaco y portugués de Brasil. Hasta ahora solo conocían el inglés y el turco.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="correcciones">Correcciones<a href="https://maxhandmade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-7-0#correcciones" class="hash-link" aria-label="Enlace directo al Correcciones" title="Enlace directo al Correcciones" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Días sin horas libres.</strong> En «Cambiar hora» ahora se muestran como cerrados.</li>
+<li class=""><strong>Sin cambios disponibles.</strong> Al invitado que ya ha usado todos los cambios se le dice ahora que la cita solo se puede cancelar. Hasta ahora la página del pedido seguía ofreciendo cambiarla.</li>
+<li class=""><strong>Pago.</strong> Ya no se pueden elegir horas antiguas mientras se cargan las nuevas, un nuevo intento de pedido quita el mensaje del anterior y las flechas de los días apuntan bien en los idiomas que se escriben de derecha a izquierda.</li>
+<li class=""><strong>Más capacidad.</strong> Al aumentar la capacidad de un servicio desaparece el aviso que ya no corresponde.</li>
+<li class=""><strong>Nota del pedido.</strong> Si una cita no se pudo guardar por un error, la nota ya no dice que el pedido estaba ocupado.</li>
+<li class=""><strong>Exportación de datos personales.</strong> Ya no omite ni repite una cita cuando se añade o se borra otra mientras se ejecuta.</li>
+<li class=""><strong>Borrar el plugin con sus datos.</strong> En tiendas muy grandes, las respuestas de las reservas se eliminan ahora de todos los pedidos.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="si-vienes-de-160">Si vienes de 1.6.0<a href="https://maxhandmade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-7-0#si-vienes-de-160" class="hash-link" aria-label="Enlace directo al Si vienes de 1.6.0" title="Enlace directo al Si vienes de 1.6.0" translate="no">​</a></h2>
+<p>Actualiza como siempre. Tus ajustes y tus citas se quedan como están.</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[MHM Temzilo 1.6.0]]></title>
             <link>https://MaxHandMade.github.io/mhm-temzilo-docs/es/release-notes/mhm-temzilo-1-6-0</link>
