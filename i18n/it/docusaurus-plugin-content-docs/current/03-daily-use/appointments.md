@@ -69,6 +69,23 @@ protette dalle formule dei fogli di calcolo.
 
 Le risposte alle domande sulla prenotazione compaiono nel file CSV, nella colonna **Risposte**.
 
+## Importare da un file CSV {#import}
+
+Arrivi da un altro programma di prenotazione o da un foglio di calcolo? Fai clic su **Importa CSV**, accanto a **Esporta CSV**, e porta i tuoi prossimi appuntamenti in tre passaggi.
+
+1. **File e colonne.** Scegli un file CSV (al massimo 2 MB e 2.000 righe, con i nomi delle colonne nella prima riga). Se hai un file Excel, salvalo prima come CSV. Il file deve contenere data, ora di inizio, servizio e nome del cliente; telefono, email, ora di fine e stato sono facoltativi. Controlla che cosa contiene ogni colonna, a quale dei tuoi servizi corrisponde ogni nome del file e cosa fare con gli stati che Temzilo non conosce.
+2. **Controllo.** Non viene ancora aggiunto nulla. Vedi quante righe verranno aggiunte e, per le altre, il motivo: fuori dagli orari di lavoro, fascia oraria occupata, data non leggibile e così via.
+3. **Risultato.** Scarica le righe non aggiunte, correggi quelle che ti servono e importa quel file. Gli appuntamenti già nel calendario non vengono aggiunti due volte.
+
+Buono a sapersi:
+
+- Vengono aggiunti solo gli appuntamenti futuri; quelli passati vengono ignorati.
+- Non vengono inviate email di conferma. Una casella nel secondo passaggio decide se i clienti ricevono il promemoria e le email sulle modifiche successive.
+- I clienti arrivano solo con il loro appuntamento: non vengono creati account né un elenco clienti.
+- Il file viene letto nel tuo browser e non viene conservato sul server.
+
+**Annulla l'importazione** elimina gli appuntamenti aggiunti e libera le loro fasce orarie. Gli appuntamenti modificati nel frattempo o già iniziati restano. L'ultima importazione può essere annullata per 30 giorni da chi l'ha fatta.
+
 ## Pagamenti in ritardo e conflitti {#conflicts}
 
 A volte un pagamento arriva dopo la scadenza del relativo blocco provvisorio. Se la fascia oraria è ancora libera, Temzilo la prenota di nuovo. Se nel frattempo qualcun altro

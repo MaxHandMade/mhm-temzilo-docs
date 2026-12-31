@@ -68,6 +68,23 @@ The appointment is created without a WooCommerce order and marked **Manual**.
 **Export CSV** downloads the list, including the answers to booking questions in an **Answers** column. The file opens correctly in Excel with Turkish settings (UTF-8, `;` separator) and cells are
 made safe against spreadsheet formulas.
 
+## Importing from a CSV file {#import}
+
+Moving over from another booking program or a spreadsheet? Click **Import CSV** next to **Export CSV** and bring your upcoming appointments in three steps.
+
+1. **File and columns.** Choose a CSV file (up to 2 MB and 2,000 rows, column names in the first row). If you have an Excel file, save it as CSV first. The file needs a date, a start time, a service and a customer name; phone, email, end time and status are optional. Check which column is which, which of your services each name in the file stands for, and what to do with statuses Temzilo does not know.
+2. **Check.** Nothing is added yet. You see how many rows will be added, and for every other row the reason: outside working hours, that time is taken, the date could not be read and so on.
+3. **Result.** Download the rows that were not added, correct the ones you need and import that file. Appointments that are already in the calendar are not added twice.
+
+Good to know:
+
+- Only upcoming appointments are added; past ones are skipped.
+- No confirmation emails are sent. A box in the second step decides whether customers get the reminder and emails about later changes.
+- Customers come only with their appointment: no accounts and no customer list are created.
+- The file is read in your browser and is not stored on the server.
+
+**Undo the import** deletes the appointments it added and opens their times again. Appointments that were changed since then, or have already started, stay. The last import can be undone for 30 days by the person who made it.
+
 ## Late payments and conflicts {#conflicts}
 
 Sometimes a payment arrives after its hold has run out. If the time is still free, Temzilo books it again. If someone else has taken

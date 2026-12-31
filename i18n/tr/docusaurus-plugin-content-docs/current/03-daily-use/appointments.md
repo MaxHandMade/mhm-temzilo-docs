@@ -64,6 +64,23 @@ Telefonla ya da gelerek alınan randevular için **+ Randevu ekle**'ye tıkla, h
 **CSV dışa aktar** listeyi indirir; randevu sorularının yanıtları **Yanıtlar** sütunundadır. Dosya Türkçe ayarlı Excel'de doğru açılır (UTF-8, `;` ayırıcı) ve hücreler elektronik tablo
 formüllerine karşı güvenli hâle getirilir.
 
+## CSV dosyasından içe aktarmak {#import}
+
+Başka bir randevu programından ya da bir tablodan mı geçiyorsun? **CSV dışa aktar** düğmesinin yanındaki **CSV içe aktar** düğmesine bas, gelecek randevularını üç adımda getir.
+
+1. **Dosya ve eşleştirme.** Bir CSV dosyası seç (en çok 2 MB ve 2.000 satır, ilk satırda sütun adları). Excel dosyan varsa önce CSV olarak kaydet. Dosyada tarih, başlangıç saati, hizmet ve müşteri adı olmalı; telefon, e-posta, bitiş saati ve durum isteğe bağlı. Hangi sütunun ne olduğuna, dosyadaki adların hangi hizmetin olduğuna ve Temzilo'nun tanımadığı durumların ne olacağına bak.
+2. **Kontrol.** Henüz hiçbir şey eklenmez. Kaç satırın ekleneceğini, öteki satırların da nedenini görürsün: çalışma saatlerinin dışında, bu saat dolu, tarih okunamadı gibi.
+3. **Sonuç.** Eklenmeyen satırları indir, gerekenleri düzelt ve o dosyayı yeniden yükle. Takvimde olan randevular ikinci kez eklenmez.
+
+Bilmen iyi olur:
+
+- Yalnız gelecek randevular eklenir, geçmiş olanlar atlanır.
+- Onay e-postası gitmez. Müşterilere hatırlatma ve sonraki değişikliklerin e-postası gidip gitmeyeceğini ikinci adımdaki kutu belirler.
+- Müşteri yalnız randevusuyla gelir: hesap ya da müşteri listesi oluşturulmaz.
+- Dosya tarayıcında okunur, sunucuda saklanmaz.
+
+**İçe aktarmayı geri al** eklenen randevuları siler ve saatlerini yeniden açar. Sonradan değiştirilen ya da saati gelen randevular kalır. Son içe aktarmayı, onu yapan kişi 30 gün içinde geri alabilir.
+
 ## Geç ödemeler ve çakışmalar {#conflicts}
 
 Bazen bir ödeme, tutma süresi bittikten sonra gelir. Saat hâlâ boşsa Temzilo onu yeniden ayırır. Bu arada başkası almışsa randevu

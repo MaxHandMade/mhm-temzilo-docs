@@ -69,6 +69,23 @@ protegidas contra fórmulas de planilha.
 
 As respostas das perguntas do agendamento aparecem no arquivo CSV, na coluna **Respostas**.
 
+## Importando de um arquivo CSV {#import}
+
+Está vindo de outro programa de agendamento ou de uma planilha? Clique em **Importar CSV**, ao lado de **Exportar CSV**, e traga seus próximos agendamentos em três etapas.
+
+1. **Arquivo e colunas.** Escolha um arquivo CSV (até 2 MB e 2.000 linhas, com os nomes das colunas na primeira linha). Se você tem um arquivo do Excel, salve-o primeiro como CSV. O arquivo precisa de data, horário de início, serviço e nome do cliente; telefone, e-mail, horário de término e status são opcionais. Confira o que cada coluna contém, a qual dos seus serviços corresponde cada nome do arquivo e o que fazer com os status que o Temzilo não conhece.
+2. **Verificação.** Nada é adicionado ainda. Você vê quantas linhas serão adicionadas e, nas demais, o motivo: fora do horário de trabalho, horário ocupado, data ilegível e assim por diante.
+3. **Resultado.** Baixe as linhas não adicionadas, corrija as que precisar e importe esse arquivo. Os agendamentos que já estão no calendário não são adicionados duas vezes.
+
+Bom saber:
+
+- Só os agendamentos futuros são adicionados; os passados são ignorados.
+- Nenhum e-mail de confirmação é enviado. Uma caixa na segunda etapa decide se os clientes recebem o lembrete e os e-mails sobre alterações posteriores.
+- Os clientes vêm apenas com o agendamento: não são criadas contas nem uma lista de clientes.
+- O arquivo é lido no seu navegador e não fica armazenado no servidor.
+
+**Desfazer a importação** exclui os agendamentos adicionados e libera os horários. Os agendamentos alterados desde então ou já iniciados permanecem. A última importação pode ser desfeita por 30 dias por quem a fez.
+
 ## Pagamentos atrasados e conflitos {#conflicts}
 
 Às vezes, um pagamento chega depois que o bloqueio provisório expirou. Se o horário ainda estiver livre, o Temzilo o reserva novamente. Se outra pessoa o tiver ocupado

@@ -69,6 +69,23 @@ protégées contre les formules de tableur.
 
 Les réponses aux questions de réservation figurent dans le fichier CSV, dans la colonne **Réponses**.
 
+## Importer depuis un fichier CSV {#import}
+
+Vous venez d'un autre logiciel de réservation ou d'un tableur ? Cliquez sur **Importer CSV**, à côté de **Exporter CSV**, et reprenez vos prochains rendez-vous en trois étapes.
+
+1. **Fichier et colonnes.** Choisissez un fichier CSV (2 Mo et 2 000 lignes au maximum, noms des colonnes sur la première ligne). Si vous avez un fichier Excel, enregistrez-le d'abord au format CSV. Le fichier doit contenir la date, l'heure de début, le service et le nom du client ; le téléphone, l'e-mail, l'heure de fin et le statut sont facultatifs. Vérifiez le contenu de chaque colonne, le service qui correspond à chaque nom du fichier et ce qu'il faut faire des statuts que Temzilo ne connaît pas.
+2. **Vérification.** Rien n'est encore ajouté. Vous voyez combien de lignes seront ajoutées et, pour les autres, la raison : en dehors des horaires de travail, créneau pris, date illisible, etc.
+3. **Résultat.** Téléchargez les lignes non ajoutées, corrigez celles dont vous avez besoin et importez ce fichier. Les rendez-vous déjà dans le calendrier ne sont pas ajoutés deux fois.
+
+Bon à savoir :
+
+- Seuls les rendez-vous à venir sont ajoutés ; ceux du passé sont ignorés.
+- Aucun e-mail de confirmation n'est envoyé. Une case de la deuxième étape décide si les clients reçoivent le rappel et les e-mails sur les modifications ultérieures.
+- Les clients n'arrivent qu'avec leur rendez-vous : aucun compte ni aucune liste de clients n'est créé.
+- Le fichier est lu dans votre navigateur et n'est pas conservé sur le serveur.
+
+**Annuler l'importation** supprime les rendez-vous ajoutés et libère leurs créneaux. Les rendez-vous modifiés depuis ou déjà commencés sont conservés. La dernière importation peut être annulée pendant 30 jours par la personne qui l'a faite.
+
 ## Paiements tardifs et conflits {#conflicts}
 
 Il arrive qu'un paiement arrive après l'expiration de son blocage provisoire. Si le créneau est toujours libre, Temzilo le réserve à nouveau. Si quelqu'un d'autre l'a pris
