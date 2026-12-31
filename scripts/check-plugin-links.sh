@@ -2,8 +2,8 @@
 # Verifies the help links the Temzilo plugin points at this docs site.
 #
 # The plugin builds every link with docsUrl( path, anchor ) (src-react/admin/shared/docs.js).
-# This script finds each docsUrl( ... ) call in the plugin's src-react, expands it for both
-# languages (en, and tr under /tr/) against the LIVE site, fetches the page with curl and
+# This script finds each docsUrl( ... ) call in the plugin's src-react, expands it for all
+# nine languages (en at the root, the others under /<lang>/) against the LIVE site, fetches the page with curl and
 # checks that id="<anchor>" is present in the HTML. A link whose page or heading is gone fails.
 # Anchors are the contract in scripts/fixed-ids.txt (never renamed).
 #
@@ -41,9 +41,9 @@ fail=0
 pass=0
 declare -A cache
 
-for lang in en tr; do
+for lang in en de es fr it nl pl pt-BR tr; do
   prefix=""
-  [ "$lang" = "tr" ] && prefix="tr/"
+  [ "$lang" = "en" ] || prefix="$lang/"
   for call in "${calls[@]}"; do
     path="${call%% *}"
     anchor=""
