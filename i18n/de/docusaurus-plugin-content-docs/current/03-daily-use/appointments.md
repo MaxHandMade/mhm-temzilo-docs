@@ -72,6 +72,23 @@ Die Antworten auf Buchungsfragen stehen in der CSV-Datei in der Spalte **Antwort
 
 Die Antworten auf Buchungsfragen stehen in der CSV-Datei in der Spalte **Antworten**.
 
+## Aus einer CSV-Datei importieren {#import}
+
+Du wechselst von einem anderen Buchungsprogramm oder einer Tabelle? Klicke neben **CSV-Datei exportieren** auf **CSV-Datei importieren** und übernimm deine kommenden Termine in drei Schritten.
+
+1. **Datei und Spalten.** Wähle eine CSV-Datei (höchstens 2 MB und 2.000 Zeilen, Spaltennamen in der ersten Zeile). Eine Excel-Datei speicherst du zuerst als CSV. Die Datei braucht Datum, Startzeit, Dienstleistung und Kundenname; Telefon, E-Mail, Endzeit und Status sind optional. Prüfe, welche Spalte was enthält, für welche deiner Dienstleistungen die Namen in der Datei stehen und was mit Status geschieht, die Temzilo nicht kennt.
+2. **Prüfung.** Noch wird nichts hinzugefügt. Du siehst, wie viele Zeilen hinzugefügt werden, und bei allen anderen den Grund: außerhalb der Arbeitszeiten, Zeit vergeben, Datum nicht lesbar und so weiter.
+3. **Ergebnis.** Lade die nicht hinzugefügten Zeilen herunter, korrigiere die benötigten und importiere diese Datei. Termine, die schon im Kalender stehen, werden nicht doppelt hinzugefügt.
+
+Gut zu wissen:
+
+- Nur kommende Termine werden hinzugefügt, vergangene werden übersprungen.
+- Es werden keine Bestätigungs-E-Mails gesendet. Ein Kästchen im zweiten Schritt legt fest, ob Kunden die Erinnerung und E-Mails zu späteren Änderungen erhalten.
+- Kunden kommen nur mit ihrem Termin: Es werden keine Konten und keine Kundenliste angelegt.
+- Die Datei wird in deinem Browser gelesen und nicht auf dem Server gespeichert.
+
+**Import rückgängig machen** löscht die hinzugefügten Termine und gibt ihre Zeiten wieder frei. Seitdem geänderte oder schon begonnene Termine bleiben. Den letzten Import kann die Person, die ihn gemacht hat, 30 Tage lang rückgängig machen.
+
 ## Verspätete Zahlungen und Konflikte {#conflicts}
 
 Manchmal geht eine Zahlung erst ein, nachdem ihre Vormerkung abgelaufen ist. Ist die Uhrzeit noch frei, bucht Temzilo sie erneut. Hat inzwischen jemand anderes

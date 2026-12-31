@@ -69,6 +69,23 @@ beveiligd tegen spreadsheetformules.
 
 De antwoorden op boekingsvragen staan in het CSV-bestand in de kolom **Antwoorden**.
 
+## Importeren uit een CSV-bestand {#import}
+
+Stap je over van een ander boekingsprogramma of een spreadsheet? Klik naast **CSV exporteren** op **CSV importeren** en neem je komende afspraken in drie stappen over.
+
+1. **Bestand en kolommen.** Kies een CSV-bestand (hoogstens 2 MB en 2.000 rijen, kolomnamen in de eerste rij). Heb je een Excel-bestand, sla het dan eerst op als CSV. Het bestand heeft een datum, begintijd, dienst en naam van de klant nodig; telefoon, e-mail, eindtijd en status zijn optioneel. Controleer wat elke kolom bevat, bij welke van je diensten elke naam in het bestand hoort en wat er met statussen moet gebeuren die Temzilo niet kent.
+2. **Controle.** Er wordt nog niets toegevoegd. Je ziet hoeveel rijen worden toegevoegd en bij de andere de reden: buiten de werktijden, tijdslot bezet, datum niet leesbaar, enzovoort.
+3. **Resultaat.** Download de rijen die niet zijn toegevoegd, corrigeer wat je nodig hebt en importeer dat bestand. Afspraken die al in de agenda staan, worden niet dubbel toegevoegd.
+
+Goed om te weten:
+
+- Alleen komende afspraken worden toegevoegd; afspraken uit het verleden worden overgeslagen.
+- Er worden geen bevestigingsmails verzonden. Een vakje in de tweede stap bepaalt of klanten de herinnering en e-mails over latere wijzigingen krijgen.
+- Klanten komen alleen mee met hun afspraak: er worden geen accounts en geen klantenlijst aangemaakt.
+- Het bestand wordt in je browser gelezen en niet op de server bewaard.
+
+**Import ongedaan maken** verwijdert de toegevoegde afspraken en geeft hun tijdsloten weer vrij. Afspraken die sindsdien zijn gewijzigd of al zijn begonnen, blijven staan. De laatste import kan 30 dagen lang ongedaan worden gemaakt door degene die hem heeft gedaan.
+
 ## Late betalingen en conflicten {#conflicts}
 
 Soms komt een betaling binnen nadat de tijdelijke blokkering is verlopen. Als het tijdslot nog vrij is, boekt Temzilo het opnieuw. Als iemand anders het

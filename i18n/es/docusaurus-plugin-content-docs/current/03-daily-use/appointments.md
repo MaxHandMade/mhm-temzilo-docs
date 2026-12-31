@@ -69,6 +69,23 @@ se protegen frente a fórmulas de hoja de cálculo.
 
 Las respuestas a las preguntas de la reserva aparecen en el archivo CSV, en la columna **Respuestas**.
 
+## Importar desde un archivo CSV {#import}
+
+¿Vienes de otro programa de reservas o de una hoja de cálculo? Haz clic en **Importar en formato CSV**, junto a **Exportar en formato CSV**, y trae tus próximas citas en tres pasos.
+
+1. **Archivo y columnas.** Elige un archivo CSV (hasta 2 MB y 2000 filas, con los nombres de las columnas en la primera). Si tienes un archivo de Excel, guárdalo primero como CSV. El archivo necesita la fecha, la hora de inicio, el servicio y el nombre del cliente; el teléfono, el correo electrónico, la hora de fin y el estado son opcionales. Comprueba qué es cada columna, a cuál de tus servicios corresponde cada nombre del archivo y qué hacer con los estados que Temzilo no conoce.
+2. **Comprobación.** Todavía no se añade nada. Ves cuántas filas se añadirán y, en las demás, el motivo: fuera del horario de trabajo, hora ocupada, fecha ilegible, etc.
+3. **Resultado.** Descarga las filas no añadidas, corrige las que necesites e importa ese archivo. Las citas que ya están en el calendario no se añaden dos veces.
+
+Conviene saber:
+
+- Solo se añaden las citas futuras; las pasadas se omiten.
+- No se envían correos de confirmación. Una casilla del segundo paso decide si los clientes reciben el recordatorio y los correos sobre cambios posteriores.
+- Los clientes llegan solo con su cita: no se crean cuentas ni una lista de clientes.
+- El archivo se lee en tu navegador y no se guarda en el servidor.
+
+**Deshacer la importación** elimina las citas que añadió y libera sus horas. Las citas modificadas desde entonces o ya empezadas se conservan. La última importación la puede deshacer durante 30 días la persona que la hizo.
+
 ## Pagos tardíos y conflictos {#conflicts}
 
 A veces un pago llega después de que su bloqueo provisional haya caducado. Si la franja horaria sigue libre, Temzilo la vuelve a reservar. Si otra persona la ha ocupado

@@ -69,6 +69,23 @@ zabezpieczone przed formułami arkusza kalkulacyjnego.
 
 Odpowiedzi na pytania do rezerwacji znajdują się w pliku CSV, w kolumnie **Odpowiedzi**.
 
+## Import z pliku CSV {#import}
+
+Przechodzisz z innego programu do rezerwacji albo z arkusza? Obok przycisku **Eksport do pliku CSV** kliknij **Import z pliku CSV** i przenieś nadchodzące wizyty w trzech krokach.
+
+1. **Plik i kolumny.** Wybierz plik CSV (najwyżej 2 MB i 2000 wierszy, nazwy kolumn w pierwszym wierszu). Plik Excela zapisz najpierw jako CSV. Plik musi zawierać datę, godzinę rozpoczęcia, usługę oraz imię i nazwisko klienta; telefon, email, godzina zakończenia i status są opcjonalne. Sprawdź, co zawiera każda kolumna, której z Twoich usług odpowiada każda nazwa w pliku i co zrobić ze statusami, których Temzilo nie zna.
+2. **Sprawdzenie.** Nic nie jest jeszcze dodawane. Widzisz, ile wierszy zostanie dodanych, a przy pozostałych powód: poza godzinami pracy, zajęty termin, nieczytelna data i tak dalej.
+3. **Wynik.** Pobierz niedodane wiersze, popraw potrzebne i zaimportuj ten plik. Wizyty, które są już w kalendarzu, nie zostaną dodane drugi raz.
+
+Warto wiedzieć:
+
+- Dodawane są tylko przyszłe wizyty; przeszłe są pomijane.
+- Emaile z potwierdzeniem nie są wysyłane. Pole wyboru w drugim kroku decyduje, czy klienci dostaną przypomnienie i emaile o późniejszych zmianach.
+- Klienci trafiają do Temzilo tylko ze swoją wizytą: nie powstają konta ani lista klientów.
+- Plik jest odczytywany w Twojej przeglądarce i nie jest przechowywany na serwerze.
+
+**Cofnij import** usuwa dodane wizyty i zwalnia ich terminy. Wizyty zmienione od tego czasu lub już rozpoczęte pozostają. Ostatni import może cofnąć przez 30 dni osoba, która go wykonała.
+
 ## Spóźnione płatności i konflikty {#conflicts}
 
 Czasami płatność wpływa po wygaśnięciu tymczasowej blokady. Jeśli termin jest nadal wolny, Temzilo ponownie go rezerwuje. Jeśli w międzyczasie zajął
